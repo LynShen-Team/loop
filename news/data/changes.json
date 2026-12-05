@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-05T15:12:40Z",
+ "generated_at": "2026-12-05T16:12:59Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/openai/gpt-oss-20b:2026-12-05T16:12:59Z",
+   "type": "price-change",
+   "title": "OpenRouter: gpt-oss-20b price changed",
+   "title_zh": "OpenRouter：gpt-oss-20b 调价",
+   "summary": "input $0.17 → $0.03, output $0.36 → $0.13, cache read $0.09 → $0.03 (per 1M tokens).",
+   "summary_zh": "输入 $0.17 → $0.03，输出 $0.36 → $0.13，缓存读取 $0.09 → $0.03（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-05T16:12:59Z",
+   "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-oss-20b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.17,
+     "output": 0.36,
+     "cache_read": 0.09,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.03,
+     "output": 0.13,
+     "cache_read": 0.03,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-05T16:12:59Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.102 → $0.095, output $0.765 → $0.71, cache read $0.092 → $0.085 (per 1M tokens).",
+   "summary_zh": "输入 $0.102 → $0.095，输出 $0.765 → $0.71，缓存读取 $0.092 → $0.085（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-05T16:12:59Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.102,
+     "output": 0.765,
+     "cache_read": 0.092,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.095,
+     "output": 0.71,
+     "cache_read": 0.085,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-05T15:12:40Z",
    "type": "price-change",
