@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:67413522af",
+   "type": "sdk-release",
+   "title": "v0.40.22",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T16:41:42Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-05T17:04:34Z"
+  },
+  {
    "id": "news:release-note:433cf9ba10",
    "type": "release-note",
    "title": "Context API: two new result statuses and a time budget for the whole request",
@@ -4977,5 +4989,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T16:49:39Z"
+ "updated_at": "2026-12-05T17:04:40Z"
 }
