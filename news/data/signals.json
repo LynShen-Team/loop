@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:89764e75b1",
+   "type": "article",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+   "provider": null,
+   "published_at": "2026-12-05T18:13:53Z",
+   "source_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-05T18:19:30Z"
+  },
+  {
    "id": "news:discussion:f592099402",
    "type": "discussion",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -5069,5 +5081,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T18:04:43Z"
+ "updated_at": "2026-12-05T18:19:39Z"
 }
