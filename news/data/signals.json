@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:9d8f81b55f",
+   "type": "article",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+   "provider": null,
+   "published_at": "2026-12-05T19:49:32Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-05T20:04:28Z"
+  },
+  {
    "id": "news:article:89764e75b1",
    "type": "article",
    "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -5081,5 +5093,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T19:49:35Z"
+ "updated_at": "2026-12-05T20:04:35Z"
 }
