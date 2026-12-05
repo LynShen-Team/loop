@@ -11,8 +11,8 @@
       "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
       "started_at": "2026-12-04T22:46:18Z",
       "resolved_at": null,
-      "severity": "minor",
-      "severity_raw": "degraded_performance",
+      "severity": "major",
+      "severity_raw": "partial_outage",
       "components": [
         "APIs · Agents"
       ],
