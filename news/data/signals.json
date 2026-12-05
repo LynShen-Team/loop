@@ -227,6 +227,40 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f592099402",
+   "type": "discussion",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T17:24:50Z",
+   "source_url": "https://news.ycombinator.com/item?id=50775658",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T18:04:25Z",
+   "metrics": {
+    "points": 78,
+    "comments": 51,
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   }
+  },
+  {
+   "id": "news:discussion:8e4b43ad14",
+   "type": "discussion",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T17:22:31Z",
+   "source_url": "https://news.ycombinator.com/item?id=50775641",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T18:04:25Z",
+   "metrics": {
+    "points": 89,
+    "comments": 23,
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+   }
+  },
+  {
    "id": "news:sdk-release:67413522af",
    "type": "sdk-release",
    "title": "v0.40.22",
@@ -312,6 +346,18 @@
    "source": "llama-cpp-releases",
    "class": "official",
    "seen_at": "2026-12-05T11:04:35Z"
+  },
+  {
+   "id": "news:release-note:4242317cdb",
+   "type": "release-note",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "provider": "openai",
+   "published_at": "2026-12-05T09:00:00Z",
+   "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-05T18:04:22Z"
   },
   {
    "id": "news:article:2c050f4cea",
@@ -5023,5 +5069,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T17:49:35Z"
+ "updated_at": "2026-12-05T18:04:43Z"
 }
