@@ -239,6 +239,23 @@
    "seen_at": "2026-12-05T14:19:29Z"
   },
   {
+   "id": "news:discussion:9be98f8bc1",
+   "type": "discussion",
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T14:04:26Z",
+   "source_url": "https://news.ycombinator.com/item?id=50773686",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T15:49:21Z",
+   "metrics": {
+    "points": 64,
+    "comments": 28,
+    "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
+   }
+  },
+  {
    "id": "news:sdk-release:6c98966547",
    "type": "sdk-release",
    "title": "b13005",
@@ -4960,5 +4977,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T15:34:41Z"
+ "updated_at": "2026-12-05T15:49:38Z"
 }
