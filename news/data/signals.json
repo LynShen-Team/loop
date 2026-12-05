@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:bf577c25e2",
+   "type": "discussion",
+   "title": "Anthropic is not living up to its ideals",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T20:43:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=50777628",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T21:34:22Z",
+   "metrics": {
+    "points": 90,
+    "comments": 49,
+    "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+   }
+  },
+  {
    "id": "news:article:4427e32586",
    "type": "article",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -5105,5 +5122,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T21:19:43Z"
+ "updated_at": "2026-12-05T21:34:56Z"
 }
