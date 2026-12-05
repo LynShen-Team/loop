@@ -2848,15 +2848,15 @@ models:
     canonical: openai/gpt-oss-20b
     status: active
     context_window: 131072
-    max_output: 65536
+    max_output: 117964
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.17
-        output: 0.36
-        cache_read: 0.09
+        input: 0.03
+        output: 0.13
+        cache_read: 0.03
       - tier: batch
         currency: USD
         input: 0.024
@@ -3150,9 +3150,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.102
-        output: 0.765
-        cache_read: 0.092
+        input: 0.095
+        output: 0.71
+        cache_read: 0.085
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-05
