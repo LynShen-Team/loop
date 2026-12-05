@@ -239,6 +239,23 @@
    "seen_at": "2026-12-05T17:04:34Z"
   },
   {
+   "id": "news:discussion:f3fdd5c8b7",
+   "type": "discussion",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T15:38:36Z",
+   "source_url": "https://news.ycombinator.com/item?id=50774578",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T17:49:18Z",
+   "metrics": {
+    "points": 72,
+    "comments": 27,
+    "link": "https://mistral.ai/products/vibe/"
+   }
+  },
+  {
    "id": "news:release-note:433cf9ba10",
    "type": "release-note",
    "title": "Context API: two new result statuses and a time budget for the whole request",
@@ -265,6 +282,23 @@
     "points": 64,
     "comments": 28,
     "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
+   }
+  },
+  {
+   "id": "news:discussion:1d9ece88a7",
+   "type": "discussion",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T13:06:08Z",
+   "source_url": "https://news.ycombinator.com/item?id=50773105",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-05T17:49:18Z",
+   "metrics": {
+    "points": 63,
+    "comments": 30,
+    "link": "https://github.com/openai/mcpfs"
    }
   },
   {
@@ -4989,5 +5023,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-05T17:34:39Z"
+ "updated_at": "2026-12-05T17:49:35Z"
 }
