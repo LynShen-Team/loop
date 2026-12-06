@@ -124,9 +124,9 @@ products:
         features:
           - text: { en: "$200 monthly API credits", zh: "每月 200 美元 API 额度" }
             source: https://chatgpt.com/pricing
-          - text: { en: "Ultrafast for GPT-6.2 Sol in Codex only", zh: "仅 Codex 中 GPT-6.2 Sol 可用 Ultrafast" }
+          - text: { en: "Ultrafast for GPT-6.2 Sol in Work and Codex only", zh: "仅 Work 和 Codex 中 GPT-6.2 Sol 可用 Ultrafast" }
         sources: [https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans, https://chatgpt.com/pricing]
-        verified: 2026-11-30
+        verified: 2026-12-05
       - id: pro-500
         name: Pro 500
         audience: individual
@@ -156,9 +156,9 @@ products:
             monthly: 25
             annual: 240
             per_seat: true
-            note: { en: "$20/user/month billed annually, 2+ users; $25 billed monthly. Premium seat price not found", zh: "年付每人每月 20 美元（2 人起），月付 25 美元；Premium 席位价格未找到" }
+            note: { en: "$20/user/month billed annually, 1-200 seats; $25 billed monthly. Premium seat price not found", zh: "年付每人每月 20 美元（支持 1-200 席），月付 25 美元；Premium 席位价格未找到" }
             source: https://learn.chatgpt.com/docs/pricing
-            verified: 2026-11-30
+            verified: 2026-12-05
         models:
           - text: { en: "GPT-6.2 Astra and GPT-6.2 Sol", zh: "GPT-6.2 Astra 和 GPT-6.2 Sol" }
             source: https://learn.chatgpt.com/docs/pricing
@@ -171,8 +171,8 @@ products:
           - text: { en: "SAML SSO, MFA, admin controls", zh: "SAML SSO、多因素认证、管理控制" }
           - text: { en: "Data not used for training", zh: "数据不用于训练" }
             source: https://chatgpt.com/business/
-        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/business/]
-        verified: 2026-11-30
+        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/business/, https://chatgpt.com/pricing]
+        verified: 2026-12-05
   - id: codex
     name: Codex
     category: coding
@@ -198,8 +198,8 @@ products:
         features:
           - text: { en: "No Codex Cloud", zh: "不含 Codex 云端" }
             source: https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
-        sources: [https://learn.chatgpt.com/docs/pricing]
-        verified: 2026-12-02
+        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/pricing]
+        verified: 2026-12-05
       - id: go
         name: Go
         audience: individual
@@ -217,8 +217,8 @@ products:
         features:
           - text: { en: "No Codex Cloud", zh: "不含 Codex 云端" }
             source: https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
-        sources: [https://learn.chatgpt.com/docs/pricing]
-        verified: 2026-12-02
+        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/pricing]
+        verified: 2026-12-05
       - id: plus
         name: Plus
         audience: individual
@@ -238,8 +238,8 @@ products:
         features:
           - text: { en: "Codex on web, CLI, IDE and iOS; cloud integrations", zh: "网页、CLI、IDE、iOS 均可用；云端集成" }
           - text: { en: "Optional purchased credits", zh: "可另购额度" }
-        sources: [https://learn.chatgpt.com/docs/pricing]
-        verified: 2026-12-02
+        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/pricing]
+        verified: 2026-12-05
       - id: pro-100
         name: Pro 100
         audience: individual
@@ -271,7 +271,7 @@ products:
             source: https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans
             verified: 2026-12-02
         models:
-          - text: { en: "Ultrafast for GPT-6.2 Sol in Codex", zh: "Codex 中 GPT-6.2 Sol 可用 Ultrafast" }
+          - text: { en: "Ultrafast for GPT-6.2 Sol in Work and Codex", zh: "Work 与 Codex 中 GPT-6.2 Sol 可用 Ultrafast" }
         limits:
           - text: { en: "No five-hour limit; weekly limits may apply", zh: "无 5 小时限制；可能有周限额" }
           - text: { en: "More usage than Pro 100", zh: "用量多于 Pro 100" }
@@ -279,7 +279,7 @@ products:
           - text: { en: "Codex Cloud included", zh: "含 Codex 云端" }
             source: https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
         sources: [https://learn.chatgpt.com/docs/pricing, https://help.openai.com/en/articles/9793128-about-chatgpt-pro-plans]
-        verified: 2026-12-02
+        verified: 2026-12-05
       - id: pro-500
         name: Pro 500
         audience: individual
@@ -310,9 +310,9 @@ products:
             monthly: 25
             annual: 240
             per_seat: true
-            note: { en: "$20/user/month billed annually, 2+ users; $25 billed monthly", zh: "年付每人每月 20 美元（2 人起），月付 25 美元" }
+            note: { en: "$20/user/month billed annually, 1-200 seats; $25 billed monthly", zh: "年付每人每月 20 美元（支持 1-200 席），月付 25 美元" }
             source: https://learn.chatgpt.com/docs/pricing
-            verified: 2026-12-02
+            verified: 2026-12-05
         models:
           - text: { en: "Same models as Plus", zh: "模型同 Plus" }
         limits:
@@ -321,5 +321,5 @@ products:
             source: https://chatgpt.com/business/
         features:
           - text: { en: "Larger cloud VMs; optional credits", zh: "更大云端虚拟机；可另购额度" }
-        sources: [https://learn.chatgpt.com/docs/pricing]
-        verified: 2026-12-02
+        sources: [https://learn.chatgpt.com/docs/pricing, https://chatgpt.com/pricing]
+        verified: 2026-12-05
