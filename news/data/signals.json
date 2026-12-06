@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:50bd5d267f",
+   "type": "discussion",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T14:46:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50784182",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T16:16:51Z",
+   "metrics": {
+    "points": 61,
+    "comments": 24,
+    "link": "https://twitter.com/ns123abc/status/2128911006709457268"
+   }
+  },
+  {
    "id": "news:discussion:d40831b30a",
    "type": "discussion",
    "title": "LLM UI Smells and How to Avoid Them",
@@ -5418,5 +5435,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T16:04:40Z"
+ "updated_at": "2026-12-06T16:17:07Z"
 }
