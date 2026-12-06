@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:9b34448564",
+   "type": "discussion",
+   "title": "Mid-conversation system instructions in the Gemini API",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T17:08:35Z",
+   "source_url": "https://news.ycombinator.com/item?id=50785466",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T20:34:21Z",
+   "metrics": {
+    "points": 62,
+    "comments": 19,
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   }
+  },
+  {
    "id": "news:discussion:50bd5d267f",
    "type": "discussion",
    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -5435,5 +5452,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T20:19:37Z"
+ "updated_at": "2026-12-06T20:34:40Z"
 }
