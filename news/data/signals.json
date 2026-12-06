@@ -440,6 +440,22 @@
    }
   },
   {
+   "id": "news:discussion:3733125b42",
+   "type": "discussion",
+   "title": "Gemini 网页版免费额度实在是太少了，而且对不登录用户也没做到一视同仁",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T12:07:23Z",
+   "source_url": "https://www.v2ex.com/t/1262436",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-06T10:19:24Z",
+   "metrics": {
+    "replies": 20,
+    "node": "google"
+   }
+  },
+  {
    "id": "news:sdk-release:6c98966547",
    "type": "sdk-release",
    "title": "b13005",
@@ -5373,5 +5389,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T10:04:45Z"
+ "updated_at": "2026-12-06T10:19:41Z"
 }
