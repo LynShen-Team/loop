@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:3f0dac9bde",
+   "type": "discussion",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-05T23:13:03Z",
+   "source_url": "https://news.ycombinator.com/item?id=50778976",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T03:34:34Z",
+   "metrics": {
+    "points": 64,
+    "comments": 14,
+    "link": "https://oleksgorpynich.com/blog/claude-drone"
+   }
+  },
+  {
    "id": "news:discussion:bf577c25e2",
    "type": "discussion",
    "title": "Anthropic is not living up to its ideals",
@@ -5122,5 +5139,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T03:19:36Z"
+ "updated_at": "2026-12-06T03:34:51Z"
 }
