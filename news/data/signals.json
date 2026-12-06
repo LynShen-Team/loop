@@ -712,6 +712,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:d812862538",
+   "type": "release-note",
+   "title": "Post-training: FP4 preparation for Nemotron 3.5 Lightning",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-04T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-06T07:19:29Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:a7691e6bda",
    "type": "release-note",
    "title": "Durable implicit caching (SSD) for Gemini 4 models",
@@ -3421,6 +3434,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:866cebc059",
+   "type": "release-note",
+   "title": "Deployment model names and traffic weights",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-11-24T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-06T07:19:29Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:cbea8729c0",
+   "type": "release-note",
+   "title": "Video completion estimates",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-11-24T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-06T07:19:29Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:f0e6e72b31",
+   "type": "release-note",
+   "title": "Stable Jig image digests",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-11-24T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-06T07:19:29Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:a1ac49db04",
    "type": "release-note",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -5227,5 +5279,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T07:04:39Z"
+ "updated_at": "2026-12-06T07:19:39Z"
 }
