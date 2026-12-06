@@ -1424,6 +1424,18 @@
    "seen_at": "2026-12-03T10:34:28Z"
   },
   {
+   "id": "news:article:04c5cf4e7d",
+   "type": "article",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
+   "provider": null,
+   "published_at": "2026-12-03T09:00:00Z",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "source": "bair-blog",
+   "class": "media",
+   "seen_at": "2026-12-06T07:49:34Z"
+  },
+  {
    "id": "news:release-note:3314351284",
    "type": "release-note",
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -1939,6 +1951,18 @@
    "source": "mistral-news",
    "class": "official",
    "seen_at": "2026-12-03T14:04:29Z"
+  },
+  {
+   "id": "news:article:467d236d63",
+   "type": "article",
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems.",
+   "provider": null,
+   "published_at": "2026-12-02T09:00:00Z",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "source": "bair-blog",
+   "class": "media",
+   "seen_at": "2026-12-06T07:49:34Z"
   },
   {
    "id": "news:release-note:dd92fef379",
@@ -5279,5 +5303,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T07:34:35Z"
+ "updated_at": "2026-12-06T07:49:36Z"
 }
