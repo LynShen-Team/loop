@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:754e03945b",
+   "type": "discussion",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T02:30:00Z",
+   "source_url": "https://news.ycombinator.com/item?id=50780294",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T08:49:18Z",
+   "metrics": {
+    "points": 62,
+    "comments": 7,
+    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+   }
+  },
+  {
    "id": "news:discussion:f6767c1e7a",
    "type": "discussion",
    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
@@ -5356,5 +5373,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T08:34:38Z"
+ "updated_at": "2026-12-06T08:49:35Z"
 }
