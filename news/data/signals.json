@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f6767c1e7a",
+   "type": "discussion",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T00:06:27Z",
+   "source_url": "https://news.ycombinator.com/item?id=50779417",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T08:04:19Z",
+   "metrics": {
+    "points": 61,
+    "comments": 32,
+    "link": "https://ghollbeck.github.io/claude-coke-blog/"
+   }
+  },
+  {
    "id": "news:discussion:3f0dac9bde",
    "type": "discussion",
    "title": "I gave Claude a $100 drone and some instructions",
@@ -572,6 +589,18 @@
     "comments": 11,
     "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
    }
+  },
+  {
+   "id": "news:release-note:7e3229185f",
+   "type": "release-note",
+   "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+   "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing…",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-04T21:43:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-06T08:04:27Z"
   },
   {
    "id": "news:article:54b676983a",
@@ -2758,6 +2787,30 @@
    "source": "aws-whats-new",
    "class": "official",
    "seen_at": "2026-12-05T07:04:31Z"
+  },
+  {
+   "id": "news:release-note:b3c1780d0c",
+   "type": "release-note",
+   "title": "AWS Greenlight (Preview)",
+   "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-01T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-06T08:04:27Z"
+  },
+  {
+   "id": "news:release-note:46ef1e4c7f",
+   "type": "release-note",
+   "title": "AWS Context is now generally available",
+   "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and a…",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-01T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-06T08:04:27Z"
   },
   {
    "id": "news:discussion:f07d59d5c8",
@@ -5303,5 +5356,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T07:49:36Z"
+ "updated_at": "2026-12-06T08:04:35Z"
 }
