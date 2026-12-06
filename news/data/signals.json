@@ -227,6 +227,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:d40831b30a",
+   "type": "discussion",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T13:36:11Z",
+   "source_url": "https://news.ycombinator.com/item?id=50783703",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-06T14:49:23Z",
+   "metrics": {
+    "points": 67,
+    "comments": 30,
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+   }
+  },
+  {
    "id": "news:sdk-release:d585650d23",
    "type": "sdk-release",
    "title": "b13026",
@@ -5401,5 +5418,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T14:34:54Z"
+ "updated_at": "2026-12-06T14:49:40Z"
 }
