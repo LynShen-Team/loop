@@ -3589,6 +3589,42 @@
    "seen_at": "2026-12-05T06:19:30Z"
   },
   {
+   "id": "news:release-note:2df1a13e4d",
+   "type": "release-note",
+   "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
+   "summary": "Upload files directly to a managed knowledge source in Foundry IQ.",
+   "provider": "azure",
+   "published_at": "2026-11-23T21:08:46Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581368",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:37Z"
+  },
+  {
+   "id": "news:release-note:75d6f0d295",
+   "type": "release-note",
+   "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
+   "summary": "Microsoft Foundry now lets you use model router without deploying it first.",
+   "provider": "azure",
+   "published_at": "2026-11-23T20:32:57Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581378",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:37Z"
+  },
+  {
+   "id": "news:release-note:eda3b09c1f",
+   "type": "release-note",
+   "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
+   "summary": "Model router in Microsoft Foundry supports the Messages API in public preview.",
+   "provider": "azure",
+   "published_at": "2026-11-23T20:31:40Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581383",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:37Z"
+  },
+  {
    "id": "news:release-note:ff8ef139e7",
    "type": "release-note",
    "title": "A more tailored Google Search that’s uniquely yours",
@@ -4439,6 +4475,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:dab5c37658",
+   "type": "release-note",
+   "title": "We’ve launched self-hosted Claude Managed Agents.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-12T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:33Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:6a2e292d3a",
    "type": "release-note",
    "title": "Gondola doubles revenue as its team builds more with Codex",
@@ -4585,6 +4634,45 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z"
+  },
+  {
+   "id": "news:release-note:58809507ee",
+   "type": "release-note",
+   "title": "We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:1bee985506",
+   "type": "release-note",
+   "title": "Four changes from Claude Fable 5.1 can break code on these models.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d81fe96122",
+   "type": "release-note",
+   "title": "Thinking blocks from both models work only in the account that produced them or in an account linked to it.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-06T06:19:33Z",
+   "date_only": true
   },
   {
    "id": "news:release-note:9d64951e70",
@@ -5139,5 +5227,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-06T06:04:37Z"
+ "updated_at": "2026-12-06T06:19:49Z"
 }
