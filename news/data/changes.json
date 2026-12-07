@@ -1,10 +1,282 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T21:13:14Z",
+ "generated_at": "2026-12-07T21:47:50Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:platform-listing:openrouter/inclusionai/ling-3.2-air:2026-12-07",
+   "type": "platform-listing",
+   "title": "OpenRouter lists Ling 3.2 Air",
+   "title_zh": "OpenRouter 上架 Ling 3.2 Air",
+   "summary": "Reference price on OpenRouter: $0.5 in / $1 out per 1M tokens.",
+   "summary_zh": "OpenRouter 参考价：每百万 token 输入 $0.5，输出 $1。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/inclusionai/ling-3.2-air",
+    "canonical": "ant/Ling-3.2-air",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.5,
+     "output": 1,
+     "cache_read": 0.05,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:openrouter/minimax/minimax-m4:2026-12-07",
+   "type": "platform-listing",
+   "title": "OpenRouter lists MiniMax M4",
+   "title_zh": "OpenRouter 上架 MiniMax M4",
+   "summary": "Reference price on OpenRouter: $0.8 in / $3.1 out per 1M tokens.",
+   "summary_zh": "OpenRouter 参考价：每百万 token 输入 $0.8，输出 $3.1。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/minimax/minimax-m4",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/minimax/minimax-m4",
+    "canonical": "minimax/MiniMax-M4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.8,
+     "output": 3.1,
+     "cache_read": 0.05,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:openrouter/qwen/qwen4-35b-a3b:2026-12-07",
+   "type": "platform-listing",
+   "title": "OpenRouter lists Qwen4 35B A3B",
+   "title_zh": "OpenRouter 上架 Qwen4 35B A3B",
+   "summary": "Reference price on OpenRouter: $0.06 in / $0.36 out per 1M tokens.",
+   "summary_zh": "OpenRouter 参考价：每百万 token 输入 $0.06，输出 $0.36。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen4-35b-a3b",
+    "canonical": "alibaba/qwen4-35b-a3b",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.06,
+     "output": 0.36,
+     "cache_read": 0.003,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-07T21:47:50Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.73698 → $0.63558, output $1.5146 → $1.5851, cache read $0.21 → $0.22 (per 1M tokens).",
+   "summary_zh": "输入 $0.73698 → $0.63558，输出 $1.5146 → $1.5851，缓存读取 $0.21 → $0.22（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.73698,
+     "output": 1.5146,
+     "cache_read": 0.21,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.63558,
+     "output": 1.5851,
+     "cache_read": 0.22,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/google/gemma-4-26b-a4b-it:2026-12-07T21:47:50Z",
+   "type": "price-change",
+   "title": "OpenRouter: Gemma 4 26B A4B price changed",
+   "title_zh": "OpenRouter：Gemma 4 26B A4B 调价",
+   "summary": "input $0.09 → $0.04455, output $0.27 → $0.16335, cache read $0.045 → $0.0125 (per 1M tokens).",
+   "summary_zh": "输入 $0.09 → $0.04455，输出 $0.27 → $0.16335，缓存读取 $0.045 → $0.0125（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/google/gemma-4-26b-a4b-it",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.09,
+     "output": 0.27,
+     "cache_read": 0.045,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.04455,
+     "output": 0.16335,
+     "cache_read": 0.0125,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-5.1:2026-12-07T21:47:50Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 5.1 price changed",
+   "title_zh": "OpenRouter：GLM 5.1 调价",
+   "summary": "input $1.4 → $0.8498, output $4.4 → $2.6708, cache read $0.26 → $0.15782 (per 1M tokens).",
+   "summary_zh": "输入 $1.4 → $0.8498，输出 $4.4 → $2.6708，缓存读取 $0.26 → $0.15782（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-5.1",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 1.4,
+     "output": 4.4,
+     "cache_read": 0.26,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.8498,
+     "output": 2.6708,
+     "cache_read": 0.15782,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-5.3-flash:2026-12-07T21:47:50Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 5.3 Flash price changed",
+   "title_zh": "OpenRouter：GLM 5.3 Flash 调价",
+   "summary": "input $0.0356 → $0.0399 (per 1M tokens).",
+   "summary_zh": "输入 $0.0356 → $0.0399（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-5.3-flash",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0356,
+     "output": 0.0784,
+     "cache_read": 0.03,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0399,
+     "output": 0.0784,
+     "cache_read": 0.03,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:deepinfra/google/gemini-2.5-flash:2026-12-07",
+   "type": "removed",
+   "title": "DeepInfra no longer lists gemini-2.5-flash",
+   "title_zh": "DeepInfra 下架 gemini-2.5-flash",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "deepinfra",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://deepinfra.com/google/gemini-2.5-flash",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "deepinfra/google/gemini-2.5-flash"
+   }
+  },
+  {
+   "id": "prices:removed:deepinfra/google/gemini-2.5-pro:2026-12-07",
+   "type": "removed",
+   "title": "DeepInfra no longer lists gemini-2.5-pro",
+   "title_zh": "DeepInfra 下架 gemini-2.5-pro",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "deepinfra",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://deepinfra.com/google/gemini-2.5-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "deepinfra/google/gemini-2.5-pro"
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/mistralai/codestral-2508:2026-12-07",
+   "type": "removed",
+   "title": "OpenRouter no longer lists Codestral 2508",
+   "title_zh": "OpenRouter 下架 Codestral 2508",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T21:47:50Z",
+   "source_url": "https://openrouter.ai/mistralai/codestral-2508",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/mistralai/codestral-2508"
+   }
+  },
   {
    "id": "prices:platform-listing:aliyun-bailian/MiniMax/MiniMax-M4:2026-12-07",
    "type": "platform-listing",
