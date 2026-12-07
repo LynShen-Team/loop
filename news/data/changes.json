@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T02:12:43Z",
+ "generated_at": "2026-12-07T03:12:35Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-07T03:12:35Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.117 → $0.12, output $0.875 → $0.9, cache read $0.105 → $0.108 (per 1M tokens).",
+   "summary_zh": "输入 $0.117 → $0.12，输出 $0.875 → $0.9，缓存读取 $0.105 → $0.108（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T03:12:35Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.117,
+     "output": 0.875,
+     "cache_read": 0.105,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.9,
+     "cache_read": 0.108,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/tencent/hy4-preview:2026-12-07T03:12:35Z",
+   "type": "price-change",
+   "title": "OpenRouter: Hy4 preview price changed",
+   "title_zh": "OpenRouter：Hy4 preview 调价",
+   "summary": "input $0.7506 → $0.834, output $2.2509 → $2.501, cache read $0.0378 → $0.042 (per 1M tokens).",
+   "summary_zh": "输入 $0.7506 → $0.834，输出 $2.2509 → $2.501，缓存读取 $0.0378 → $0.042（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T03:12:35Z",
+   "source_url": "https://openrouter.ai/tencent/hy4-preview",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/tencent/hy4-preview",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.7506,
+     "output": 2.2509,
+     "cache_read": 0.0378,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.834,
+     "output": 2.501,
+     "cache_read": 0.042,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-07T02:12:43Z",
    "type": "price-change",
