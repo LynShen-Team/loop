@@ -11,6 +11,9 @@ vendor:
       note: Prices load after a tab click, so the snapshot keeps the page text; prices are watched on the docs page below
     - url: https://docs.bigmodel.cn/cn/coding-plan/overview
       expect_prices: false
+    - url: https://docs.bigmodel.cn/cn/coding-plan/team
+      expect_prices: false
+      note: Team plan credits per 5 hours / week and team-only features
     - url: https://chatglm.cn/
       expect_prices: false
 products:
@@ -20,8 +23,8 @@ products:
     category: chat
     url: https://chatglm.cn/
     note:
-      en: "No public official page lists 智谱清言 membership tiers or prices (checked chatglm.cn on 2026-11-30); paid tiers, if any, are only shown inside the logged-in app and are not recorded here."
-      zh: "智谱清言会员档位和价格未在任何公开官方页面列出（2026-11-30 查看 chatglm.cn）；如有付费档，仅在登录后的应用内展示，此处不收录。"
+      en: "No public official page lists 智谱清言 membership tiers or prices (checked chatglm.cn on 2026-12-07); paid tiers, if any, are only shown inside the logged-in app and are not recorded here."
+      zh: "智谱清言会员档位和价格未在任何公开官方页面列出（2026-12-07 查看 chatglm.cn）；如有付费档，仅在登录后的应用内展示，此处不收录。"
     plans:
       - id: free
         name: Free
@@ -38,15 +41,15 @@ products:
           en: "The web chat opens without a price or paywall; no official page states the free quota."
           zh: "网页版对话可直接打开、无价格或付费墙；没有官方页面说明免费额度。"
         sources: [https://chatglm.cn/]
-        verified: 2026-11-30
+        verified: 2026-12-07
   - id: glm-coding-plan
     name: GLM Coding Plan
     name_zh: GLM Coding Plan
     category: coding
     url: https://bigmodel.cn/glm-coding
     note:
-      en: "Also sold internationally on z.ai in USD (not recorded here). Usage is metered in credits with a 5-hour and a weekly limit; off-peak use is discounted 50% (peak = weekdays 14:00–18:00 UTC+8)."
-      zh: "海外在 z.ai 以美元另售（此处未收录）。用量按积分计，有 5 小时和每周限额；非高峰时段五折（高峰为工作日 14:00–18:00，UTC+8）。"
+      en: "Also sold internationally on z.ai in USD (not recorded here). Usage is metered in credits with a 5-hour and a weekly limit; off-peak use is discounted 50% (peak = weekdays 14:00–18:00 UTC+8). Personal plans can buy 加油包 top-up packs in the console when the 5-hour or weekly limit runs out. Limited time 2026-11-24 to 12-24: GLM-5.3-Flash usage is charged at 50% of its normal credit rate."
+      zh: "海外在 z.ai 以美元另售（此处未收录）。用量按积分计，有 5 小时和每周限额；非高峰时段五折（高峰为工作日 14:00–18:00，UTC+8）。个人套餐 5 小时或每周额度用完后，可在控制台购买加油包补充额度。限时 11 月 24 日至 12 月 24 日：GLM-5.3-Flash 按原抵扣系数的 50% 计。"
     plans:
       - id: lite
         name: Lite
@@ -57,7 +60,7 @@ products:
             annual: 991.2
             note: { en: "Monthly = 连续包月. Annual: 连续包年 shown as ¥82.6/month (30% off), total = 12 × 82.6. 连续包季: ¥94.4/month (20% off).", zh: "月价为连续包月。连续包年显示 ¥82.6/月（7 折），年总价按 12 × 82.6 计。连续包季 ¥94.4/月（8 折）。" }
             source: https://bigmodel.cn/glm-coding
-            verified: 2026-11-30
+            verified: 2026-12-07
         quota:
           amount: 10000
           unit: credits
@@ -72,7 +75,7 @@ products:
         features:
           - text: { en: "20+ coding tools incl. ZCode, Claude Code, Codex", zh: "支持 ZCode、Claude Code、Codex 等 20+ 编程工具" }
         sources: [https://bigmodel.cn/glm-coding, https://docs.bigmodel.cn/cn/coding-plan/overview]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: pro
         name: Pro
         audience: individual
@@ -82,7 +85,7 @@ products:
             annual: 4519.2
             note: { en: "Monthly = 连续包月. Annual: ¥376.6/month on 连续包年, total = 12 × 376.6. 连续包季: ¥430.4/month.", zh: "月价为连续包月。连续包年 ¥376.6/月，年总价按 12 × 376.6 计。连续包季 ¥430.4/月。" }
             source: https://bigmodel.cn/glm-coding
-            verified: 2026-11-30
+            verified: 2026-12-07
         quota:
           amount: 60000
           unit: credits
@@ -96,7 +99,7 @@ products:
         features:
           - text: { en: "Selected MCP tools; faster generation", zh: "精选 MCP 工具；更快生成速度" }
         sources: [https://bigmodel.cn/glm-coding, https://docs.bigmodel.cn/cn/coding-plan/overview]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: max
         name: Max
         audience: individual
@@ -106,7 +109,7 @@ products:
             annual: 9055.2
             note: { en: "Monthly = 连续包月. Annual: ¥754.6/month on 连续包年, total = 12 × 754.6.", zh: "月价为连续包月。连续包年 ¥754.6/月，年总价按 12 × 754.6 计。" }
             source: https://bigmodel.cn/glm-coding
-            verified: 2026-11-30
+            verified: 2026-12-07
         quota:
           amount: 140000
           unit: credits
@@ -120,4 +123,64 @@ products:
         features:
           - text: { en: "Priority resources at peak times", zh: "高峰期专属资源优先保障" }
         sources: [https://bigmodel.cn/glm-coding, https://docs.bigmodel.cn/cn/coding-plan/overview]
-        verified: 2026-11-30
+        verified: 2026-12-07
+      - id: team-standard
+        name: Team Standard seat
+        name_zh: 团队标准席位
+        audience: team
+        prices:
+          - currency: CNY
+            monthly: 598
+            annual: 6458.4
+            per_seat: true
+            note: { en: "¥598 per seat per month. Annual: 年付 10% off, shown as from ¥538.2/month; total = 12 × 538.2.", zh: "每席 ¥598/月。年付 9 折，显示折后低至 ¥538.2/月，年总价按 12 × 538.2 计。" }
+            source: https://bigmodel.cn/glm-coding
+            verified: 2026-12-07
+        quota:
+          amount: 66000
+          unit: credits
+          per: week
+          note: { en: "Per seat", zh: "每席" }
+        models:
+          - text: { en: "GLM-5.4, GLM-5.3, GLM-5.3-Flash", zh: "GLM-5.4、GLM-5.3、GLM-5.3-Flash" }
+            source: https://docs.bigmodel.cn/cn/coding-plan/overview
+        limits:
+          - text: { en: "15,000 credits per 5 hours; 66,000 credits per week", zh: "每 5 小时 15,000 积分；每周 66,000 积分" }
+            source: https://docs.bigmodel.cn/cn/coding-plan/team
+          - text: { en: "One member per seat; up to 5 API keys per seat account", zh: "每个席位仅限一人使用；每个席位账号最多 5 个 API Key" }
+          - text: { en: "Pay-as-you-go beyond the quota (limited time: 10% off API list price), with per-member caps", zh: "额度用尽可按量付费（限时按 API 刊例价 9 折），可按成员设上限" }
+            source: https://docs.bigmodel.cn/cn/coding-plan/team
+        features:
+          - text: { en: "Seat and permission management, team usage dashboard", zh: "组织席位与权限统一管理、团队用量与研发效能看板" }
+          - text: { en: "IP allowlist, centralized billing and invoices, data not used for training by default", zh: "IP 白名单、集中式账单与发票、数据默认不用于模型训练" }
+          - text: { en: "7-day team trial on application", zh: "可申请 7 天团队试用" }
+        sources: [https://bigmodel.cn/glm-coding, https://docs.bigmodel.cn/cn/coding-plan/team]
+        verified: 2026-12-07
+      - id: team-advanced
+        name: Team Advanced seat
+        name_zh: 团队高级席位
+        audience: team
+        prices:
+          - currency: CNY
+            monthly: 1198
+            annual: 12938.4
+            per_seat: true
+            note: { en: "¥1,198 per seat per month. Annual: 年付 10% off, shown as from ¥1,078.2/month; total = 12 × 1078.2.", zh: "每席 ¥1,198/月。年付 9 折，显示折后低至 ¥1,078.2/月，年总价按 12 × 1078.2 计。" }
+            source: https://bigmodel.cn/glm-coding
+            verified: 2026-12-07
+        quota:
+          amount: 155000
+          unit: credits
+          per: week
+          note: { en: "Per seat", zh: "每席" }
+        models:
+          - text: { en: "GLM-5.4, GLM-5.3, GLM-5.3-Flash; first access to new flagship models", zh: "GLM-5.4、GLM-5.3、GLM-5.3-Flash；首发接入最新旗舰模型" }
+        limits:
+          - text: { en: "35,000 credits per 5 hours; 155,000 credits per week", zh: "每 5 小时 35,000 积分；每周 155,000 积分" }
+            source: https://docs.bigmodel.cn/cn/coding-plan/team
+          - text: { en: "Standard and Advanced seats cannot be mixed in one purchase yet; no upgrade from Standard yet", zh: "暂不支持标准版与高级版混买；暂不支持标准版升级至高级版" }
+        features:
+          - text: { en: "Everything in Team Standard", zh: "包含团队标准版全部权益" }
+          - text: { en: "Priority resources at peak times", zh: "高峰期专属资源优先保障" }
+        sources: [https://bigmodel.cn/glm-coding, https://docs.bigmodel.cn/cn/coding-plan/team]
+        verified: 2026-12-07

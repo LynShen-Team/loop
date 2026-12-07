@@ -13,8 +13,8 @@ products:
     category: coding
     url: https://www.augmentcode.com
     note:
-      en: "Flat monthly price per account (not per seat), up to 50 seats. LLM usage billed at provider API list price plus a 40% service fee; compute has no fee. Top-ups pay as you go. No annual prices listed."
-      zh: "按账号固定月费（不按席位），最多 50 席。模型用量按厂商 API 原价加 40% 服务费，算力不加费。超出可充值。未列年付价。"
+      en: "Flat monthly price per account (not per seat), up to 50 seats. LLM usage billed at provider API list price plus a 40% service fee; compute has no fee. Included usage and top-ups are pooled across the team; top-ups pay as you go and are valid 12 months after purchase. No annual prices listed."
+      zh: "按账号固定月费（不按席位），最多 50 席。模型用量按厂商 API 原价加 40% 服务费，算力不加费。套餐用量和充值在团队内共用；超出可按量充值，充值 12 个月内有效。未列年付价。"
     plans:
       - id: standard
         name: Standard
@@ -26,7 +26,7 @@ products:
             per_seat: false
             note: { en: "Flat, up to 50 seats", zh: "固定价，最多 50 席" }
             source: https://www.augmentcode.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 20
           unit: usd
@@ -39,8 +39,9 @@ products:
           - text: { en: "$20 of usage a month; 50 concurrent sessions", zh: "每月 $20 用量；50 个并行会话" }
         features:
           - text: { en: "Context Engine, coding agent, CLI, MCP, Cosmos, daemon mode", zh: "上下文引擎、编程智能体、CLI、MCP、Cosmos、守护模式" }
+          - text: { en: "Usage analytics; SOC 2 Type II; no AI training on paid plans", zh: "用量分析；SOC 2 Type II；付费版不用数据训练 AI" }
         sources: [https://www.augmentcode.com/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: business
         name: Business
         audience: team
@@ -51,7 +52,7 @@ products:
             per_seat: false
             note: { en: "Flat, up to 50 seats", zh: "固定价，最多 50 席" }
             source: https://www.augmentcode.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 100
           unit: usd
@@ -65,4 +66,4 @@ products:
         features:
           - text: { en: "Same features as Standard", zh: "功能同 Standard" }
         sources: [https://www.augmentcode.com/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
