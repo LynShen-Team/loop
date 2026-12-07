@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:4cb446e988",
+   "type": "release-note",
+   "title": "DeepSeek V4 Pro 0813 rejects structured output",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-07T17:34:26Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T17:34:27Z"
+  },
+  {
    "id": "news:sdk-release:e6ac401a9b",
    "type": "sdk-release",
    "title": "Release v5.27.0",
@@ -5826,5 +5838,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T17:19:40Z"
+ "updated_at": "2026-12-07T17:34:39Z"
 }
