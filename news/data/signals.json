@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:openai/gpt35",
+   "canon": "gpt35",
+   "name": "GPT-3.5",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-06T00:55:53Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=50779738",
+     "seen_at": "2026-12-06T00:55:53Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen435ba3btee",
    "canon": "qwen435ba3btee",
    "name": "qwen4-35b-a3b:tee",
@@ -758,6 +775,23 @@
     "points": 62,
     "comments": 7,
     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+   }
+  },
+  {
+   "id": "news:discussion:5af780fbc1",
+   "type": "discussion",
+   "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-06T00:55:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=50779738",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-07T23:04:22Z",
+   "metrics": {
+    "points": 61,
+    "comments": 22,
+    "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
    }
   },
   {
@@ -6067,5 +6101,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T22:49:40Z"
+ "updated_at": "2026-12-07T23:04:41Z"
 }
