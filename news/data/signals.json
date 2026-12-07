@@ -312,6 +312,42 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:44c3015677",
+   "type": "release-note",
+   "title": "Custom model uploads: validation states, server-side validation, and resumable uploads",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-07T23:34:32Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T23:34:33Z"
+  },
+  {
+   "id": "news:release-note:99521196e5",
+   "type": "release-note",
+   "title": "Validation",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-07T23:34:32Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T23:34:33Z"
+  },
+  {
+   "id": "news:release-note:133849090a",
+   "type": "release-note",
+   "title": "firectl 1.8.29 and 1.8.30",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-07T23:34:32Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T23:34:33Z"
+  },
+  {
    "id": "news:release-note:5e74fb706d",
    "type": "release-note",
    "title": "Context API: subqueries for highlights",
@@ -6101,5 +6137,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T23:19:39Z"
+ "updated_at": "2026-12-07T23:34:40Z"
 }
