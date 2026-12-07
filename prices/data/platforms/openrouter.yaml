@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.74712
+        input: 0.73698
         output: 1.5146
         cache_read: 0.21
     sources:
@@ -1724,8 +1724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.5
-        output: 2.15
+        input: 0.25
+        output: 2
         cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b
@@ -3175,9 +3175,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.111
-        output: 0.835
-        cache_read: 0.1
+        input: 0.117
+        output: 0.878
+        cache_read: 0.105
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-07
@@ -4087,9 +4087,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.0375
-        output: 0.125
-        cache_read: 0.0075
+        input: 0.0356
+        output: 0.0784
+        cache_read: 0.03
       - tier: batch
         currency: USD
         input: 0.023
