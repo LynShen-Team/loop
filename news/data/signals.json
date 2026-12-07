@@ -3998,6 +3998,42 @@
    "seen_at": "2026-12-06T06:19:37Z"
   },
   {
+   "id": "news:release-note:781a71d351",
+   "type": "release-note",
+   "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
+   "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview.",
+   "provider": "azure",
+   "published_at": "2026-11-23T20:29:36Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581388",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:26Z"
+  },
+  {
+   "id": "news:release-note:588bbb5f3e",
+   "type": "release-note",
+   "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
+   "summary": "Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints.",
+   "provider": "azure",
+   "published_at": "2026-11-23T20:28:24Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581393",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:26Z"
+  },
+  {
+   "id": "news:release-note:6a06b7a422",
+   "type": "release-note",
+   "title": "[In preview] Public Preview: Use model router with AI Gateway",
+   "summary": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request.",
+   "provider": "azure",
+   "published_at": "2026-11-23T20:15:53Z",
+   "source_url": "https://azure.microsoft.com/updates?id=581398",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:26Z"
+  },
+  {
    "id": "news:release-note:ff8ef139e7",
    "type": "release-note",
    "title": "A more tailored Google Search that’s uniquely yours",
@@ -5155,6 +5191,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:f479c5d57c",
+   "type": "release-note",
+   "title": "The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-05T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d653bdd481",
+   "type": "release-note",
+   "title": "You can now set up an IP allowlist for your organization in the Claude Console, in beta.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-05T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:31a48a9c4a",
+   "type": "release-note",
+   "title": "You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-05T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:22Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:2ef7044f16",
    "type": "release-note",
    "title": "Voice remixing for Gemini 3.8 TTS",
@@ -5165,6 +5240,19 @@
    "source": "google-gemini-changelog",
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:369f79ab8c",
+   "type": "release-note",
+   "title": "We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-04T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-07T06:34:22Z",
    "date_only": true
   },
   {
@@ -5600,5 +5688,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T06:19:52Z"
+ "updated_at": "2026-12-07T06:34:38Z"
 }
