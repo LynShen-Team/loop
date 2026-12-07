@@ -1,10 +1,108 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T18:42:38Z",
+ "generated_at": "2026-12-07T21:03:25Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:new-model:upstage/solar-mini-4-260922",
+   "type": "new-model",
+   "title": "Solar Mini 4 (Upstage) added",
+   "title_zh": "新增 Solar Mini 4（Upstage）",
+   "summary": "Now tracked with its official price: $0.05 in / $0.2 out per 1M tokens. Released 2026-09-22.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 $0.05，输出 $0.2。发布于 2026-09-22。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/upstage/solar-mini-4-260922.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-260922",
+    "release_date": "2026-09-22",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.2,
+     "cache_read": 0.005,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:new-model:upstage/solar-mini-4-5",
+   "type": "new-model",
+   "title": "Solar Mini 4.5 (Upstage) added",
+   "title_zh": "新增 Solar Mini 4.5（Upstage）",
+   "summary": "Now tracked with its official price: $0.01 in / $0.04 out per 1M tokens. Released 2026-12-03.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 $0.01，输出 $0.04。发布于 2026-12-03。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/upstage/solar-mini-4-5.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-5",
+    "release_date": "2026-12-03",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.01,
+     "output": 0.04,
+     "cache_read": 0.001,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:upstage/solar-mini-4-5-preview:2026-12-07",
+   "type": "removed",
+   "title": "Solar Mini 4.5 Preview (Upstage) removed",
+   "title_zh": "移除 Solar Mini 4.5 Preview（Upstage）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-5-preview"
+   }
+  },
+  {
+   "id": "prices:removed:upstage/solar-mini-4:2026-12-07",
+   "type": "removed",
+   "title": "Solar Mini 4 (Upstage) removed",
+   "title_zh": "移除 Solar Mini 4（Upstage）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4"
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-07T18:42:38Z",
    "type": "price-change",
