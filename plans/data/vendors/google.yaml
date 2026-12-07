@@ -38,7 +38,7 @@ products:
             monthly: 0
             annual: null
             source: https://one.google.com/about/plans
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Chats: Auto only (routes between Gemini 4 Hydrogen and a fast, lightweight model)", zh: "对话：仅 Auto（在 Gemini 4 Hydrogen 与快速轻量模型间自动切换）" }
             source: https://support.google.com/gemini/answer/18648722?hl=en
@@ -59,7 +59,7 @@ products:
           - https://support.google.com/gemini/answer/16275805?hl=en
           - https://support.google.com/gemini/answer/18648722?hl=en
           - https://one.google.com/about/plans
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: ai-plus
         name: Google AI Plus
         audience: individual
@@ -72,7 +72,7 @@ products:
               en: "400 GB storage tier. A 2 TB tier is listed at $9.99/mo on one.google.com/about/plans. The plans page offers annual billing (\"save up to 16%\") but the annual figure was not shown."
               zh: "400 GB 存储档。one.google.com/about/plans 另列 2 TB 档 $9.99/月。页面有年付选项（“最多省 16%”），但未显示年付金额。"
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Chats: Auto, Gemini 4 Hydrogen", zh: "对话：Auto、Gemini 4 Hydrogen" }
             source: https://support.google.com/gemini/answer/18648722?hl=en
@@ -91,7 +91,7 @@ products:
         sources:
           - https://one.google.com/about/google-ai-plans/
           - https://support.google.com/gemini/answer/16275805?hl=en
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: ai-pro
         name: Google AI Pro
         audience: individual
@@ -104,7 +104,7 @@ products:
               en: "Annual figure from the page's savings calculator (\"Annual ($199.99)\")."
               zh: "年付金额取自页面节省计算器（“Annual ($199.99)”）。"
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Chats: Auto, Gemini 4 Hydrogen, Gemini 4 Neon", zh: "对话：Auto、Gemini 4 Hydrogen、Gemini 4 Neon" }
             source: https://support.google.com/gemini/answer/18648722?hl=en
@@ -128,7 +128,7 @@ products:
         sources:
           - https://one.google.com/about/google-ai-plans/
           - https://support.google.com/gemini/answer/16275805?hl=en
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: ai-ultra-5x
         name: Google AI Ultra 5x
         audience: individual
@@ -141,7 +141,7 @@ products:
               en: "Page states \"Ultra plans are billed monthly only.\""
               zh: "页面注明 Ultra 仅按月计费。"
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Chats: Auto, Gemini 4 Hydrogen, Neon, Carbon", zh: "对话：Auto、Gemini 4 Hydrogen、Neon、Carbon" }
             source: https://support.google.com/gemini/answer/18648722?hl=en
@@ -159,7 +159,7 @@ products:
         sources:
           - https://one.google.com/about/google-ai-plans/
           - https://support.google.com/gemini/answer/16275805?hl=en
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: ai-ultra-20x
         name: Google AI Ultra 20x
         audience: individual
@@ -172,7 +172,7 @@ products:
               en: "Page states \"Ultra plans are billed monthly only.\""
               zh: "页面注明 Ultra 仅按月计费。"
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Chats: Auto, Gemini 4 Hydrogen, Neon, Carbon", zh: "对话：Auto、Gemini 4 Hydrogen、Neon、Carbon" }
             source: https://support.google.com/gemini/answer/18648722?hl=en
@@ -190,7 +190,7 @@ products:
         sources:
           - https://one.google.com/about/google-ai-plans/
           - https://support.google.com/gemini/answer/16275805?hl=en
-        verified: 2026-11-30
+        verified: 2026-12-07
   - id: antigravity
     name: Google Antigravity
     name_zh: Google Antigravity
@@ -210,7 +210,7 @@ products:
             monthly: 0
             annual: null
             source: https://antigravity.google/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Gemini 4 Hydrogen", zh: "Gemini 4 Hydrogen" }
         limits:
@@ -218,7 +218,7 @@ products:
         features:
           - text: { en: "App, CLI, IDE extension and Python SDK; parallel background agents, subagents, browser use, scheduled tasks", zh: "应用、CLI、IDE 扩展、Python SDK；并行后台智能体、子智能体、浏览器操作、定时任务" }
         sources: [https://antigravity.google/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: ai-pro
         name: Google AI Pro
         audience: individual
@@ -229,7 +229,7 @@ products:
             annual: 199.99
             note: { en: "Price of the Google AI Pro plan (includes Gemini, storage etc.)", zh: "即 Google AI Pro 套餐价（含 Gemini、存储等）" }
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Gemini 4 Neon, Carbon, Hydrogen, Orchestrator", zh: "Gemini 4 Neon、Carbon、Hydrogen、Orchestrator" }
           - text: { en: "Claude Sonnet 5.5 and Opus 5.5 (thinking), not on free trials", zh: "Claude Sonnet 5.5、Opus 5.5（思考），试用期不可用" }
@@ -241,7 +241,7 @@ products:
         features:
           - text: { en: "/boost deep reasoning, multi-agent teams, Remote Control", zh: "/boost 深度推理、多智能体协作、远程控制" }
         sources: [https://antigravity.google/pricing, https://one.google.com/about/google-ai-plans/]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: ai-ultra
         name: Google AI Ultra
         audience: individual
@@ -252,7 +252,7 @@ products:
             annual: null
             note: { en: "From $99.99/mo (Ultra 5x); Ultra 20x costs more. Billed monthly only.", zh: "$99.99/月起（Ultra 5x），Ultra 20x 更贵。仅按月计费。" }
             source: https://one.google.com/about/google-ai-plans/
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Same as Pro, plus full access to third-party partner models", zh: "同 Pro，另可完整使用第三方合作模型" }
         limits:
@@ -261,7 +261,7 @@ products:
         features:
           - text: { en: "Everything in Pro", zh: "包含 Pro 全部功能" }
         sources: [https://antigravity.google/pricing, https://one.google.com/about/google-ai-plans/]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: business
         name: Business (Google Cloud)
         audience: team
@@ -272,7 +272,7 @@ products:
             per_seat: true
             note: { en: "Standard/Plus plans from $30/seat/month; pay-as-you-go with $0 seat fee also offered", zh: "Standard/Plus 每席每月 $30 起；另有 0 席位费的按量付费" }
             source: https://antigravity.google/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 10
           unit: usd
@@ -284,4 +284,4 @@ products:
           - text: { en: "Spend caps for API and subscription", zh: "API 与订阅均可设花费上限" }
         features: []
         sources: [https://antigravity.google/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07

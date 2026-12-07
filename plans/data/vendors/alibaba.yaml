@@ -33,18 +33,18 @@ products:
             annual: unverified
             note: { en: "The new-user price ¥19.5/month ended 2026-11-30.", zh: "新用户限时价 ¥19.5/月已于 2026-11-30 结束。" }
             source: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 20000
           unit: credits
           per: month
         models:
-          - text: { en: "Qwen (qwen4-max, qwen3.8-max …), DeepSeek V4/V4.1, GLM-5.3/5.2, Wan image/video", zh: "千问（qwen4-max、qwen3.8-max 等）、DeepSeek V4/V4.1、GLM-5.3/5.2、万相图像/视频" }
+          - text: { en: "Qwen (qwen4-max, qwen3.8-max …), DeepSeek V4/V4.1, GLM-5.4/5.3/5.2, Wan and HappyHorse image/video, decision-model", zh: "千问（qwen4-max、qwen3.8-max 等）、DeepSeek V4/V4.1、GLM-5.4/5.3/5.2、万相与 HappyHorse 图像/视频、decision-model" }
         limits:
           - text: { en: "20,000 Credits per month; 1–2 concurrent agents", zh: "每月 20,000 Credits；并发 Agent 1–2 个" }
         features: []
         sources: [https://help.aliyun.com/zh/model-studio/token-plan-personal-overview]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: essential
         name: Essential
         audience: individual
@@ -54,7 +54,7 @@ products:
             annual: unverified
             note: { en: "The new-user price ¥39.5/month ended 2026-11-30.", zh: "新用户限时价 ¥39.5/月已于 2026-11-30 结束。" }
             source: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 45000
           unit: credits
@@ -65,7 +65,7 @@ products:
           - text: { en: "45,000 Credits per month; 2–3 concurrent agents", zh: "每月 45,000 Credits；并发 Agent 2–3 个" }
         features: []
         sources: [https://help.aliyun.com/zh/model-studio/token-plan-personal-overview]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: standard
         name: Standard
         audience: individual
@@ -74,7 +74,7 @@ products:
             monthly: 139
             annual: unverified
             source: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 80000
           unit: credits
@@ -87,7 +87,7 @@ products:
           - text: { en: "Harness rights included (AgentStudio tools without Credits)", zh: "赠送 Harness 权益（调用 AgentStudio 工具不耗 Credits）" }
             source: https://help.aliyun.com/zh/model-studio/token-plan-user-guide/
         sources: [https://help.aliyun.com/zh/model-studio/token-plan-personal-overview]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: pro
         name: Pro
         audience: individual
@@ -97,7 +97,7 @@ products:
             annual: unverified
             note: { en: "Pro list price was cut on 2026-11-09.", zh: "Pro 目录价于 2026-11-09 下调。" }
             source: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 200000
           unit: credits
@@ -110,7 +110,7 @@ products:
           - text: { en: "Harness rights included", zh: "赠送 Harness 权益" }
             source: https://help.aliyun.com/zh/model-studio/token-plan-user-guide/
         sources: [https://help.aliyun.com/zh/model-studio/token-plan-personal-overview]
-        verified: 2026-12-02
+        verified: 2026-12-07
   - id: coding-plan
     name: Model Studio Coding Plan (legacy)
     name_zh: 百炼 Coding Plan（旧版）
@@ -129,7 +129,7 @@ products:
             annual: null
             note: { en: "First month ¥39.90 for first-time Pro subscribers (limited daily quota, replenished 09:30 UTC+8), then ¥200/month.", zh: "首次订阅 Pro 首月 ¥39.90（每日 09:30 补充名额），之后 ¥200/月。" }
             source: https://help.aliyun.com/zh/model-studio/coding-plan
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 90000
           unit: requests
@@ -142,7 +142,7 @@ products:
           - text: { en: "Coding tools only; scripted/API use prohibited", zh: "仅限编程工具，禁止脚本/API 调用" }
         features: []
         sources: [https://help.aliyun.com/zh/model-studio/coding-plan]
-        verified: 2026-12-02
+        verified: 2026-12-07
   - id: qoder
     name: Qoder (International)
     name_zh: Qoder（国际版）
@@ -162,7 +162,7 @@ products:
             annual: null
             tax: excluded
             source: https://qoder.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Basic models only", zh: "仅基础模型" }
         limits:
@@ -170,7 +170,7 @@ products:
           - text: { en: "Bring your own API key (BYOK)", zh: "支持自带 API Key（BYOK）" }
         features: []
         sources: [https://qoder.com/pricing, https://docs.qoder.com/account/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: lite
         name: Lite
         audience: individual
@@ -181,7 +181,7 @@ products:
             tax: excluded
             note: { en: "First month $4.9 for first-time subscribers (limited offer).", zh: "首次订阅首月 $4.9（限时）。" }
             source: https://qoder.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 1000
           unit: credits
@@ -193,7 +193,7 @@ products:
           - text: { en: "Priority at peak times", zh: "高峰期优先响应" }
         features: []
         sources: [https://qoder.com/pricing, https://docs.qoder.com/account/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: pro
         name: Pro
         audience: individual
@@ -204,7 +204,7 @@ products:
             tax: excluded
             note: { en: "First month $9.9 for first-time subscribers (limited offer).", zh: "首次订阅首月 $9.9（限时）。" }
             source: https://qoder.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 2000
           unit: credits
@@ -215,7 +215,7 @@ products:
           - text: { en: "2,000 base credits a month", zh: "每月基础 2,000 Credits" }
         features: []
         sources: [https://qoder.com/pricing, https://docs.qoder.com/account/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: pro-plus
         name: Pro+
         audience: individual
@@ -225,7 +225,7 @@ products:
             annual: "unverified"
             tax: excluded
             source: https://qoder.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 6000
           unit: credits
@@ -236,7 +236,7 @@ products:
           - text: { en: "6,000 base credits a month; first subscription gets 6,000 bonus", zh: "每月基础 6,000 Credits；首次订阅另送 6,000" }
         features: []
         sources: [https://qoder.com/pricing, https://docs.qoder.com/account/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: ultra
         name: Ultra
         audience: individual
@@ -246,7 +246,7 @@ products:
             annual: "unverified"
             tax: excluded
             source: https://qoder.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 20000
           unit: credits
@@ -257,7 +257,7 @@ products:
           - text: { en: "20,000 base credits a month", zh: "每月基础 20,000 Credits" }
         features: []
         sources: [https://qoder.com/pricing, https://docs.qoder.com/account/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
   - id: qoder-cn
     name: Qoder CN (formerly Lingma)
     name_zh: Qoder CN（原通义灵码）
@@ -277,7 +277,7 @@ products:
             monthly: 0
             annual: null
             source: https://qoder.com.cn/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models: []
         limits:
           - text: { en: "Limited trial quota (amount not published)", zh: "有限的体验额度（未公布具体数值）" }
@@ -285,7 +285,7 @@ products:
           - text: { en: "Two-week Pro trial with 300 credits", zh: "为期 2 周的专业版试用及 300 Credits" }
         features: []
         sources: [https://qoder.com.cn/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: pro
         name: Pro
         name_zh: 专业版
@@ -296,7 +296,7 @@ products:
             annual: 637.2
             note: { en: "Yearly ¥637.2 (10% off, shown on the yearly tab). First month ¥29.9 for first-time monthly buyers (limited offer).", zh: "年付 ¥637.2（9 折，年付页显示）。月付首购 ¥29.9（限时特价）。" }
             source: https://qoder.com.cn/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 2000
           unit: credits
@@ -311,7 +311,7 @@ products:
         features:
           - text: { en: "Qoder IDE, JetBrains plugin, CLI and the other Qoder CN products", zh: "Qoder IDE、JetBrains 插件、CLI 等 Qoder CN 全系列产品" }
         sources: [https://qoder.com.cn/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: advanced
         name: Advanced
         name_zh: 高级版
@@ -322,7 +322,7 @@ products:
             annual: 1825.2
             note: { en: "Yearly ¥1,825.2 (10% off, shown on the yearly tab).", zh: "年付 ¥1825.2（9 折，年付页显示）。" }
             source: https://qoder.com.cn/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 6000
           unit: credits
@@ -337,7 +337,7 @@ products:
         features:
           - text: { en: "Qoder IDE, JetBrains plugin, CLI and the other Qoder CN products", zh: "Qoder IDE、JetBrains 插件、CLI 等 Qoder CN 全系列产品" }
         sources: [https://qoder.com.cn/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: flagship
         name: Flagship
         name_zh: 旗舰版
@@ -348,7 +348,7 @@ products:
             annual: 6037.2
             note: { en: "Yearly ¥6,037.2 (10% off, shown on the yearly tab).", zh: "年付 ¥6037.2（9 折，年付页显示）。" }
             source: https://qoder.com.cn/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 20000
           unit: credits
@@ -363,4 +363,4 @@ products:
         features:
           - text: { en: "Qoder IDE, JetBrains plugin, CLI and the other Qoder CN products", zh: "Qoder IDE、JetBrains 插件、CLI 等 Qoder CN 全系列产品" }
         sources: [https://qoder.com.cn/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07

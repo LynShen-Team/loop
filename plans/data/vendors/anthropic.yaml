@@ -31,7 +31,7 @@ products:
             monthly: 0
             annual: null
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Sonnet and Haiku (no Opus, no Fable)", zh: "Sonnet 和 Haiku（无 Opus、无 Fable）" }
         limits:
@@ -41,7 +41,7 @@ products:
           - text: { en: "Web search, file creation, code execution, memory", zh: "联网搜索、生成文件、运行代码、记忆" }
           - text: { en: "Artifacts; Claude Design, Slides, Docs", zh: "Artifacts；Claude Design、Slides、Docs" }
         sources: [https://claude.com/pricing]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: pro
         name: Pro
         audience: individual
@@ -52,7 +52,7 @@ products:
             tax: excluded
             note: { en: "$17/month with annual subscription, $200 billed up front", zh: "年付折合每月 17 美元，一次付 200 美元" }
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Opus, Sonnet, Haiku", zh: "Opus、Sonnet、Haiku" }
           - text: { en: "Fable paid with usage credits (not in plan limits)", zh: "Fable 需用量额度付费（不计入套餐额度）" }
@@ -65,7 +65,7 @@ products:
           - text: { en: "Claude in Chrome and Microsoft 365", zh: "Chrome 与 Microsoft 365 中的 Claude" }
           - text: { en: "Usage credits beyond limits", zh: "超额可用用量额度" }
         sources: [https://claude.com/pricing]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: max
         name: Max
         audience: individual
@@ -76,7 +76,7 @@ products:
             tax: excluded
             note: { en: "Monthly billing only", zh: "仅月付" }
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Opus, Sonnet, Haiku", zh: "Opus、Sonnet、Haiku" }
           - text: { en: "Fable included, up to 50% of weekly limits", zh: "含 Fable，最多占周额度一半" }
@@ -87,7 +87,7 @@ products:
           - text: { en: "Priority access at high traffic times", zh: "高峰期优先使用" }
           - text: { en: "Early access to advanced features", zh: "高级功能抢先用" }
         sources: [https://claude.com/pricing, https://support.claude.com/en/articles/11049741-what-is-the-max-plan]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: ultra
         name: Ultra
         audience: individual
@@ -98,7 +98,7 @@ products:
             tax: excluded
             note: { en: "Monthly billing only; replaces Max 20x", zh: "仅月付；取代 Max 20x" }
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Opus, Sonnet, Haiku", zh: "Opus、Sonnet、Haiku" }
           - text: { en: "Fable included, up to 50% of weekly limits", zh: "含 Fable，最多占周额度一半" }
@@ -109,7 +109,7 @@ products:
           - text: { en: "$200 a month in API credits", zh: "每月 200 美元 API 额度" }
           - text: { en: "Priority access at high traffic times", zh: "高峰期优先使用" }
         sources: [https://claude.com/pricing, https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: team-standard
         name: Team Standard seat
         audience: team
@@ -120,7 +120,7 @@ products:
             per_seat: true
             note: { en: "$20/seat/month billed annually, $25 monthly; 2-150 seats", zh: "年付每席每月 20 美元，月付 25 美元；2-150 席" }
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Fable via usage credits", zh: "Fable 需用量额度" }
             source: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
@@ -132,7 +132,7 @@ products:
           - text: { en: "$20 API credits per seat, pooled, capped at $500/month", zh: "每席 20 美元 API 额度，合并计算，每月上限 500 美元" }
             source: https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans
         sources: [https://claude.com/pricing]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: team-premium
         name: Team Premium seat
         audience: team
@@ -143,7 +143,7 @@ products:
             per_seat: true
             note: { en: "$100/seat/month billed annually, $125 monthly", zh: "年付每席每月 100 美元，月付 125 美元" }
             source: https://claude.com/pricing
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Fable included like Max (up to 50% of weekly limits)", zh: "同 Max 含 Fable（最多占周额度一半）" }
             source: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
@@ -154,7 +154,7 @@ products:
           - text: { en: "$100 API credits per seat, pooled, capped at $500/month", zh: "每席 100 美元 API 额度，合并计算，每月上限 500 美元" }
             source: https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans
         sources: [https://claude.com/pricing]
-        verified: 2026-11-30
+        verified: 2026-12-07
   - id: claude-code
     name: Claude Code
     category: coding
@@ -171,7 +171,7 @@ products:
             tax: excluded
             note: { en: "$17/month with annual subscription, $200 billed up front", zh: "年付折合每月 17 美元，一次付 200 美元" }
             source: https://claude.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Opus, Sonnet, Haiku; Fable via usage credits", zh: "Opus、Sonnet、Haiku；Fable 需用量额度" }
         limits:
@@ -180,7 +180,7 @@ products:
         features:
           - text: { en: "Usage credits to keep working past limits", zh: "超额可用用量额度继续" }
         sources: [https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan, https://claude.com/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: max
         name: Max
         audience: individual
@@ -190,7 +190,7 @@ products:
             annual: null
             tax: excluded
             source: https://claude.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Fable included, up to 50% of weekly limits", zh: "含 Fable，最多占周额度一半" }
         limits:
@@ -199,7 +199,7 @@ products:
         features:
           - text: { en: "Usage credits to keep working past limits", zh: "超额可用用量额度继续" }
         sources: [https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan, https://claude.com/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: ultra
         name: Ultra
         audience: individual
@@ -209,7 +209,7 @@ products:
             annual: null
             tax: excluded
             source: https://claude.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Fable included, up to 50% of weekly limits", zh: "含 Fable，最多占周额度一半" }
         limits:
@@ -219,7 +219,7 @@ products:
         features:
           - text: { en: "Usage credits to keep working past limits", zh: "超额可用用量额度继续" }
         sources: [https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan, https://claude.com/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: team-standard
         name: Team Standard seat
         audience: team
@@ -230,7 +230,7 @@ products:
             per_seat: true
             note: { en: "$20/seat/month billed annually, $25 monthly", zh: "年付每席每月 20 美元，月付 25 美元" }
             source: https://claude.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Fable via usage credits", zh: "Fable 需用量额度" }
             source: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
@@ -242,7 +242,7 @@ products:
           - text: { en: "Admins can enable usage credits past limits", zh: "管理员可开启超额用量额度" }
             source: https://support.claude.com/en/articles/11845131
         sources: [https://claude.com/pricing, https://support.claude.com/en/articles/11845131]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: team-premium
         name: Team Premium seat
         audience: team
@@ -253,7 +253,7 @@ products:
             per_seat: true
             note: { en: "$100/seat/month billed annually, $125 monthly", zh: "年付每席每月 100 美元，月付 125 美元" }
             source: https://claude.com/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models:
           - text: { en: "Fable included like Max (up to 50% of weekly limits)", zh: "同 Max 含 Fable（最多占周额度一半）" }
             source: https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan
@@ -265,4 +265,4 @@ products:
           - text: { en: "Admins can enable usage credits past limits", zh: "管理员可开启超额用量额度" }
             source: https://support.claude.com/en/articles/11845131
         sources: [https://claude.com/pricing, https://support.claude.com/en/articles/11845131]
-        verified: 2026-12-02
+        verified: 2026-12-07
