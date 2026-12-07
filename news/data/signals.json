@@ -312,6 +312,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:47c6aeef91",
+   "type": "release-note",
+   "title": "Custom model uploads: server-side validation and resumable uploads",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-07T23:49:26Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T23:49:27Z"
+  },
+  {
    "id": "news:release-note:44c3015677",
    "type": "release-note",
    "title": "Custom model uploads: validation states, server-side validation, and resumable uploads",
@@ -6137,5 +6149,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T23:34:40Z"
+ "updated_at": "2026-12-07T23:49:37Z"
 }
