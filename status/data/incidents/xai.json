@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "ps_af5fc9e39d093d61",
+      "title": "Gmail connector errors in Grok Bot",
+      "url": "https://status.x.ai/grok-bot/ps_af5fc9e39d093d61",
+      "started_at": "2026-12-07T14:47:43Z",
+      "resolved_at": null,
+      "severity": "none",
+      "severity_raw": "info",
+      "components": [
+        "Grok Bot"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "ps_b8d31b3ae0d081ee",
       "title": "Degraded performance affecting Grok models",
       "url": "https://status.x.ai/automations/ps_b8d31b3ae0d081ee",
