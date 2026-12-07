@@ -239,6 +239,18 @@
    "seen_at": "2026-12-07T05:49:30Z"
   },
   {
+   "id": "news:article:03b434f8f3",
+   "type": "article",
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "summary": "模型、数据、训练框架都开源了",
+   "provider": null,
+   "published_at": "2026-12-07T04:55:49Z",
+   "source_url": "https://www.qbitai.com/2026/12/515669.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-07T06:04:33Z"
+  },
+  {
    "id": "news:sdk-release:17cfdde505",
    "type": "sdk-release",
    "title": "langchain-core==1.9.2",
@@ -5588,5 +5600,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T05:49:37Z"
+ "updated_at": "2026-12-07T06:04:38Z"
 }
