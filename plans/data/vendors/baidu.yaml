@@ -7,7 +7,7 @@ vendor:
   domains: [comate.baidu.com, baidu.com]
   pages:
     - url: https://comate.baidu.com/zh/pricing
-      note: 个人版 tab is the default; only monthly prices are shown
+      note: 个人版 tab is the default (monthly prices only); the 企业版 tab (enterprise seats) needs a click
 products:
   - id: comate
     name: Baidu Comate
@@ -15,8 +15,8 @@ products:
     category: coding
     url: https://comate.baidu.com
     note:
-      en: "Personal tiers on the pricing page. The pricing page shows no annual option. The Wenxin (文心 / 文小言) chat site shows no paid membership without signing in, so it is not listed."
-      zh: "定价页个人版档位；页面未列包年选项。文心（文心一言/文小言）网站未登录时不展示付费会员，未收录。"
+      en: "Personal tiers and the public-cloud enterprise seats from the pricing page. Personal tiers show no annual option. The 企业版 tab also lists an on-premises edition (¥2,500/user/year, 100 users minimum), not recorded; a banner shows \"¥289/双席位/月\" without terms, not recorded. The Wenxin (文心 / 文小言) chat site shows no paid membership without signing in, so it is not listed."
+      zh: "定价页个人版档位及企业公有云席位；个人版未列包年选项。企业版页签另有私有化专属版（¥2,500/人/年，100 人起购），未收录；页面横幅「¥289/双席位/月」未写明条件，未收录。文心（文心一言/文小言）网站未登录时不展示付费会员，未收录。"
     plans:
       - id: free
         name: Standard (Free)
@@ -28,7 +28,7 @@ products:
             monthly: 0
             annual: null
             source: https://comate.baidu.com/zh/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         models: []
         limits:
           - text: { en: "5,000 credits once on first sign-up", zh: "首次注册赠送 5000 积分" }
@@ -37,7 +37,7 @@ products:
           - text: { en: "Spec mode; Figma to code; Mission mode", zh: "Spec 模式；Figma 转代码；Mission 工作模式" }
           - text: { en: "Custom agents, skills and rules", zh: "自定义智能体、技能、规则" }
         sources: [https://comate.baidu.com/zh/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: pro
         name: Pro
         name_zh: 个人专业版
@@ -48,7 +48,7 @@ products:
             annual: null
             note: { en: "Page shows ¥59/month only; whether it auto-renews is not stated there.", zh: "页面仅显示 ¥59/月，未说明是否为连续包月。" }
             source: https://comate.baidu.com/zh/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 25000
           unit: credits
@@ -61,8 +61,9 @@ products:
         features:
           - text: { en: "Everything in Free", zh: "包含标准版全部功能" }
           - text: { en: "High concurrency; dedicated inference service", zh: "高并发支持；专用推理服务" }
+          - text: { en: "24/7 AI customer service", zh: "7×24h 智能客服" }
         sources: [https://comate.baidu.com/zh/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
       - id: max
         name: Max
         name_zh: 个人旗舰版
@@ -73,7 +74,7 @@ products:
             annual: null
             note: { en: "Page shows ¥199/month only.", zh: "页面仅显示 ¥199/月。" }
             source: https://comate.baidu.com/zh/pricing
-            verified: 2026-12-02
+            verified: 2026-12-07
         quota:
           amount: 100000
           unit: credits
@@ -87,5 +88,51 @@ products:
         features:
           - text: { en: "Everything in Pro", zh: "包含专业版全部功能" }
           - text: { en: "Early access to new features", zh: "优先体验新功能" }
+          - text: { en: "24/7 AI customer service", zh: "7×24h 智能客服" }
         sources: [https://comate.baidu.com/zh/pricing]
-        verified: 2026-12-02
+        verified: 2026-12-07
+      - id: enterprise-pro
+        name: Enterprise Cloud Pro
+        name_zh: 企业公有云·专业版
+        audience: team
+        prices:
+          - currency: CNY
+            monthly: 150
+            annual: null
+            per_seat: true
+            note: { en: "¥150 per user per month, from 1 seat; includes ¥72 of model credit per seat per month. Shown on the 企业版 tab; no annual price shown.", zh: "¥150/人/月，1 人起购；每席每月含模型额度 ¥72。见企业版页签；未列年付价。" }
+            source: https://comate.baidu.com/zh/pricing
+            verified: 2026-12-07
+        models:
+          - text: { en: "Official models, switch freely; early access to leading Chinese models; third-party model API configuration", zh: "官方模型无缝切换；优先体验国内 SOTA 模型；第三方模型 API 配置" }
+        limits:
+          - text: { en: "¥72 of model credit per seat per month", zh: "每席每月含模型额度 ¥72" }
+          - text: { en: "Free Auto-Free mode without limit when credit runs out", zh: "无额度时自动切换，免费不限额使用 Auto-Free 模式" }
+        features:
+          - text: { en: "Coding agent, Spec mode, Figma to code, Mission mode; high concurrency; dedicated inference", zh: "编程智能体、Spec 模式、Figma 转代码、Mission 工作模式；高并发；企业专用推理服务" }
+          - text: { en: "Enterprise security, member and permission management, org rules, knowledge sets, usage analytics", zh: "企业级安全管控、成员与权限管理、组织规则与指令、企业问答/续写知识集、企业数据统计与分析" }
+          - text: { en: "24/7 AI customer service, dedicated support, online training, WeCom group support", zh: "7×24h 智能客服、专属客户服务、线上培训课程、企业微信群技术支持" }
+        sources: [https://comate.baidu.com/zh/pricing]
+        verified: 2026-12-07
+      - id: enterprise-max
+        name: Enterprise Cloud Max
+        name_zh: 企业公有云·旗舰版
+        audience: team
+        prices:
+          - currency: CNY
+            monthly: 358
+            annual: null
+            per_seat: true
+            note: { en: "¥358 per user per month, from 1 seat; includes ¥283 of model credit per seat per month; 30-day free trial. No annual price shown.", zh: "¥358/人/月，1 人起购；每席每月含模型额度 ¥283；30 天免费体验。未列年付价。" }
+            source: https://comate.baidu.com/zh/pricing
+            verified: 2026-12-07
+        models:
+          - text: { en: "Official models, switch freely; access to top-tier (超级) SOTA models; third-party model API configuration", zh: "官方模型无缝切换；超级 SOTA 模型权限；第三方模型 API 配置" }
+        limits:
+          - text: { en: "¥283 of model credit per seat per month", zh: "每席每月含模型额度 ¥283" }
+          - text: { en: "Free Auto-Free mode without limit when credit runs out", zh: "无额度时自动切换，免费不限额使用 Auto-Free 模式" }
+        features:
+          - text: { en: "Everything in Enterprise Cloud Pro", zh: "包含企业公有云·专业版全部功能" }
+          - text: { en: "Agent Hub and Deepwiki (code-to-docs)", zh: "Agent Hub 智能体基建、Deepwiki 代码生成文档" }
+        sources: [https://comate.baidu.com/zh/pricing]
+        verified: 2026-12-07
