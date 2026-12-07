@@ -1,10 +1,115 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T17:42:35Z",
+ "generated_at": "2026-12-07T18:12:39Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-07T18:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.7674 → $0.74712, output $1.5851 → $1.5146 (per 1M tokens).",
+   "summary_zh": "输入 $0.7674 → $0.74712，输出 $1.5851 → $1.5146（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T18:12:39Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.7674,
+     "output": 1.5851,
+     "cache_read": 0.21,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.74712,
+     "output": 1.5146,
+     "cache_read": 0.21,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-07T18:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.117 → $0.111, output $0.878 → $0.835, cache read $0.105 → $0.1 (per 1M tokens).",
+   "summary_zh": "输入 $0.117 → $0.111，输出 $0.878 → $0.835，缓存读取 $0.105 → $0.1（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T18:12:39Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.117,
+     "output": 0.878,
+     "cache_read": 0.105,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.111,
+     "output": 0.835,
+     "cache_read": 0.1,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-5.3-flash:2026-12-07T18:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 5.3 Flash price changed",
+   "title_zh": "OpenRouter：GLM 5.3 Flash 调价",
+   "summary": "input $0.0356 → $0.0375, output $0.0815 → $0.125, cache read $0.03 → $0.0075 (per 1M tokens).",
+   "summary_zh": "输入 $0.0356 → $0.0375，输出 $0.0815 → $0.125，缓存读取 $0.03 → $0.0075（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-07T18:12:39Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-5.3-flash",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0356,
+     "output": 0.0815,
+     "cache_read": 0.03,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0375,
+     "output": 0.125,
+     "cache_read": 0.0075,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:platform-listing:openrouter/inclusionai/ling-3.2-flash:2026-12-07",
    "type": "platform-listing",
