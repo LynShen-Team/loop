@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:alibaba/qwen435ba3btee",
+   "canon": "qwen435ba3btee",
+   "name": "qwen4-35b-a3b:tee",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-04T02:21:08Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+     "seen_at": "2026-12-04T02:21:08Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen435b",
    "canon": "qwen435b",
    "name": "Qwen4-35B",
@@ -223,9 +240,84 @@
      "seen_at": "2026-08-26T13:59:01Z"
     }
    ]
+  },
+  {
+   "id": "news:new-model:zhipu/glm52tee",
+   "canon": "glm52tee",
+   "name": "glm-5.2:tee",
+   "provider": "zhipu",
+   "status": "unconfirmed",
+   "first_seen": "2026-06-16T17:45:30Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/z-ai/glm-5.2:tee",
+     "seen_at": "2026-06-16T17:45:30Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:zhipu/glm51tee",
+   "canon": "glm51tee",
+   "name": "glm-5.1:tee",
+   "provider": "zhipu",
+   "status": "unconfirmed",
+   "first_seen": "2026-04-07T16:07:05Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+     "seen_at": "2026-04-07T16:07:05Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemma426ba4bittee",
+   "canon": "gemma426ba4bittee",
+   "name": "gemma-4-26b-a4b-it:tee",
+   "provider": "google",
+   "status": "unconfirmed",
+   "first_seen": "2026-04-03T14:53:09Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+     "seen_at": "2026-04-03T14:53:09Z"
+    }
+   ]
   }
  ],
  "posts": [
+  {
+   "id": "news:release-note:5e74fb706d",
+   "type": "release-note",
+   "title": "Context API: subqueries for highlights",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-07T22:49:27Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T22:49:28Z"
+  },
+  {
+   "id": "news:article:dea5f1765b",
+   "type": "article",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields.",
+   "provider": null,
+   "published_at": "2026-12-07T22:09:17Z",
+   "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-07T22:49:36Z"
+  },
   {
    "id": "news:sdk-release:ef0934ad93",
    "type": "sdk-release",
@@ -261,6 +353,18 @@
    "source": "the-verge-ai",
    "class": "media",
    "seen_at": "2026-12-07T18:34:31Z"
+  },
+  {
+   "id": "news:release-note:b2cf0c19ee",
+   "type": "release-note",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "provider": "google",
+   "published_at": "2026-12-07T18:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-07T22:49:17Z"
   },
   {
    "id": "news:release-note:4cb446e988",
@@ -361,6 +465,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-07T15:49:31Z"
+  },
+  {
+   "id": "news:article:87b6f02bba",
+   "type": "article",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversati…",
+   "provider": null,
+   "published_at": "2026-12-07T15:47:33Z",
+   "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-07T22:49:33Z"
   },
   {
    "id": "news:release-note:9df9ac2f43",
@@ -1617,6 +1733,18 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-03T17:49:26Z"
+  },
+  {
+   "id": "news:article:0985784eb2",
+   "type": "article",
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.",
+   "provider": null,
+   "published_at": "2026-12-03T17:43:50Z",
+   "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-07T22:49:36Z"
   },
   {
    "id": "news:sdk-release:9db69b117b",
@@ -4360,6 +4488,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:f78e521104",
+   "type": "release-note",
+   "title": "Managed Agents 运行中引导",
+   "summary": null,
+   "provider": "zhipu",
+   "published_at": "2026-11-23T15:59:59Z",
+   "source_url": "https://docs.bigmodel.cn/cn/update/new-releases",
+   "source": "zhipu-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T22:49:14Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:598981f57b",
    "type": "release-note",
    "title": "Connected intelligence for in-house legal",
@@ -5926,5 +6067,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T19:04:46Z"
+ "updated_at": "2026-12-07T22:49:40Z"
 }
