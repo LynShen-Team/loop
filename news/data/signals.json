@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:4748de11d0",
+   "type": "article",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
+   "provider": null,
+   "published_at": "2026-12-07T05:33:18Z",
+   "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-07T05:49:30Z"
+  },
+  {
    "id": "news:sdk-release:17cfdde505",
    "type": "sdk-release",
    "title": "langchain-core==1.9.2",
@@ -5576,5 +5588,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T05:34:40Z"
+ "updated_at": "2026-12-07T05:49:37Z"
 }
