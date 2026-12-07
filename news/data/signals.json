@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:e6ac401a9b",
+   "type": "sdk-release",
+   "title": "Release v5.27.0",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T17:05:26Z",
+   "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "source": "transformers-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T17:19:36Z"
+  },
+  {
    "id": "news:sdk-release:0e1ee33088",
    "type": "sdk-release",
    "title": "v5.27.0",
@@ -5814,5 +5826,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T17:04:41Z"
+ "updated_at": "2026-12-07T17:19:40Z"
 }
