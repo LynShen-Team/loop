@@ -1525,6 +1525,32 @@ models:
     verified: 2026-11-30
     notes: Priority (1.75x) and Flex (0.5x) tiers are also offered.
 
+  - id: zai.glm-5.4
+    name: GLM 5.4
+    canonical: zhipu/glm-5.4
+    status: active
+    prices:
+      - currency: USD
+        input: 1.4
+        output: 4.4
+        cache_write: 1.75
+        cache_write_ttl: 30m
+        cache_read: 0.26
+        note: Global cross-Region inference.
+      - region: geo
+        currency: USD
+        input: 1.54
+        output: 4.84
+        cache_write: 1.925
+        cache_write_ttl: 30m
+        cache_read: 0.286
+        note: US Geo cross-Region inference.
+    sources:
+      pricing: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html
+      specs: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html
+    verified: 2026-12-08
+    notes: Cross-Region inference only (us.zai.glm-5.4 / global.zai.glm-5.4). Prices are from the model card's Standard-tier table.
+
   - id: zai.glm-5.3
     name: GLM 5.3
     canonical: zhipu/glm-5.3
