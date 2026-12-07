@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, rmSync, mkdirSync
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, allFiles, loadFile } from './lib.mjs';
+import { looksStructured, readPlain } from '../../scripts/lib/watch-fetch.mjs';
 
 const SNAP_DIR = join(ROOT, 'watch', 'snapshots');
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36';
@@ -72,6 +73,29 @@ async function fetchPage(browser, url) {
   }
 }
 
+// JSON APIs and downloadable price files are read with plain HTTP (see scripts/lib/watch-fetch.mjs); everything
+// else is rendered in the browser. A browser that refuses with "Download is starting" falls back to plain HTTP too.
+async function readPage(browser, pg) {
+  let plain = looksStructured(pg.url) ? await readPlain(pg.url, { ua: UA }) : null;
+  if (!plain || plain.html) {
+    try {
+      plain = { text: await fetchPage(browser, pg.url) };
+    } catch (e) {
+      if (!/Download is starting/i.test(String(e.message))) throw e;
+      plain = await readPlain(pg.url, { ua: UA });
+      if (plain.html) throw e;
+    }
+  }
+  if (plain.lines) {
+    const res = pg.ignore.map((r) => new RegExp(r));
+    return plain.lines.filter((l) => !res.some((r) => r.test(l)));
+  }
+  const norm = normalize(plain.text, pg.ignore);
+  if (norm.length < MIN_LINES || (pg.expectPrices && !PRICE_HINT.test(norm.join('\n'))))
+    throw new Error(`page loaded but no prices found (${norm.length} lines) — blocked, empty or redesigned`);
+  return norm;
+}
+
 function gitDiff(file) {
   try {
     return execFileSync('git', ['diff', '--no-color', '-U1', '--', file], { cwd: ROOT, encoding: 'utf8' });
@@ -96,24 +120,27 @@ async function main() {
     const doc = loadFile(file);
     const p = doc.provider;
     if (only.length && !only.includes(p.id)) continue;
-    for (const pg of p.pricing_pages) pages.push({ provider: p.id, url: pg.url, ignore: pg.ignore || [], expectPrices: pg.expect_prices !== false, id: pageId(p.id, pg.url) });
+    for (const pg of p.pricing_pages) pages.push({ provider: p.id, url: pg.url, ignore: pg.ignore || [], expectPrices: pg.expect_prices !== false, id: pageId(p.id, pg.url), skip: pg.skip_watch || null });
   }
   mkdirSync(SNAP_DIR, { recursive: true });
 
   const { chromium } = await import('playwright');
   const browser = await chromium.launch({ args: ['--disable-blink-features=AutomationControlled'] });
-  const report = { date: new Date().toISOString().slice(0, 10), checked: pages.length, ok: [], changed: [], added: [], removed: [], failed: [] };
+  const report = { date: new Date().toISOString().slice(0, 10), checked: 0, ok: [], changed: [], added: [], removed: [], failed: [], skipped: [] };
   try {
     for (const pg of pages) {
+      // Pages that cannot be read from GitHub's runners at all (e.g. region-blocked) carry skip_watch: <reason>.
+      if (pg.skip) {
+        report.skipped.push({ provider: pg.provider, url: pg.url, reason: pg.skip });
+        console.log(`- ${pg.provider} ${pg.url} (skipped: ${pg.skip})`);
+        continue;
+      }
+      report.checked++;
       let lines = null;
       let error = null;
       for (let attempt = 1; attempt <= 3 && !lines; attempt++) {
         try {
-          const text = await fetchPage(browser, pg.url);
-          const norm = normalize(text, pg.ignore);
-          if (norm.length < MIN_LINES || (pg.expectPrices && !PRICE_HINT.test(norm.join('\n'))))
-            throw new Error(`page loaded but no prices found (${norm.length} lines) — blocked, empty or redesigned`);
-          lines = norm;
+          lines = await readPage(browser, pg);
         } catch (e) {
           error = String(e.message || e).split('\n')[0].slice(0, 300);
           if (attempt < 3) await new Promise((r) => setTimeout(r, 4000 * attempt));
@@ -176,7 +203,7 @@ async function main() {
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, stepSummary(report));
   console.log(
     `\nchecked ${report.checked}: ${report.ok.length} unchanged, ${report.changed.length} changed, ` +
-      `${report.added.length} new, ${report.removed.length} removed, ${report.failed.length} failed`,
+      `${report.added.length} new, ${report.removed.length} removed, ${report.failed.length} failed, ${report.skipped.length} skipped`,
   );
 }
 
@@ -220,6 +247,7 @@ function stepSummary(r) {
     ...r.added.map((c) => `| ${c.provider} | new snapshot | ${c.url} |`),
     ...r.failed.map((c) => `| ${c.provider} | **failed**: ${c.error.replace(/\|/g, '/')} | ${c.url} |`),
     ...r.ok.map((c) => `| ${c.provider} | unchanged | ${c.url} |`),
+    ...r.skipped.map((c) => `| ${c.provider} | skipped: ${c.reason.replace(/\|/g, '/')} | ${c.url} |`),
   ];
   return `## Price page check ${r.date}\n\n| provider | result | page |\n|---|---|---|\n${rows.join('\n')}\n`;
 }

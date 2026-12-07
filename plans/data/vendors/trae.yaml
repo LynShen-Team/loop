@@ -9,6 +9,7 @@ vendor:
     - url: https://www.trae.ai/pricing
       note: Default view is Monthly; Yearly needs a toggle click
     - url: https://www.trae.cn/pricing
+      skip_watch: trae.cn answers browsers outside mainland China with HTTP 403 (抱歉，您当前区域不支持访问), so the check cannot read it from GitHub's runners; check it by hand from China.
       note: Single view; cards show a "低至" price and an original price without saying which billing option the 低至 price is; FAQ mentions 单月, 连续包月 and 年费
 products:
   - id: trae

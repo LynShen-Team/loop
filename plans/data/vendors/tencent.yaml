@@ -9,6 +9,7 @@ vendor:
     - url: https://www.codebuddy.cn/pricing/
       note: copilot.tencent.com/pricing redirects here; default view is 连续包月, 月付 and 连续包年 need tab clicks; 旗舰版 is behind 切换旗舰版
     - url: https://www.codebuddy.ai/pricing
+      skip_watch: codebuddy.ai does not accept connections from GitHub's runners (TCP connect times out on every URL of the site, checked 2026-12-08), so the check cannot read it; check it by hand.
       note: Default view is 月付 with a first-month offer; 年付 needs a tab click
 products:
   - id: codebuddy
