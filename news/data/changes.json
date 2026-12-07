@@ -1,10 +1,454 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T21:07:26Z",
+ "generated_at": "2026-12-07T21:13:14Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:platform-listing:aliyun-bailian/MiniMax/MiniMax-M4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Alibaba Cloud Model Studio lists MiniMax-M4 (MiniMax)",
+   "title_zh": "Alibaba Cloud Model Studio 上架 MiniMax-M4 (MiniMax)",
+   "summary": "Reference price on Alibaba Cloud Model Studio: ¥5 in / ¥20 out per 1M tokens.",
+   "summary_zh": "Alibaba Cloud Model Studio 参考价：每百万 token 输入 ¥5，输出 ¥20。",
+   "provider": "aliyun-bailian",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "aliyun-bailian/MiniMax/MiniMax-M4",
+    "canonical": "minimax/MiniMax-M4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 5,
+     "output": 20,
+     "cache_read": null,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:aliyun-bailian/ZHIPU/GLM-5.4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Alibaba Cloud Model Studio lists GLM-5.4 (Zhipu)",
+   "title_zh": "Alibaba Cloud Model Studio 上架 GLM-5.4 (Zhipu)",
+   "summary": "Reference price on Alibaba Cloud Model Studio: ¥8 in / ¥28 out per 1M tokens.",
+   "summary_zh": "Alibaba Cloud Model Studio 参考价：每百万 token 输入 ¥8，输出 ¥28。",
+   "provider": "aliyun-bailian",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "aliyun-bailian/ZHIPU/GLM-5.4",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 8,
+     "output": 28,
+     "cache_read": null,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:aliyun-bailian/stepfun/step-5:2026-12-07",
+   "type": "platform-listing",
+   "title": "Alibaba Cloud Model Studio lists Step 5",
+   "title_zh": "Alibaba Cloud Model Studio 上架 Step 5",
+   "summary": "Reference price on Alibaba Cloud Model Studio: ¥7 in / ¥20 out per 1M tokens.",
+   "summary_zh": "Alibaba Cloud Model Studio 参考价：每百万 token 输入 ¥7，输出 ¥20。",
+   "provider": "aliyun-bailian",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "aliyun-bailian/stepfun/step-5",
+    "canonical": "stepfun/step-5",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 7,
+     "output": 20,
+     "cache_read": null,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:amazon-bedrock/zai.glm-5.4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Amazon Bedrock lists GLM 5.4",
+   "title_zh": "Amazon Bedrock 上架 GLM 5.4",
+   "summary": "Reference price on Amazon Bedrock: $1.4 in / $4.4 out per 1M tokens.",
+   "summary_zh": "Amazon Bedrock 参考价：每百万 token 输入 $1.4，输出 $4.4。",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "amazon-bedrock/zai.glm-5.4",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 1.4,
+     "output": 4.4,
+     "cache_read": 0.26,
+     "cache_write": 1.75
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:baidu-qianfan/glm-5.4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Baidu AI Cloud Qianfan lists GLM-5.4",
+   "title_zh": "Baidu AI Cloud Qianfan 上架 GLM-5.4",
+   "summary": "Reference price on Baidu AI Cloud Qianfan: ¥8 in / ¥28 out per 1M tokens.",
+   "summary_zh": "Baidu AI Cloud Qianfan 参考价：每百万 token 输入 ¥8，输出 ¥28。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/glm-5.4",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 8,
+     "output": 28,
+     "cache_read": 2,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:baidu-qianfan/minimax-m4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Baidu AI Cloud Qianfan lists MiniMax-M4",
+   "title_zh": "Baidu AI Cloud Qianfan 上架 MiniMax-M4",
+   "summary": "Reference price on Baidu AI Cloud Qianfan: ¥5 in / ¥20 out per 1M tokens.",
+   "summary_zh": "Baidu AI Cloud Qianfan 参考价：每百万 token 输入 ¥5，输出 ¥20。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/minimax-m4",
+    "canonical": "minimax/MiniMax-M4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 5,
+     "output": 20,
+     "cache_read": 0.3,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:huawei-cloud/glm-5.4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Huawei Cloud MaaS lists GLM-5.4",
+   "title_zh": "Huawei Cloud MaaS 上架 GLM-5.4",
+   "summary": "Reference price on Huawei Cloud MaaS: ¥8 in / ¥28 out per 1M tokens.",
+   "summary_zh": "Huawei Cloud MaaS 参考价：每百万 token 输入 ¥8，输出 ¥28。",
+   "provider": "huawei-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://support.huaweicloud.com/price-maas/price-maas-0002.html",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "huawei-cloud/glm-5.4",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 8,
+     "output": 28,
+     "cache_read": 2,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:tencent-cloud/glm-5.4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Tencent Cloud TokenHub lists GLM-5.4",
+   "title_zh": "Tencent Cloud TokenHub 上架 GLM-5.4",
+   "summary": "Reference price on Tencent Cloud TokenHub: ¥8 in / ¥28 out per 1M tokens.",
+   "summary_zh": "Tencent Cloud TokenHub 参考价：每百万 token 输入 ¥8，输出 ¥28。",
+   "provider": "tencent-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.tencent.com/document/product/1823/130055",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "tencent-cloud/glm-5.4",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 8,
+     "output": 28,
+     "cache_read": 2,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:tencent-cloud/minimax-m4:2026-12-07",
+   "type": "platform-listing",
+   "title": "Tencent Cloud TokenHub lists MiniMax-M4",
+   "title_zh": "Tencent Cloud TokenHub 上架 MiniMax-M4",
+   "summary": "Reference price on Tencent Cloud TokenHub: ¥5 in / ¥20 out per 1M tokens.",
+   "summary_zh": "Tencent Cloud TokenHub 参考价：每百万 token 输入 ¥5，输出 ¥20。",
+   "provider": "tencent-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.tencent.com/document/product/1823/130055",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "tencent-cloud/minimax-m4",
+    "canonical": "minimax/MiniMax-M4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 5,
+     "output": 20,
+     "cache_read": 0.3,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:tencent-cloud/step-5:2026-12-07",
+   "type": "platform-listing",
+   "title": "Tencent Cloud TokenHub lists Step 5",
+   "title_zh": "Tencent Cloud TokenHub 上架 Step 5",
+   "summary": "Reference price on Tencent Cloud TokenHub: ¥7 in / ¥20 out per 1M tokens.",
+   "summary_zh": "Tencent Cloud TokenHub 参考价：每百万 token 输入 ¥7，输出 ¥20。",
+   "provider": "tencent-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.tencent.com/document/product/1823/130055",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "tencent-cloud/step-5",
+    "canonical": "stepfun/step-5",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 7,
+     "output": 20,
+     "cache_read": 0.7,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:together/stepfun-ai/Step-5:2026-12-07",
+   "type": "platform-listing",
+   "title": "Together AI lists StepFun Step 5",
+   "title_zh": "Together AI 上架 StepFun Step 5",
+   "summary": "Reference price on Together AI: $1 in / $2.7 out per 1M tokens.",
+   "summary_zh": "Together AI 参考价：每百万 token 输入 $1，输出 $2.7。",
+   "provider": "together",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://docs.together.ai/docs/serverless-models",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "together/stepfun-ai/Step-5",
+    "canonical": "stepfun/step-5",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 1,
+     "output": 2.7,
+     "cache_read": 0.1,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:platform-listing:volcengine-ark/glm-5-4-261123:2026-12-07",
+   "type": "platform-listing",
+   "title": "Volcano Engine Ark lists GLM-5.4",
+   "title_zh": "Volcano Engine Ark 上架 GLM-5.4",
+   "summary": "Reference price on Volcano Engine Ark: ¥8 in / ¥28 out per 1M tokens.",
+   "summary_zh": "Volcano Engine Ark 参考价：每百万 token 输入 ¥8，输出 ¥28。",
+   "provider": "volcengine-ark",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://www.volcengine.com/docs/82379/1544106",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "volcengine-ark/glm-5-4-261123",
+    "canonical": "zhipu/glm-5.4",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 8,
+     "output": 28,
+     "cache_read": 2,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:baidu-qianfan/deepseek-v4-pro-0813:2026-12-07T21:13:14Z",
+   "type": "price-change",
+   "title": "Baidu AI Cloud Qianfan: DeepSeek V4 Pro 0813 price changed",
+   "title_zh": "Baidu AI Cloud Qianfan：DeepSeek V4 Pro 0813 调价",
+   "summary": "cache read – → ¥0.3 (per 1M tokens).",
+   "summary_zh": "缓存读取 – → ¥0.3（每百万 token）。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/deepseek-v4-pro-0813",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 9,
+     "output": 27,
+     "cache_read": null,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 9,
+     "output": 27,
+     "cache_read": 0.3,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:baidu-qianfan/deepseek-v4-flash-0731:2026-12-07",
+   "type": "removed",
+   "title": "Baidu AI Cloud Qianfan no longer lists DeepSeek V4 Flash 0731",
+   "title_zh": "Baidu AI Cloud Qianfan 下架 DeepSeek V4 Flash 0731",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/deepseek-v4-flash-0731"
+   }
+  },
+  {
+   "id": "prices:removed:baidu-qianfan/glm-5.1:2026-12-07",
+   "type": "removed",
+   "title": "Baidu AI Cloud Qianfan no longer lists GLM-5.1",
+   "title_zh": "Baidu AI Cloud Qianfan 下架 GLM-5.1",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/glm-5.1"
+   }
+  },
+  {
+   "id": "prices:removed:baidu-qianfan/glm-5:2026-12-07",
+   "type": "removed",
+   "title": "Baidu AI Cloud Qianfan no longer lists GLM-5",
+   "title_zh": "Baidu AI Cloud Qianfan 下架 GLM-5",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "baidu-qianfan",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "baidu-qianfan/glm-5"
+   }
+  },
+  {
+   "id": "prices:removed:huawei-cloud/deepseek-v4.1-flash:2026-12-07",
+   "type": "removed",
+   "title": "Huawei Cloud MaaS no longer lists DeepSeek V4.1 Flash",
+   "title_zh": "Huawei Cloud MaaS 下架 DeepSeek V4.1 Flash",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "huawei-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://support.huaweicloud.com/price-maas/price-maas-0002.html",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "huawei-cloud/deepseek-v4.1-flash"
+   }
+  },
+  {
+   "id": "prices:removed:tencent-cloud/minimax-m2.7:2026-12-07",
+   "type": "removed",
+   "title": "Tencent Cloud TokenHub no longer lists MiniMax-M2.7",
+   "title_zh": "Tencent Cloud TokenHub 下架 MiniMax-M2.7",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "tencent-cloud",
+   "published_at": "2026-12-07T21:13:14Z",
+   "source_url": "https://cloud.tencent.com/document/product/1823/130055",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "tencent-cloud/minimax-m2.7"
+   }
+  },
   {
    "id": "prices:deprecation:google/gemini-4-argon:2026-12-07",
    "type": "deprecation",
