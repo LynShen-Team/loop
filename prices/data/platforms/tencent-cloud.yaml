@@ -417,7 +417,6 @@ models:
     sources:
       pricing: https://cloud.tencent.com/document/product/1823/130055
     verified: 2026-12-08
-    notes: "The maker file does not list this model."
 
   - id: minimax-m3.1-flash
     name: "MiniMax-M3.1-Flash"

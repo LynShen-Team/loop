@@ -608,7 +608,7 @@ models:
       pricing: https://help.aliyun.com/zh/model-studio/model-pricing
     verified: 2026-12-08
     unverified: [cache_read]
-    notes: "Served by 稀宇科技 (MiniMax) through Bailian; 华北2（北京） only. Page says context-cache discounts apply but gives no per-model cached-input price. The maker file does not list this model."
+    notes: "Served by 稀宇科技 (MiniMax) through Bailian; 华北2（北京） only. Page says context-cache discounts apply but gives no per-model cached-input price."
 
   - id: MiniMax/MiniMax-M3.1-Flash
     name: "MiniMax-M3.1-Flash (MiniMax)"

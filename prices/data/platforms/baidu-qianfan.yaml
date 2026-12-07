@@ -111,7 +111,7 @@ models:
       pricing: https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya
       specs: https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j
     verified: 2026-12-08
-    notes: "The maker file does not list this model. Page lists prices per 1K tokens; converted ×1000."
+    notes: "Page lists prices per 1K tokens; converted ×1000."
 
   - id: glm-5.4
     name: "GLM-5.4"
