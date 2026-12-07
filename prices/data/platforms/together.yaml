@@ -314,6 +314,21 @@ models:
       pricing: https://docs.together.ai/docs/serverless-models
     verified: 2026-11-30
 
+  - id: stepfun-ai/Step-5
+    name: StepFun Step 5
+    canonical: stepfun/step-5
+    status: active
+    context_window: 1048576
+    prices:
+      - currency: USD
+        input: 1
+        output: 2.7
+        cache_read: 0.1
+    sources:
+      pricing: https://docs.together.ai/docs/serverless-models
+    verified: 2026-12-08
+    notes: "Quantization: NVFP4. Not offered for US-only inference."
+
   - id: tencent/Hy4
     name: Hy4
     canonical: tencent/hy4
