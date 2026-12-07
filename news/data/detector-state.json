@@ -56,7 +56,7 @@
     "veo31generatepreviewmd",
     "veo31litegeneratepreviewmd"
    ],
-   "last": 1796633362.7751772,
+   "last": 1796634253.1618514,
    "fails": 0,
    "ok": true,
    "error": null
@@ -160,7 +160,7 @@
     "veo31generate",
     "veo31litegenerate"
    ],
-   "last": 1796633364.185635,
+   "last": 1796634254.4383135,
    "fails": 0,
    "ok": true,
    "error": null
@@ -171,7 +171,7 @@
     "grok46md",
     "grok47md"
    ],
-   "last": 1796633363.1229131,
+   "last": 1796634253.0764608,
    "fails": 0,
    "ok": true,
    "error": null
@@ -187,7 +187,7 @@
     "grok46",
     "grok47"
    ],
-   "last": 1796633364.3444736,
+   "last": 1796634254.1710474,
    "fails": 0,
    "ok": true,
    "error": null
@@ -196,7 +196,7 @@
    "seen": [
     "voxtral2"
    ],
-   "last": 1796633362.6483412,
+   "last": 1796634253.004203,
    "fails": 0,
    "ok": true,
    "error": null
@@ -219,7 +219,7 @@
     "deepseekv4flashvision",
     "deepseekv4pro"
    ],
-   "last": 1796633362.6681867,
+   "last": 1796634253.0633109,
    "fails": 0,
    "ok": true,
    "error": null
@@ -250,7 +250,7 @@
     "glm5turbo",
     "glm5vturbo"
    ],
-   "last": 1796633362.7287586,
+   "last": 1796634253.0038762,
    "fails": 0,
    "ok": true,
    "error": null
@@ -268,11 +268,10 @@
     "minimaxm3",
     "minimaxm31f"
    ],
-   "last": 1796632490.703952,
-   "fails": 1,
-   "ok": false,
-   "error": "The read operation timed out",
-   "backoff_until": 1796633690.703958
+   "last": 1796634262.5150387,
+   "fails": 0,
+   "ok": true,
+   "error": null
   },
   "signal:moonshot-docs-index": {
    "seen": [
@@ -281,7 +280,7 @@
     "kimik3toolcallingbestpracticemd",
     "kimik3tosetupagentmd"
    ],
-   "last": 1796633364.0031233,
+   "last": 1796634255.1186562,
    "fails": 0,
    "ok": true,
    "error": null
@@ -414,7 +413,7 @@
     "qwenplus20251201us",
     "qwenvlocr"
    ],
-   "last": 1796633366.0222538,
+   "last": 1796634257.1739798,
    "fails": 0,
    "ok": true,
    "error": null
@@ -423,7 +422,7 @@
    "seen": [
     "gpt62"
    ],
-   "last": 1796633364.1225946,
+   "last": 1796634255.485996,
    "fails": 0,
    "ok": true,
    "error": null
@@ -435,7 +434,7 @@
     "claudeopus45",
     "claudesonnet45"
    ],
-   "last": 1796633364.8966625,
+   "last": 1796634256.2774136,
    "fails": 0,
    "ok": true,
    "error": null
@@ -446,13 +445,13 @@
     "gemini4carbon",
     "gemini4hydrogen"
    ],
-   "last": 1796633365.952706,
+   "last": 1796634257.3311179,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:mistral-python-releases": {
-   "last": 1796633367.0072432,
+   "last": 1796634258.3465664,
    "fails": 0,
    "ok": true,
    "error": null
@@ -461,7 +460,7 @@
    "seen": [
     "grok46"
    ],
-   "last": 1796633368.1005483,
+   "last": 1796634259.445148,
    "fails": 0,
    "ok": true,
    "error": null
@@ -472,13 +471,13 @@
     "gpt61",
     "gpt62"
    ],
-   "last": 1796633364.8130856,
+   "last": 1796634255.5723584,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:google-ai-blog": {
-   "last": 1796633365.127698,
+   "last": 1796634256.26269,
    "fails": 0,
    "ok": true,
    "error": null
@@ -488,7 +487,7 @@
     "gemini25flash",
     "gemma4"
    ],
-   "last": 1796633365.4421182,
+   "last": 1796634256.8210988,
    "fails": 0,
    "ok": true,
    "error": null
@@ -544,7 +543,7 @@
     "qwenmax",
     "qwq32b"
    ],
-   "last": 1796633365.824737,
+   "last": 1796634256.6955457,
    "fails": 0,
    "ok": true,
    "error": null
@@ -858,7 +857,7 @@
     "qwenplus",
     "voxtralsmall24b"
    ],
-   "last": 1796633366.03312,
+   "last": 1796634257.3451438,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1052,7 +1051,7 @@
     "voxtralminitts",
     "voxtralsmall"
    ],
-   "last": 1796633366.1756861,
+   "last": 1796634257.770843,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1227,7 +1226,7 @@
     "voxtralmini4brealtime",
     "voxtralmini4brealtimearabic"
    ],
-   "last": 1796633380.4667451,
+   "last": 1796634271.8588183,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1239,7 +1238,7 @@
     "minimaxm4",
     "qwen435b"
    ],
-   "last": 1796633367.0572903,
+   "last": 1796634262.1201065,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1249,19 +1248,19 @@
    "seen": [
     "deepseekv41"
    ],
-   "last": 1796633373.5289333,
+   "last": 1796634283.3803537,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:juejin": {
-   "last": 1796633369.1720836,
+   "last": 1796634260.3679922,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:devto": {
-   "last": 1796633368.186239,
+   "last": 1796634262.4764192,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1297,7 +1296,7 @@
     "claudesonnet5",
     "claudesonnet55"
    ],
-   "last": 1796633368.29493,
+   "last": 1796634263.371709,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1328,25 +1327,25 @@
     "claudesonnet55md",
     "claudesonnet5md"
    ],
-   "last": 1796633369.2233872,
+   "last": 1796634263.542771,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:openai-docs-index": {
-   "last": 1796633369.3115304,
+   "last": 1796634264.421984,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:vertex-ai-release-notes": {
-   "last": 1796633370.6384385,
+   "last": 1796634264.807664,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:deepmind-blog": {
-   "last": 1796633370.2438211,
+   "last": 1796634265.4651337,
    "fails": 0,
    "ok": true,
    "error": null,
@@ -1368,7 +1367,7 @@
     "mistralsmall4",
     "voxtral3"
    ],
-   "last": 1796633370.3589544,
+   "last": 1796634265.8814883,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1444,7 +1443,7 @@
     "grok46",
     "grok47"
    ],
-   "last": 1796633364.9868588,
+   "last": 1796634255.6706512,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1454,13 +1453,13 @@
     "commandr08",
     "commandr7b"
    ],
-   "last": 1796633371.3921282,
+   "last": 1796634266.6860008,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:meta-engineering": {
-   "last": 1796633371.3696318,
+   "last": 1796634266.9069033,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1614,25 +1613,25 @@
     "Introducing New and Improved Sonar Models",
     "Model Deprecation Notice"
    ],
-   "last": 1796633371.7586167,
+   "last": 1796634267.8593335,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:azure-updates": {
-   "last": 1796633372.4788554,
+   "last": 1796634267.7649467,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:aws-whats-new": {
-   "last": 1796633372.4139392,
+   "last": 1796634267.9631588,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:nvidia-dev-blog": {
-   "last": 1796633372.804732,
+   "last": 1796634268.972443,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1703,13 +1702,13 @@
     "Performance (as benchmarked by AA)",
     "Looking for older changelogs?"
    ],
-   "last": 1796633374.0160315,
+   "last": 1796634269.7202456,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:together-changelog": {
-   "last": 1796633373.8820808,
+   "last": 1796634269.8831923,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1824,7 +1823,7 @@
     "Diarization and batch processing support added to audio inference",
     "🚀 Easier & faster LoRA fine-tune deployments on Fireworks"
    ],
-   "last": 1796633374.4924192,
+   "last": 1796634270.0469866,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1844,7 +1843,7 @@
     "Deprecated deepseek-r1-distill-llama-70b",
     "Deprecated qwen-3-235b-a22b"
    ],
-   "last": 1796633374.5940533,
+   "last": 1796634270.8170938,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1857,7 +1856,7 @@
     "step5previewmd",
     "step5previewpriceadjustmentmd"
    ],
-   "last": 1796633376.2275686,
+   "last": 1796634273.4751565,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1873,7 +1872,7 @@
     "glm54",
     "glm54md"
    ],
-   "last": 1796633363.6969478,
+   "last": 1796634254.032514,
    "fails": 0,
    "ok": true,
    "error": null
@@ -1887,139 +1886,139 @@
     "minimaxm31flash",
     "minimaxm4"
    ],
-   "last": 1796633379.3898346,
+   "last": 1796634266.6865492,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:openai-node-releases": {
-   "last": 1796633369.0975974,
+   "last": 1796634260.5054498,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:anthropic-sdk-typescript-releases": {
-   "last": 1796633369.88617,
+   "last": 1796634261.2737937,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:openai-codex-releases": {
-   "last": 1796633370.9641883,
+   "last": 1796634262.0641475,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:gemini-cli-releases": {
-   "last": 1796633372.0686736,
+   "last": 1796634263.56557,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:vercel-ai-releases": {
-   "last": 1796633376.004872,
+   "last": 1796634268.7465403,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:langchain-releases": {
-   "last": 1796633376.5254579,
+   "last": 1796634269.3919117,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:llama-cpp-releases": {
-   "last": 1796633377.0272815,
+   "last": 1796634270.6719172,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:vllm-releases": {
-   "last": 1796633378.0215979,
+   "last": 1796634271.4509532,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:ollama-releases": {
-   "last": 1796633379.030242,
+   "last": 1796634272.4178944,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:transformers-releases": {
-   "last": 1796633381.2708094,
+   "last": 1796634274.0764642,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:sglang-releases": {
-   "last": 1796633384.618043,
+   "last": 1796634277.7705436,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:huggingface-blog": {
-   "last": 1796633381.4868765,
+   "last": 1796634272.8729901,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:the-verge-ai": {
-   "last": 1796633375.5033145,
+   "last": 1796634271.0875099,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:techcrunch-ai": {
-   "last": 1796633375.6115437,
+   "last": 1796634271.853345,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:ars-technica-ai": {
-   "last": 1796633376.5818768,
+   "last": 1796634272.255702,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:simon-willison": {
-   "last": 1796633376.6325738,
+   "last": 1796634272.898339,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:qbitai": {
-   "last": 1796633378.6600997,
+   "last": 1796634275.253689,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:sspai": {
-   "last": 1796633378.9002209,
+   "last": 1796634275.4677236,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:google-research-blog": {
-   "last": 1796633378.1194096,
+   "last": 1796634274.1287,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:microsoft-research-blog": {
-   "last": 1796633373.4185462,
+   "last": 1796634268.7903748,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:bair-blog": {
-   "last": 1796633379.5184138,
+   "last": 1796634275.0222464,
    "fails": 0,
    "ok": true,
    "error": null
   },
   "signal:nvidia-blog": {
-   "last": 1796633379.679656,
+   "last": 1796634275.194145,
    "fails": 0,
    "ok": true,
    "error": null
@@ -2075,7 +2074,7 @@
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"367f-n79vSSUMOPyylpyZppcZ2e/Ekx4\"",
+   "etag": "W/\"367f-N2DSkjmZzZ9/Kef0o9UQx+A74hE\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=moonshotai&sort=createdAt&direction=-1&limit=30": {
@@ -2083,7 +2082,7 @@
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"31df-5RfbeSX6YSYz4KONjYhlp1PdOM4\"",
+   "etag": "W/\"31df-sFuIsq3KgrvlDo0NAm38QMUpKDo\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=30": {
@@ -2091,11 +2090,11 @@
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"397c-am7logAXcTandOb3Ue0Or64EYkw\"",
+   "etag": "W/\"397c-pdWT+wpIPl1vpGhJ1T3l+HKiJ/8\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=google&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"3df4-eMcluVYW+M+CBmqONT1hHZpvX+Q\"",
+   "etag": "W/\"3df4-6WlFfHaSsEnrhy5vRyiwcMEUOmA\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=30": {
@@ -2103,7 +2102,7 @@
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=openai&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"46ce-KRkwAjbci4V6lJ5Po51Go4cxuhE\"",
+   "etag": "W/\"46ce-sZsWNElYDeUy28Bx8IzjKXr4QQg\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=xai-org&sort=createdAt&direction=-1&limit=30": {
@@ -2119,7 +2118,7 @@
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=baidu&sort=createdAt&direction=-1&limit=30": {
-   "etag": "W/\"33e7-dHtmaQ3L4Uf+eq/VJjFT6jkeaV8\"",
+   "etag": "W/\"33e7-S1woi6a/Ywj6kFKTL3CblAMWfxg\"",
    "last_modified": null
   },
   "https://huggingface.co/api/models?author=XiaomiMiMo&sort=createdAt&direction=-1&limit=30": {
@@ -2148,7 +2147,7 @@
   },
   "https://docs.claude.com/llms.txt": {
    "etag": null,
-   "last_modified": "Mon, 07 Dec 2026 08:48:48 GMT"
+   "last_modified": "Mon, 07 Dec 2026 08:58:49 GMT"
   },
   "https://github.com/openai/codex/releases.atom": {
    "etag": "W/\"a92e3384bed197212b5eacd4107b7602\"",
@@ -2192,7 +2191,7 @@
   },
   "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
    "etag": null,
-   "last_modified": "Mon, 07 Dec 2026 08:03:02 GMT"
+   "last_modified": "Mon, 07 Dec 2026 09:03:02 GMT"
   },
   "https://developer.nvidia.com/blog/feed": {
    "etag": "\"10edb8a7347778b5d2db169d9b7e9d33\"",
@@ -2247,7 +2246,7 @@
    "last_modified": "Mon, 07 Dec 2026 05:33:18 GMT"
   },
   "https://github.com/ollama/ollama/releases.atom": {
-   "etag": "W/\"37d2d4c548f27cc5c3291442211ed10f\"",
+   "etag": "W/\"8d269d5c3f568375771b3a422266c7f8\"",
    "last_modified": null
   },
   "https://research.google/blog/rss/": {
@@ -2255,7 +2254,7 @@
    "last_modified": "Fri, 04 Dec 2026 16:05:12 GMT"
   },
   "https://github.com/huggingface/transformers/releases.atom": {
-   "etag": "W/\"6b1980bc6753736968e7a104e7d78d4b\"",
+   "etag": "W/\"50e5721c5648b9759c99f1c6e5f3f358\"",
    "last_modified": null
   },
   "https://www.qbitai.com/feed": {
@@ -2283,5 +2282,5 @@
    "last_modified": null
   }
  },
- "updated_at": "2026-12-07T08:49:44Z"
+ "updated_at": "2026-12-07T09:04:43Z"
 }
