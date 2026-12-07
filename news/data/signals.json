@@ -227,6 +227,19 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:9df9ac2f43",
+   "type": "release-note",
+   "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+   "summary": "Announcement for Cohere Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models with word-level timestamps and automatic language detection.",
+   "provider": "cohere",
+   "published_at": "2026-12-07T14:34:29Z",
+   "source_url": "https://docs.cohere.com/changelog/transcribe-2",
+   "source": "cohere-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T14:34:29Z",
+   "date_only": true
+  },
+  {
    "id": "news:sdk-release:a7aedd649a",
    "type": "sdk-release",
    "title": "b13045",
@@ -249,6 +262,23 @@
    "source": "gemini-cli-releases",
    "class": "official",
    "seen_at": "2026-12-07T09:19:25Z"
+  },
+  {
+   "id": "news:discussion:8ddcb50c4c",
+   "type": "discussion",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T08:28:33Z",
+   "source_url": "https://news.ycombinator.com/item?id=50792703",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-07T14:34:24Z",
+   "metrics": {
+    "points": 67,
+    "comments": 18,
+    "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+   }
   },
   {
    "id": "news:article:76b160d337",
@@ -5760,5 +5790,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T14:19:43Z"
+ "updated_at": "2026-12-07T14:34:42Z"
 }
