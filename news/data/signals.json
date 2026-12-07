@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:17cfdde505",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.2",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T02:05:34Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T02:19:37Z"
+  },
+  {
    "id": "news:discussion:43fbb44691",
    "type": "discussion",
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -797,6 +809,18 @@
    "source": "aws-whats-new",
    "class": "official",
    "seen_at": "2026-12-06T08:04:27Z"
+  },
+  {
+   "id": "news:sdk-release:fea13297e8",
+   "type": "sdk-release",
+   "title": "langchain-openai==1.8.7",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-04T21:18:45Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T02:19:37Z"
   },
   {
    "id": "news:article:54b676983a",
@@ -5552,5 +5576,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T02:04:38Z"
+ "updated_at": "2026-12-07T02:19:45Z"
 }
