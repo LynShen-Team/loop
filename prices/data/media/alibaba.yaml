@@ -221,20 +221,17 @@ models:
         unit: "second"
         price: 0.3
         resolution: "480p"
-        note: "list price; limited-time 30% off (限时7折)"
       - currency: "CNY"
         unit: "second"
         price: 0.6
         resolution: "720p"
-        note: "list price; limited-time 30% off (限时7折)"
       - currency: "CNY"
         unit: "second"
         price: 1.2
         resolution: "1080p"
-        note: "list price; limited-time 30% off (限时7折)"
     sources:
       pricing: https://help.aliyun.com/zh/model-studio/model-pricing
-    verified: 2026-12-02
+    verified: 2026-12-08
     notes: "Input and output video seconds both billed."
   - id: wan2.7-t2v
     name: "Wan 2.7 T2V"

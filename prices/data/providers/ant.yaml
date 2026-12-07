@@ -43,6 +43,36 @@ models:
       Native multimodal model, 560B total / 25B active parameters, 1M context (model family page). Thinking can be
       switched on or off (API reference). Release date from the change log (v2.0.6, 2026-11-05).
 
+  - id: Ling-3.2-air
+    name: Ling-3.2-air
+    status: active
+    family: ling-3
+    context_window: 1000000
+    max_output: 256000
+    release_date: 2026-11-24
+    modalities:
+      input: [text, image, video]
+      output: [text]
+    open_weights: true
+    capabilities:
+      tools: null
+      vision: true
+      reasoning: null
+      prompt_caching: true
+    prices:
+      - currency: CNY
+        input: 0.5
+        output: 1.5
+        cache_read: 0.1
+    sources:
+      pricing: https://developer.ant-ling.com/zh-CN/docs/models/price/
+      specs: https://developer.ant-ling.com/zh-CN/docs/models/ling/
+    verified: 2026-12-08
+    unverified: [knowledge, tools, reasoning, structured_output]
+    notes: >-
+      Open-weight native multimodal model, 124B total / 5.5B active parameters, 1M context, max output 256K (model
+      family page). Release date from the change log (v2.0.7, 2026-11-24).
+
   - id: Ling-3.1-flash
     name: Ling-3.1-flash
     release_date: 2026-09-30

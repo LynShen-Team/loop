@@ -1,10 +1,343 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T18:42:38Z",
+ "generated_at": "2026-12-07T21:07:26Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:deprecation:google/gemini-4-argon:2026-12-07",
+   "type": "deprecation",
+   "title": "Gemini 4 Argon: active → deprecated",
+   "title_zh": "Gemini 4 Argon 状态：active → deprecated",
+   "summary": "The model's status changed on the official page.",
+   "summary_zh": "官方页面上的模型状态有变化。",
+   "provider": "google",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/google/gemini-4-argon.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "google/gemini-4-argon",
+    "old": "active",
+    "new": "deprecated"
+   }
+  },
+  {
+   "id": "prices:deprecation:minimax/MiniMax-M3:2026-12-07",
+   "type": "deprecation",
+   "title": "MiniMax M3: active → legacy",
+   "title_zh": "MiniMax M3 状态：active → legacy",
+   "summary": "The model's status changed on the official page.",
+   "summary_zh": "官方页面上的模型状态有变化。",
+   "provider": "minimax",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://platform.minimax.cn/docs/pricing/overview",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/minimax/MiniMax-M3.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "minimax/MiniMax-M3",
+    "old": "active",
+    "new": "legacy"
+   }
+  },
+  {
+   "id": "prices:new-model:alibaba/qwen4-35b-a3b",
+   "type": "new-model",
+   "title": "Qwen4-35B-A3B (Alibaba Cloud) added",
+   "title_zh": "新增 Qwen4-35B-A3B（Alibaba Cloud）",
+   "summary": "Now tracked with its official price: ¥0.4 in / ¥2.4 out per 1M tokens. Released 2026-12-04.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 ¥0.4，输出 ¥2.4。发布于 2026-12-04。",
+   "provider": "alibaba",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/alibaba/qwen4-35b-a3b.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "alibaba/qwen4-35b-a3b",
+    "release_date": "2026-12-04",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.4,
+     "output": 2.4,
+     "cache_read": null,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:new-model:ant/Ling-3.2-air",
+   "type": "new-model",
+   "title": "Ling-3.2-air (Ant Group Bailing) added",
+   "title_zh": "新增 Ling-3.2-air（Ant Group Bailing）",
+   "summary": "Now tracked with its official price: ¥0.5 in / ¥1.5 out per 1M tokens. Released 2026-11-24.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 ¥0.5，输出 ¥1.5。发布于 2026-11-24。",
+   "provider": "ant",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/ant/Ling-3.2-air.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "ant/Ling-3.2-air",
+    "release_date": "2026-11-24",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 0.5,
+     "output": 1.5,
+     "cache_read": 0.1,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:new-model:minimax/MiniMax-M4",
+   "type": "new-model",
+   "title": "MiniMax M4 (MiniMax) added",
+   "title_zh": "新增 MiniMax M4（MiniMax）",
+   "summary": "Now tracked with its official price: ¥5 in / ¥20 out per 1M tokens. Released 2026-12-03.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 ¥5，输出 ¥20。发布于 2026-12-03。",
+   "provider": "minimax",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://platform.minimax.cn/docs/pricing/overview",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/minimax/MiniMax-M4.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "minimax/MiniMax-M4",
+    "release_date": "2026-12-03",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "CNY",
+     "input": 5,
+     "output": 20,
+     "cache_read": 0.3,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openai/gpt-5.6-sol:2026-12-07T21:07:26Z",
+   "type": "price-change",
+   "title": "GPT-5.6 Sol: price changed",
+   "title_zh": "GPT-5.6 Sol 调价",
+   "summary": "input $4 → $5, output $20 → $30, cache read $0.4 → $0.5, cache write $5 → $6.25 (per 1M tokens).",
+   "summary_zh": "输入 $4 → $5，输出 $20 → $30，缓存读取 $0.4 → $0.5，缓存写入 $5 → $6.25（每百万 token）。",
+   "provider": "openai",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://developers.openai.com/api/docs/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/openai/gpt-5.6-sol.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "openai/gpt-5.6-sol",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 4,
+     "output": 20,
+     "cache_read": 0.4,
+     "cache_write": 5
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 5,
+     "output": 30,
+     "cache_read": 0.5,
+     "cache_write": 6.25
+    }
+   }
+  },
+  {
+   "id": "prices:removed:google/gemini-2.5-flash:2026-12-07",
+   "type": "removed",
+   "title": "Gemini 2.5 Flash (Google) removed",
+   "title_zh": "移除 Gemini 2.5 Flash（Google）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "google",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "google/gemini-2.5-flash"
+   }
+  },
+  {
+   "id": "prices:removed:google/gemini-2.5-pro:2026-12-07",
+   "type": "removed",
+   "title": "Gemini 2.5 Pro (Google) removed",
+   "title_zh": "移除 Gemini 2.5 Pro（Google）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "google",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "google/gemini-2.5-pro"
+   }
+  },
+  {
+   "id": "prices:removed:mistral/codestral-2508:2026-12-07",
+   "type": "removed",
+   "title": "Codestral (Mistral AI) removed",
+   "title_zh": "移除 Codestral（Mistral AI）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "mistral",
+   "published_at": "2026-12-07T21:07:26Z",
+   "source_url": "https://docs.mistral.ai/inference/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "mistral/codestral-2508"
+   }
+  },
+  {
+   "id": "prices:new-model:upstage/solar-mini-4-260922",
+   "type": "new-model",
+   "title": "Solar Mini 4 (Upstage) added",
+   "title_zh": "新增 Solar Mini 4（Upstage）",
+   "summary": "Now tracked with its official price: $0.05 in / $0.2 out per 1M tokens. Released 2026-09-22.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 $0.05，输出 $0.2。发布于 2026-09-22。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/upstage/solar-mini-4-260922.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-260922",
+    "release_date": "2026-09-22",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.2,
+     "cache_read": 0.005,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:new-model:upstage/solar-mini-4-5",
+   "type": "new-model",
+   "title": "Solar Mini 4.5 (Upstage) added",
+   "title_zh": "新增 Solar Mini 4.5（Upstage）",
+   "summary": "Now tracked with its official price: $0.01 in / $0.04 out per 1M tokens. Released 2026-12-03.",
+   "summary_zh": "已收录官方价格：每百万 token 输入 $0.01，输出 $0.04。发布于 2026-12-03。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [
+    {
+     "label": "API",
+     "url": "https://loop.firmiana.si/api/v1/models/upstage/solar-mini-4-5.json"
+    }
+   ],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-5",
+    "release_date": "2026-12-03",
+    "price": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.01,
+     "output": 0.04,
+     "cache_read": 0.001,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:upstage/solar-mini-4-5-preview:2026-12-07",
+   "type": "removed",
+   "title": "Solar Mini 4.5 Preview (Upstage) removed",
+   "title_zh": "移除 Solar Mini 4.5 Preview（Upstage）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4-5-preview"
+   }
+  },
+  {
+   "id": "prices:removed:upstage/solar-mini-4:2026-12-07",
+   "type": "removed",
+   "title": "Solar Mini 4 (Upstage) removed",
+   "title_zh": "移除 Solar Mini 4（Upstage）",
+   "summary": "No longer in the dataset.",
+   "summary_zh": "已不在数据中。",
+   "provider": "upstage",
+   "published_at": "2026-12-07T21:03:25Z",
+   "source_url": "https://www.upstage.ai/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "maker",
+    "model": "upstage/solar-mini-4"
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-07T18:42:38Z",
    "type": "price-change",
