@@ -6,6 +6,22 @@
   },
   "incidents": [
     {
+      "id": "ghh37vs48662",
+      "title": "Elevated errors for multiple models",
+      "url": "https://status.claude.com/incidents/ghh37vs48662",
+      "started_at": "2026-12-07T07:30:15Z",
+      "resolved_at": null,
+      "severity": "critical",
+      "severity_raw": "critical",
+      "components": [
+        "claude.ai",
+        "Claude API (api.anthropic.com)",
+        "Claude Code",
+        "Claude Cowork"
+      ],
+      "updated_at": "2026-12-07T07:30:16Z"
+    },
+    {
       "id": "fm226sc92blq",
       "title": "Delays in the arrival of purchased Claude credits",
       "url": "https://status.claude.com/incidents/fm226sc92blq",
