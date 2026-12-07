@@ -7,7 +7,7 @@ vendor:
   domains: [minimax.cn, minimaxi.com, minimax.io, hailuoai.com]
   pages:
     - url: https://www.minimax.cn/m-plan
-      note: Default view is 连续包年; monthly needs a tab click (platform.minimaxi.com/subscribe/token-plan redirects here)
+      note: Default view is 连续包月 (monthly); annual totals need the 连续包年 tab click (platform.minimaxi.com/subscribe/token-plan redirects here)
     - url: https://platform.minimax.cn/docs/m-plan/intro
       expect_prices: false
 products:
@@ -17,7 +17,7 @@ products:
     category: coding
     url: https://www.minimax.cn/m-plan
     note:
-      en: "Successor of the Coding Plan / Token Plan (old URLs redirect here). Four paid tiers (Go, Explore, Build, Scale) covering the MiniMax Code agent app (web, desktop, TUI, mobile) and an API key for Claude Code, Codex, Cursor, OpenCode etc.; MiniMax Agent billing is unified with it. MiniMax Code language models use 0.5x credits during off-peak hours. Credit packs (¥30 / ¥150 / ¥500, valid 1 year) are sold separately. Hailuo (海螺) video membership is not recorded: hailuoai.com only shows \"from ¥42/month\" without a public tier table."
+      en: "Successor of the Coding Plan / Token Plan (old URLs redirect here). Four paid tiers (Go, Explore, Build, Scale) covering the MiniMax Code agent app (web, desktop, TUI, mobile) and an API key for Claude Code, Codex, Cursor, OpenCode etc.; MiniMax Agent billing is unified with it. Subscribers using language models in MiniMax Code consume usage at 0.5x during off-peak hours. Credit packs (¥30 / ¥150 / ¥500, valid 1 year) are sold separately. Hailuo (海螺) video membership is not recorded: hailuoai.com only shows \"from ¥42/month\" without a public tier table."
       zh: "Coding Plan / Token Plan 的后继（旧链接跳转至此）。四个付费档位（Go、Explore、Build、Scale），含官方 Agent 应用 MiniMax Code（网页、桌面、TUI、手机）及可接入 Claude Code、Codex、Cursor、OpenCode 等的 API Key；MiniMax Agent 计费已与之统一。在 MiniMax Code 使用语言模型享闲时 0.5× 消耗。积分包（¥30 / ¥150 / ¥500，一年有效）另购。海螺视频会员未收录：hailuoai.com 只显示「低至 ¥42 每月」，无公开档位表。"
     plans:
       - id: free
@@ -104,8 +104,8 @@ products:
         prices:
           - currency: CNY
             monthly: 1299
-            annual: "unverified"
-            note: { en: "Monthly = 连续包月 ¥1,299; annual total not shown on the monthly snapshot.", zh: "月价为连续包月 ¥1,299；年付总价未在当前快照页显示。" }
+            annual: 12990
+            note: { en: "Monthly = 连续包月; annual = 连续包年 (list ¥15,588).", zh: "月价为连续包月；年价为连续包年（原价 ¥15,588）。" }
             source: https://www.minimax.cn/m-plan
             verified: 2026-12-05
         models:
