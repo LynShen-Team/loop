@@ -724,9 +724,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.73698
-        output: 1.5146
-        cache_read: 0.21
+        input: 0.63558
+        output: 1.5851
+        cache_read: 0.22
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
     verified: 2026-12-07
@@ -1166,9 +1166,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.09
-        output: 0.27
-        cache_read: 0.045
+        input: 0.04455
+        output: 0.16335
+        cache_read: 0.0125
     sources:
       pricing: https://openrouter.ai/google/gemma-4-26b-a4b-it
     verified: 2026-12-07
@@ -1246,6 +1246,25 @@ models:
         cache_read: 0.06
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.1-flash
+    verified: 2026-12-07
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+
+  - id: inclusionai/ling-3.2-air
+    name: Ling 3.2 Air
+    canonical: ant/Ling-3.2-air
+    status: active
+    context_window: 262144
+    max_output: 32768
+    modalities:
+      input: [text, image]
+      output: [text]
+    prices:
+      - currency: USD
+        input: 0.5
+        output: 1
+        cache_read: 0.05
+    sources:
+      pricing: https://openrouter.ai/inclusionai/ling-3.2-air
     verified: 2026-12-07
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
@@ -1433,28 +1452,22 @@ models:
     verified: 2026-12-07
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
 
-  - id: mistralai/codestral-2508
-    name: Codestral 2508
-    canonical: mistral/codestral-2508
+  - id: minimax/minimax-m4
+    name: MiniMax M4
+    canonical: minimax/MiniMax-M4
     status: active
-    context_window: 256000
-    max_output: 204800
+    context_window: 1000000
+    max_output: 524288
     modalities:
-      input: [text, file]
+      input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.3
-        output: 0.9
-        cache_read: 0.03
-      - tier: batch
-        currency: USD
-        input: 0.15
-        output: 0.45
-        cache_read: 0.015
-        note: Batch variant mistralai/codestral-2508:batch.
+        input: 0.8
+        output: 3.1
+        cache_read: 0.05
     sources:
-      pricing: https://openrouter.ai/mistralai/codestral-2508
+      pricing: https://openrouter.ai/minimax/minimax-m4
     verified: 2026-12-07
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
@@ -1543,7 +1556,7 @@ models:
   - id: mistralai/mistral-medium-3-5
     name: Mistral Medium 3.5
     canonical: mistral/mistral-medium-3-5
-    status: deprecated
+    status: active
     context_window: 262144
     max_output: 209715
     modalities:
@@ -1561,7 +1574,7 @@ models:
     sources:
       pricing: https://openrouter.ai/mistralai/mistral-medium-3-5
     verified: 2026-12-07
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2027-01-31.
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/mistral-small-2603
     name: Mistral Small 4
@@ -3434,6 +3447,25 @@ models:
     verified: 2026-12-07
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
+  - id: qwen/qwen4-35b-a3b
+    name: Qwen4 35B A3B
+    canonical: alibaba/qwen4-35b-a3b
+    status: active
+    context_window: 1048576
+    max_output: 65536
+    modalities:
+      input: [text, image, video]
+      output: [text]
+    prices:
+      - currency: USD
+        input: 0.06
+        output: 0.36
+        cache_read: 0.003
+    sources:
+      pricing: https://openrouter.ai/qwen/qwen4-35b-a3b
+    verified: 2026-12-07
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+
   - id: qwen/qwen4-max
     name: Qwen4 Max
     canonical: alibaba/qwen4-max
@@ -4024,9 +4056,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 1.4
-        output: 4.4
-        cache_read: 0.26
+        input: 0.8498
+        output: 2.6708
+        cache_read: 0.15782
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.1
     verified: 2026-12-07
@@ -4087,7 +4119,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.0356
+        input: 0.0399
         output: 0.0784
         cache_read: 0.03
       - tier: batch
