@@ -742,6 +742,21 @@ models:
     verified: 2026-12-07
     notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
 
+  - id: inclusionAI/Ling-3.2-flash
+    name: Ling-3.2-flash
+    canonical: ant/Ling-3.2-flash
+    status: active
+    context_window: 262144
+    prices:
+      - currency: USD
+        input: 0.3
+        output: 0.9
+        cache_read: 0.06
+    sources:
+      pricing: https://deepinfra.com/inclusionAI/Ling-3.2-flash
+    verified: 2026-12-07
+    notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
+
   - id: microsoft/phi-4
     name: phi-4
     canonical: microsoft/phi-4
