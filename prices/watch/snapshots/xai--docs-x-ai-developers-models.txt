@@ -23,6 +23,5 @@ logprobs and top_logprobs are not supported by models grok-4.20 and newer. These
 Maximum image size: 25 MiB per image
 Minimum image size: both width and height at least 8 pixels, and at least 512 pixels in total (for example, 16×32 or 23×23)
 Image URLs must use https://, be publicly reachable and download within 5 seconds
-On the Responses API, grok-4.7 always returns reasoning.encrypted_content, even when include does not list it. See Encrypted reasoning content.
 The knowledge cut-off date of Grok 4.7 is May 2026.
-Last updated: November 25, 2026
+Last updated: December 7, 2026
