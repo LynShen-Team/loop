@@ -8,13 +8,12 @@
     {
       "id": "ps_45bb55f3127cb516",
       "title": "Bugbot reviews delayed or not completing",
-      "url": "https://status.x.ai/grok-bot/ps_45bb55f3127cb516",
+      "url": "https://status.x.ai/review-agents/ps_45bb55f3127cb516",
       "started_at": "2026-12-07T15:16:05Z",
       "resolved_at": null,
       "severity": "major",
       "severity_raw": "disruption",
       "components": [
-        "Grok Bot",
         "Grok Build: Review Agents"
       ],
       "updated_at": null
