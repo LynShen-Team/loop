@@ -3,8 +3,8 @@
  "version": 1,
  "license": "CC-BY-4.0",
  "unit": "per 1M tokens",
- "through_commit": "4c2b552",
- "through_date": "2026-12-02",
+ "through_commit": "95388a0",
+ "through_date": "2026-12-07",
  "fields": [
   "input",
   "output",
@@ -2236,7 +2236,7 @@
      "output": 7.5,
      "cache_read": 0.15,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2263,7 +2263,7 @@
      "output": 7.5,
      "cache_read": 0.15,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2290,7 +2290,7 @@
      "output": 20,
      "cache_read": 0.2,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2317,7 +2317,7 @@
      "output": 20,
      "cache_read": 0.2,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2380,7 +2380,7 @@
      "output": 10,
      "cache_read": 0.2,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2407,7 +2407,7 @@
      "output": 10,
      "cache_read": null,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ]
@@ -2425,7 +2425,7 @@
      "output": 12,
      "cache_read": 0.48,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://maas.xfyun.cn/modelSquare/base/2624708664591360"
     }
    ]
@@ -2470,7 +2470,7 @@
      "output": 6,
      "cache_read": 0.14,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://xinghuo.xfyun.cn/sparkapi?scr=price"
     }
    ]
@@ -4497,7 +4497,7 @@
      "output": 18,
      "cache_read": 0.3,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://cloud.tencent.com/document/product/1823/130055"
     }
    ]
@@ -4556,6 +4556,51 @@
     }
    ]
   },
+  "upstage/solar-mini-4-260922": {
+   "provider": "upstage",
+   "id": "solar-mini-4-260922",
+   "name": "Solar Mini 4",
+   "currency": "USD",
+   "when": null,
+   "points": [
+    {
+     "date": "2026-10-11",
+     "input": 0.05,
+     "output": 0.2,
+     "cache_read": 0.005,
+     "basis": "from",
+     "commit": "95388a0",
+     "source": "https://www.upstage.ai/pricing"
+    }
+   ]
+  },
+  "upstage/solar-mini-4-5": {
+   "provider": "upstage",
+   "id": "solar-mini-4-5",
+   "name": "Solar Mini 4.5",
+   "currency": "USD",
+   "when": null,
+   "points": [
+    {
+     "date": "2026-12-07",
+     "input": 0.01,
+     "output": 0.04,
+     "cache_read": 0.001,
+     "basis": "first_recorded",
+     "commit": "95388a0",
+     "source": "https://www.upstage.ai/pricing"
+    },
+    {
+     "date": "2026-12-16",
+     "input": 0.05,
+     "output": 0.2,
+     "cache_read": 0.005,
+     "basis": "from",
+     "commit": "95388a0",
+     "source": "https://www.upstage.ai/pricing"
+    }
+   ]
+  },
   "upstage/solar-mini-4-5-preview": {
    "provider": "upstage",
    "id": "solar-mini-4-5-preview",
@@ -4596,7 +4641,7 @@
      "output": 0.6,
      "cache_read": 0.03,
      "basis": "from",
-     "commit": "4c2b552",
+     "commit": "95388a0",
      "source": "https://www.upstage.ai/pricing"
     }
    ]
@@ -5567,7 +5612,7 @@
    "after": 0.15,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5579,7 +5624,7 @@
    "after": 1.5,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5591,7 +5636,7 @@
    "after": 7.5,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5603,7 +5648,7 @@
    "after": 0.15,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5615,7 +5660,7 @@
    "after": 1.5,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5627,7 +5672,7 @@
    "after": 7.5,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5639,7 +5684,7 @@
    "after": 0.2,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5651,7 +5696,7 @@
    "after": 2,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5663,7 +5708,7 @@
    "after": 10,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5675,7 +5720,7 @@
    "after": 2,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5687,7 +5732,7 @@
    "after": 10,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5699,7 +5744,7 @@
    "after": 0.3,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -5711,7 +5756,7 @@
    "after": 6,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -5723,7 +5768,7 @@
    "after": 18,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://cloud.tencent.com/document/product/1823/130055"
   },
   {
@@ -5735,7 +5780,7 @@
    "after": 0.14,
    "change_pct": 75,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://xinghuo.xfyun.cn/sparkapi?scr=price"
   },
   {
@@ -5747,7 +5792,7 @@
    "after": 1.5,
    "change_pct": 66.7,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://xinghuo.xfyun.cn/sparkapi?scr=price"
   },
   {
@@ -5759,8 +5804,44 @@
    "after": 6,
    "change_pct": 66.7,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://xinghuo.xfyun.cn/sparkapi?scr=price"
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "date": "2026-12-16",
+   "field": "cache_read",
+   "currency": "USD",
+   "before": 0.001,
+   "after": 0.005,
+   "change_pct": 400,
+   "basis": "from",
+   "commit": "95388a0",
+   "source": "https://www.upstage.ai/pricing"
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "date": "2026-12-16",
+   "field": "input",
+   "currency": "USD",
+   "before": 0.01,
+   "after": 0.05,
+   "change_pct": 400,
+   "basis": "from",
+   "commit": "95388a0",
+   "source": "https://www.upstage.ai/pricing"
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "date": "2026-12-16",
+   "field": "output",
+   "currency": "USD",
+   "before": 0.04,
+   "after": 0.2,
+   "change_pct": 400,
+   "basis": "from",
+   "commit": "95388a0",
+   "source": "https://www.upstage.ai/pricing"
   },
   {
    "model": "upstage/solar-mini-4-5-preview",
@@ -5807,7 +5888,7 @@
    "after": 0.2,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5819,7 +5900,7 @@
    "after": 4,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5831,7 +5912,7 @@
    "after": 20,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5843,7 +5924,7 @@
    "after": 0.2,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5855,7 +5936,7 @@
    "after": 4,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   },
   {
@@ -5867,7 +5948,7 @@
    "after": 20,
    "change_pct": 100,
    "basis": "from",
-   "commit": "4c2b552",
+   "commit": "95388a0",
    "source": "https://ai.google.dev/gemini-api/docs/pricing"
   }
  ]
