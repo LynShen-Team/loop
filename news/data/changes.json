@@ -1,10 +1,218 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T14:12:38Z",
+ "generated_at": "2026-12-07T14:33:16Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "plans:plan-change:baidu/comate/enterprise-max:added",
+   "type": "plan-change",
+   "title": "Baidu Comate Enterprise Cloud Max added",
+   "title_zh": "新增套餐 文心快码 企业公有云·旗舰版",
+   "summary": "Now tracked; ¥358 a month.",
+   "summary_zh": "已收录，每月 ¥358。",
+   "provider": "baidu",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://comate.baidu.com/zh/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "added",
+    "plan": "baidu/comate/enterprise-max",
+    "new": {
+     "region": "global",
+     "currency": "CNY",
+     "monthly": 358,
+     "annual": null
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:baidu/comate/enterprise-pro:added",
+   "type": "plan-change",
+   "title": "Baidu Comate Enterprise Cloud Pro added",
+   "title_zh": "新增套餐 文心快码 企业公有云·专业版",
+   "summary": "Now tracked; ¥150 a month.",
+   "summary_zh": "已收录，每月 ¥150。",
+   "provider": "baidu",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://comate.baidu.com/zh/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "added",
+    "plan": "baidu/comate/enterprise-pro",
+    "new": {
+     "region": "global",
+     "currency": "CNY",
+     "monthly": 150,
+     "annual": null
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:xai/grok/plus:2026-12-07T14:33:16Z",
+   "type": "plan-change",
+   "title": "Grok Plus: price changed",
+   "title_zh": "Grok Plus 调价",
+   "summary": "Monthly $8 → $8.",
+   "summary_zh": "月付 $8 → $8。",
+   "provider": "xai",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://docs.grok.com/x-subscription/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "price",
+    "plan": "xai/grok/plus",
+    "old": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 8,
+     "annual": "unverified"
+    },
+    "new": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 8,
+     "annual": 80
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:xai/grok/premium:2026-12-07T14:33:16Z",
+   "type": "plan-change",
+   "title": "Grok Premium: price changed",
+   "title_zh": "Grok Premium 调价",
+   "summary": "Monthly $30 → $30.",
+   "summary_zh": "月付 $30 → $30。",
+   "provider": "xai",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://docs.grok.com/x-subscription/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "price",
+    "plan": "xai/grok/premium",
+    "old": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 30,
+     "annual": "unverified"
+    },
+    "new": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 30,
+     "annual": 300
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:xai/grok/super:2026-12-07T14:33:16Z",
+   "type": "plan-change",
+   "title": "Grok Super: price changed",
+   "title_zh": "Grok Super 调价",
+   "summary": "Monthly $100 → $100.",
+   "summary_zh": "月付 $100 → $100。",
+   "provider": "xai",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://docs.grok.com/x-subscription/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "price",
+    "plan": "xai/grok/super",
+    "old": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 100,
+     "annual": "unverified"
+    },
+    "new": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 100,
+     "annual": 1000
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:xai/grok/ultra:2026-12-07T14:33:16Z",
+   "type": "plan-change",
+   "title": "Grok Ultra: price changed",
+   "title_zh": "Grok Ultra 调价",
+   "summary": "Monthly $200 → $200.",
+   "summary_zh": "月付 $200 → $200。",
+   "provider": "xai",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://docs.grok.com/x-subscription/pricing",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "price",
+    "plan": "xai/grok/ultra",
+    "old": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 200,
+     "annual": "unverified"
+    },
+    "new": {
+     "region": "global",
+     "currency": "USD",
+     "monthly": 200,
+     "annual": 2000
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:zhipu/glm-coding-plan/team-advanced:added",
+   "type": "plan-change",
+   "title": "GLM Coding Plan Team Advanced seat added",
+   "title_zh": "新增套餐 GLM Coding Plan 团队高级席位",
+   "summary": "Now tracked; ¥1198 a month.",
+   "summary_zh": "已收录，每月 ¥1198。",
+   "provider": "zhipu",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://bigmodel.cn/glm-coding",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "added",
+    "plan": "zhipu/glm-coding-plan/team-advanced",
+    "new": {
+     "region": "global",
+     "currency": "CNY",
+     "monthly": 1198,
+     "annual": 12938.4
+    }
+   }
+  },
+  {
+   "id": "plans:plan-change:zhipu/glm-coding-plan/team-standard:added",
+   "type": "plan-change",
+   "title": "GLM Coding Plan Team Standard seat added",
+   "title_zh": "新增套餐 GLM Coding Plan 团队标准席位",
+   "summary": "Now tracked; ¥598 a month.",
+   "summary_zh": "已收录，每月 ¥598。",
+   "provider": "zhipu",
+   "published_at": "2026-12-07T14:33:16Z",
+   "source_url": "https://bigmodel.cn/glm-coding",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "added",
+    "plan": "zhipu/glm-coding-plan/team-standard",
+    "new": {
+     "region": "global",
+     "currency": "CNY",
+     "monthly": 598,
+     "annual": 6458.4
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-07T14:12:38Z",
    "type": "price-change",
