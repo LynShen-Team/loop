@@ -6,6 +6,22 @@
   },
   "incidents": [
     {
+      "id": "ps_b8d31b3ae0d081ee",
+      "title": "Degraded performance affecting Grok models",
+      "url": "https://status.x.ai/automations/ps_b8d31b3ae0d081ee",
+      "started_at": "2026-12-07T08:06:56Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "disruption",
+      "components": [
+        "Grok Build: Automations",
+        "Grok Build: Cloud Agents",
+        "Grok Build: Terminal UI",
+        "Grok Build: Desktop"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "ps_cd4d9d35290c3267",
       "title": "Tab completion requests failing",
       "url": "https://status.x.ai/cursor-desktop/ps_cd4d9d35290c3267",
