@@ -227,6 +227,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:bc77b3ef9b",
+   "type": "article",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+   "provider": null,
+   "published_at": "2026-12-07T18:26:12Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-07T18:34:31Z"
+  },
+  {
    "id": "news:release-note:4cb446e988",
    "type": "release-note",
    "title": "DeepSeek V4 Pro 0813 rejects structured output",
@@ -5890,5 +5902,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T18:19:38Z"
+ "updated_at": "2026-12-07T18:34:41Z"
 }
