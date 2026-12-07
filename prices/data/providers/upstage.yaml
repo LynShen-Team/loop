@@ -15,8 +15,8 @@ provider:
       note: Solar Pro 4 specs, current price, list price and contributor version.
     - url: https://console.upstage.ai/docs/models/solar-mini-4.md
       note: Solar Mini 4 specs, current price and list price.
-    - url: https://console.upstage.ai/docs/models/solar-mini-4-5-preview.md
-      note: Solar Mini 4.5 Preview specs and preview pricing; Solar Mini 4.5 GA announced for 2026-12-03.
+    - url: https://console.upstage.ai/docs/models/solar-mini-4-5.md
+      note: Solar Mini 4.5 specs, current price and list price (GA 2026-12-03; the preview page was removed).
 
 models:
   - id: solar-pro-4

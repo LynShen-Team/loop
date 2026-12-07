@@ -20,8 +20,8 @@ provider:
       note: "Azure OpenAI price list. Prices are embedded per Region in data-amount attributes and filled in by script; Global, Data Zone and Regional deployments, Standard / Flex / Priority / Batch columns."
     - url: https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/grok/
       note: "Grok on Foundry Models. Sibling pages: deepseek, kimi, llama, mistral-ai, cohere, microsoft, fireworks."
-    - url: https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Foundry%20Models%27
-      note: "Azure Retail Prices API (JSON, paged). Meter names are abbreviated; used only as a cross-check."
+    - url: https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27eastus2%27
+      note: "Azure Retail Prices API (JSON, paged), East US 2 only (all regions is 40+ pages). Meter names are abbreviated; used only as a cross-check."
     - url: https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure
       note: "Models sold directly by Azure: deployment model names."
       expect_prices: false

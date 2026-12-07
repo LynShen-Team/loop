@@ -34,7 +34,8 @@
               "url": { "type": "string", "format": "uri" },
               "note": { "type": "string" },
               "expect_prices": { "type": "boolean", "default": true, "description": "false for help pages that state limits but no prices." },
-              "ignore": { "type": "array", "items": { "type": "string" }, "description": "Regexes for lines that change on every load." }
+              "ignore": { "type": "array", "items": { "type": "string" }, "description": "Regexes for lines that change on every load." },
+              "skip_watch": { "type": "string", "minLength": 10, "description": "Why the daily check cannot read this page from GitHub's runners (e.g. region-blocked). The check skips the page and lists it as skipped." }
             }
           }
         }

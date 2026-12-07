@@ -122,6 +122,11 @@
               "expect_prices": {
                 "type": "boolean",
                 "description": "Set false for model-list pages that carry no prices; the daily check then only requires readable text."
+              },
+              "skip_watch": {
+                "type": "string",
+                "minLength": 10,
+                "description": "Why the daily check cannot read this page from GitHub's runners (e.g. region-blocked). The check skips the page and lists it as skipped."
               }
             }
           }

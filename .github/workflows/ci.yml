@@ -48,6 +48,8 @@ jobs:
             console.log(m.models.length+' models, '+p.plans.length+' plans, '+s.incidents.length+' incidents');"
       - name: Status page readers parse saved feeds
         run: node --test status/scripts/*.test.mjs
+      - name: Page watchers turn JSON price lists into stable text
+        run: node --test scripts/lib/*.test.mjs
       - name: Free-API router (local CLI and hosted service) passes its tests
         run: |
           node --test router/test/*.test.mjs
