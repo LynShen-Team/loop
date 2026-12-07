@@ -2150,6 +2150,45 @@ models:
       - structured_output
     notes: Upgraded GUI-interaction model with thinking and non-thinking modes; same price as gui-plus but different specs, so listed separately. China (Beijing) only.
 
+  - id: qwen4-35b-a3b
+    name: Qwen4-35B-A3B
+    status: active
+    family: qwen4
+    release_date: 2026-12-04
+    open_weights: true
+    context_window: 1000000
+    capabilities:
+      tools: true
+      vision: true
+      reasoning: true
+      prompt_caching: true
+      structured_output: true
+    prices:
+      - currency: CNY
+        input: 0.4
+        output: 2.4
+      - region: intl
+        currency: USD
+        input: 0.06
+        output: 0.36
+        note: Singapore region (International deployment scope), USD.
+        source: https://www.alibabacloud.com/help/en/model-studio/model-pricing
+    sources:
+      pricing: https://help.aliyun.com/zh/model-studio/model-pricing
+      specs: https://help.aliyun.com/zh/model-studio/text-generation-model
+    verified: 2026-12-08
+    unverified:
+      - cache_write
+      - cache_read
+      - max_output
+      - knowledge
+      - modalities
+    notes: >-
+      Open-weight sparse MoE (35B total, about 3B active), 1M context (newly-released-models page, 2026-12-04).
+      Thinking and non-thinking share one price; Batch at half price in China (Beijing). The context-cache page says
+      its explicit-cache creation and hit prices do not follow the usual 125% / 10% ratios and are shown only in the
+      console.
+
   - id: qwen3.8-2.4t-a95b
     name: Qwen3.8-2.4T-A95B
     status: active

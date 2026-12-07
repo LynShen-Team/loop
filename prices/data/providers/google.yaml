@@ -82,7 +82,7 @@ models:
     sources:
       pricing: https://ai.google.dev/gemini-api/docs/pricing
       specs: https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon
-    verified: 2026-11-30
+    verified: 2026-12-08
     notes: >-
       Not available on the Free tier. Output price includes thinking tokens. Implicit caching only (no explicit
       caching, so no storage price). Context window is a unified input+output limit; max output is 65,536 by default
@@ -90,7 +90,7 @@ models:
 
   - id: gemini-4-argon
     name: Gemini 4 Argon
-    status: active
+    status: deprecated
     family: gemini-4
     context_window: 1048576
     max_output: 65536
@@ -156,8 +156,10 @@ models:
     sources:
       pricing: https://ai.google.dev/gemini-api/docs/pricing
       specs: https://ai.google.dev/gemini-api/docs/models/gemini-4-argon
-    verified: 2026-11-30
+    verified: 2026-12-08
     notes: >-
+      Deprecated. From 2026-12-15 it can no longer be selected in Google AI Studio and API requests to
+      gemini-4-argon are routed to gemini-4-carbon and billed at Gemini 4 Carbon rates.
       Not available on the Free tier. Output price includes thinking tokens. Implicit caching only. Max output is
       65,536 by default and up to 1,048,576 with long decode. An invite-only Contributor tier (private preview;
       data used to improve Google products) is listed at $1 input, $5 output, $0.05 cached.
@@ -662,149 +664,6 @@ models:
       A preview model id that the pricing page calls "our legacy Flash model"; the deprecations page lists
       gemini-3.6-flash as its replacement (no shutdown date announced). Prices are for text, image and video input.
       Free tier available.
-
-  - id: gemini-2.5-pro
-    name: Gemini 2.5 Pro
-    status: deprecated
-    family: gemini-2.5
-    context_window: 1048576
-    max_output: 65536
-    release_date: 2025-06-17
-    knowledge: 2025-01
-    modalities:
-      input: [text, image, video, audio, pdf]
-      output: [text]
-    capabilities:
-      tools: true
-      vision: true
-      reasoning: true
-      prompt_caching: true
-      structured_output: true
-    prices:
-      - currency: USD
-        input: 1.25
-        output: 10
-        cache_read: 0.125
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_lte: 200000
-      - currency: USD
-        input: 2.5
-        output: 15
-        cache_read: 0.25
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_gt: 200000
-      - tier: batch
-        currency: USD
-        input: 0.625
-        output: 5
-        cache_read: 0.125
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_lte: 200000
-      - tier: batch
-        currency: USD
-        input: 1.25
-        output: 7.5
-        cache_read: 0.25
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_gt: 200000
-      - tier: flex
-        currency: USD
-        input: 0.625
-        output: 5
-        cache_read: 0.125
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_lte: 200000
-      - tier: flex
-        currency: USD
-        input: 1.25
-        output: 7.5
-        cache_read: 0.25
-        cache_storage_per_hour: 4.5
-        when:
-          input_tokens_gt: 200000
-      - tier: priority
-        currency: USD
-        input: 2.25
-        output: 18
-        cache_read: 0.225
-        cache_storage_per_hour: 8.1
-        when:
-          input_tokens_lte: 200000
-      - tier: priority
-        currency: USD
-        input: 4.5
-        output: 27
-        cache_read: 0.45
-        cache_storage_per_hour: 8.1
-        when:
-          input_tokens_gt: 200000
-    sources:
-      pricing: https://ai.google.dev/gemini-api/docs/pricing
-      specs: https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro
-    verified: 2026-11-30
-    unverified: [open_weights]
-    notes: >-
-      Deprecated; API access limited to existing users. From 2026-12-01 requests to gemini-2.5-pro are routed to
-      gemini-3.8-flash and billed at Gemini 3.8 Flash rates.
-
-  - id: gemini-2.5-flash
-    name: Gemini 2.5 Flash
-    status: deprecated
-    family: gemini-2.5
-    context_window: 1048576
-    max_output: 65536
-    release_date: 2025-06-17
-    knowledge: 2025-01
-    modalities:
-      input: [text, image, video, audio]
-      output: [text]
-    capabilities:
-      tools: true
-      vision: true
-      reasoning: true
-      prompt_caching: true
-      structured_output: true
-    prices:
-      - currency: USD
-        input: 0.3
-        output: 2.5
-        cache_read: 0.03
-        cache_storage_per_hour: 1
-        note: Audio input $1.00, audio cache read $0.10.
-      - tier: batch
-        currency: USD
-        input: 0.15
-        output: 1.25
-        cache_read: 0.03
-        cache_storage_per_hour: 1
-        note: Audio input $0.50, audio cache read $0.10.
-      - tier: flex
-        currency: USD
-        input: 0.15
-        output: 1.25
-        cache_read: 0.03
-        cache_storage_per_hour: 1
-        note: Audio input $0.50, audio cache read $0.10.
-      - tier: priority
-        currency: USD
-        input: 0.54
-        output: 4.5
-        cache_read: 0.054
-        cache_storage_per_hour: 1.8
-        note: Audio input $1.80, audio cache read $0.18.
-    sources:
-      pricing: https://ai.google.dev/gemini-api/docs/pricing
-      specs: https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash
-    verified: 2026-11-30
-    unverified: [open_weights]
-    notes: >-
-      Deprecated; API access limited to existing users. From 2026-12-01 requests to gemini-2.5-flash are routed to
-      gemini-3.5-flash-lite and billed at Gemini 3.5 Flash-Lite rates. Prices are for text, image and video input.
 
   - id: gemini-2.5-flash-lite
     name: Gemini 2.5 Flash-Lite
