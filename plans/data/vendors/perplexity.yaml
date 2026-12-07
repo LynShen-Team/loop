@@ -38,7 +38,7 @@ products:
             monthly: 0
             annual: null
             source: https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Best (automatic model choice); no manual choice of advanced models", zh: "Best（自动选模型）；不可手动选高级模型" }
             source: https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription
@@ -49,7 +49,7 @@ products:
         features:
           - text: { en: "Search history", zh: "搜索历史" }
         sources: [https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you]
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: pro
         name: Pro
         audience: individual
@@ -62,7 +62,7 @@ products:
               en: "Help center lists $20/month or $200/year; the pricing page shows the yearly plan as $17/month, billed upfront. Education Pro: $10/month for verified students and educators."
               zh: "帮助中心写明 $20/月 或 $200/年；定价页把年付显示为折合 $17/月（一次性预付）。教育版 Pro：认证学生与教师 $10/月。"
             source: https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "GPT-6.2 Sol, Gemini 4 Neon, Claude Sonnet 5.5", zh: "GPT-6.2 Sol、Gemini 4 Neon、Claude Sonnet 5.5" }
             source: https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription
@@ -89,7 +89,7 @@ products:
           - https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro
           - https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
           - https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: max
         name: Max
         audience: individual
@@ -102,7 +102,7 @@ products:
               en: "Help center: \"$200/monthly or $2000/annually\"; annual only on the web for new Max subscriptions. The pricing page shows $167/month when billed annually."
               zh: "帮助中心：“$200/月或 $2000/年”；年付仅限网页端新开 Max。定价页显示按年付折合 $167/月。"
             source: https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "All Pro models, plus GPT-6.2 Astra, Gemini 4 Carbon", zh: "Pro 全部模型，另加 GPT-6.2 Astra、Gemini 4 Carbon" }
             source: https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription
@@ -125,7 +125,7 @@ products:
         sources:
           - https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max
           - https://www.perplexity.ai/pro
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: enterprise-pro
         name: Enterprise Pro
         audience: team
@@ -138,7 +138,7 @@ products:
               en: "Help center: $40 per seat per month or $400 per year. The pricing page shows $34/month per seat when billed annually."
               zh: "帮助中心：每席位 $40/月或 $400/年。定价页显示按年付折合每席位 $34/月。"
             source: https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Same Search models as Pro (admins can restrict)", zh: "搜索模型同 Pro（管理员可限制）" }
             source: https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription
@@ -155,7 +155,7 @@ products:
         sources:
           - https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions
           - https://www.perplexity.ai/hub/pricing?p=enterprise
-        verified: 2026-11-30
+        verified: 2026-12-07
       - id: enterprise-max
         name: Enterprise Max
         audience: team
@@ -168,7 +168,7 @@ products:
               en: "Help center: $325 per seat per month or $3,250 per year. The pricing page shows $271/month per seat when billed annually."
               zh: "帮助中心：每席位 $325/月或 $3,250/年。定价页显示按年付折合每席位 $271/月。"
             source: https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions
-            verified: 2026-11-30
+            verified: 2026-12-07
         models:
           - text: { en: "Same Search models as Max (admins can restrict)", zh: "搜索模型同 Max（管理员可限制）" }
             source: https://www.perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription
@@ -183,4 +183,4 @@ products:
         sources:
           - https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions
           - https://www.perplexity.ai/hub/pricing?p=enterprise
-        verified: 2026-11-30
+        verified: 2026-12-07
