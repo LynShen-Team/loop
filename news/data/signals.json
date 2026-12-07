@@ -263,6 +263,58 @@
    "seen_at": "2026-12-07T17:04:38Z"
   },
   {
+   "id": "news:release-note:04aa6d4815",
+   "type": "release-note",
+   "title": "Post-training: LoRA rank 64 and fewer GPUs for DeepSeek V4.1 Flash",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-07T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T17:49:30Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:f6ad643b90",
+   "type": "release-note",
+   "title": "Higher maximum rank",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-07T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T17:49:30Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:aed3998d18",
+   "type": "release-note",
+   "title": "Fewer GPUs per resource",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-07T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T17:49:30Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:c9b3ca8075",
+   "type": "release-note",
+   "title": "Faster decoding, fewer long samples at once",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-07T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-07T17:49:30Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:950490b2b8",
    "type": "article",
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
@@ -5838,5 +5890,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T17:34:39Z"
+ "updated_at": "2026-12-07T17:49:42Z"
 }
