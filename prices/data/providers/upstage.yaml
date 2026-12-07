@@ -86,10 +86,9 @@ models:
       Same model as solar-pro-4-260806. Upstage stores requests and responses for 1 year and uses them for evaluation
       and training; an organization owner must turn on Contributor models first.
 
-  - id: solar-mini-4
+  - id: solar-mini-4-260922
     name: Solar Mini 4
-    aliases: [solar-mini-4-260922]
-    status: active
+    status: deprecated
     family: solar-mini
     context_window: 512000
     max_output: 128000
@@ -114,19 +113,21 @@ models:
     sources:
       pricing: https://www.upstage.ai/pricing
       specs: https://console.upstage.ai/docs/models/solar-mini-4.md
-    verified: 2026-11-30
+    verified: 2026-12-08
     unverified: [open_weights]
     notes: >-
       35B total / 3B active parameters. Docs give "512K" context and "128K" max output, written here as 512000 /
-      128000.
+      128000. Since 2026-12-03 (KST) the solar-mini-4 and solar-mini4 aliases route to Solar Mini 4.5; this pinned
+      version stays callable until end of service on 2026-12-30 (KST).
 
-  - id: solar-mini-4-5-preview
-    name: Solar Mini 4.5 Preview
-    status: preview
+  - id: solar-mini-4-5
+    name: Solar Mini 4.5
+    aliases: [solar-mini-4-5-261203, solar-mini-4-5-preview, solar-mini-4, solar-mini4]
+    status: active
     family: solar-mini
     context_window: 512000
     max_output: 128000
-    release_date: 2026-11-23
+    release_date: 2026-12-03
     knowledge: 2026-08
     modalities:
       input: [text]
@@ -143,7 +144,7 @@ models:
         output: 0.04
         cache_read: 0.001
         until: 2026-12-15
-        note: Preview price, 90% off the list price of $0.10 input / $0.01 cached / $0.40 output.
+        note: Launch price, 90% off the list price of $0.10 input / $0.01 cached / $0.40 output.
       - currency: USD
         input: 0.05
         output: 0.2
@@ -152,9 +153,9 @@ models:
         note: Scheduled on the pricing page as 50% off until further notice.
     sources:
       pricing: https://www.upstage.ai/pricing
-      specs: https://console.upstage.ai/docs/models/solar-mini-4-5-preview.md
-    verified: 2026-11-30
+      specs: https://console.upstage.ai/docs/models/solar-mini-4-5.md
+    verified: 2026-12-08
     unverified: [open_weights]
     notes: >-
-      35B total / 3B active parameters. Solar Mini 4.5 is announced for 2026-12-03; from then requests to
-      solar-mini-4-5-preview are routed to solar-mini-4-5. Docs give "512K" context and "128K" max output.
+      34B total / 3B active parameters. Generally available since 2026-12-03 (KST); requests to solar-mini-4-5-preview
+      and the solar-mini-4 alias are routed to this version. Docs give "512K" context and "128K" max output.
