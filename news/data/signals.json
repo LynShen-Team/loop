@@ -227,6 +227,40 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:43fbb44691",
+   "type": "discussion",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T22:53:09Z",
+   "source_url": "https://news.ycombinator.com/item?id=50788769",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-07T00:19:25Z",
+   "metrics": {
+    "points": 62,
+    "comments": 17,
+    "link": "https://twitter.com/game00dev/status/2129709935953076495"
+   }
+  },
+  {
+   "id": "news:discussion:00ac1153b9",
+   "type": "discussion",
+   "title": "Learnings from running an LLM honeypot network",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-06T20:02:17Z",
+   "source_url": "https://news.ycombinator.com/item?id=50787125",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-07T00:19:25Z",
+   "metrics": {
+    "points": 60,
+    "comments": 11,
+    "link": "https://vectoral.com/blog/llm-honeypot-network"
+   }
+  },
+  {
    "id": "news:discussion:9b34448564",
    "type": "discussion",
    "title": "Mid-conversation system instructions in the Gemini API",
@@ -5486,5 +5520,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T00:04:43Z"
+ "updated_at": "2026-12-07T00:19:43Z"
 }
