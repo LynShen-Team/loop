@@ -227,6 +227,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:ef0934ad93",
+   "type": "sdk-release",
+   "title": "google-cloud-sdk-v1.1.5",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-07T18:38:11Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T18:49:23Z"
+  },
+  {
+   "id": "news:sdk-release:5e26d30854",
+   "type": "sdk-release",
+   "title": "sdk-v1.18.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-07T18:38:07Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-07T18:49:23Z"
+  },
+  {
    "id": "news:article:bc77b3ef9b",
    "type": "article",
    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
@@ -5902,5 +5926,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T18:34:41Z"
+ "updated_at": "2026-12-07T18:49:39Z"
 }
