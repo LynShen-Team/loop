@@ -1,10 +1,33 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-07T12:42:40Z",
+ "generated_at": "2026-12-07T13:01:49Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "plans:plan-change:minimax/m-plan/scale:added",
+   "type": "plan-change",
+   "title": "MiniMax M Plan Scale added",
+   "title_zh": "新增套餐 MiniMax M Plan Scale",
+   "summary": "Now tracked; ¥1299 a month.",
+   "summary_zh": "已收录，每月 ¥1299。",
+   "provider": "minimax",
+   "published_at": "2026-12-07T13:01:49Z",
+   "source_url": "https://www.minimax.cn/m-plan",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "change": "added",
+    "plan": "minimax/m-plan/scale",
+    "new": {
+     "region": "global",
+     "currency": "CNY",
+     "monthly": 1299,
+     "annual": 12990
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/google/gemma-4-26b-a4b-it:2026-12-07T12:42:40Z",
    "type": "price-change",
