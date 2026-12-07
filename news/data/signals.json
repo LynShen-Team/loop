@@ -3057,6 +3057,42 @@
    "seen_at": "2026-12-06T08:04:27Z"
   },
   {
+   "id": "news:release-note:df229e01ee",
+   "type": "release-note",
+   "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+   "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and suppor…",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-01T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-07T08:04:28Z"
+  },
+  {
+   "id": "news:release-note:44cd1c7b03",
+   "type": "release-note",
+   "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+   "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-01T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-07T08:04:28Z"
+  },
+  {
+   "id": "news:release-note:552995c5de",
+   "type": "release-note",
+   "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+   "summary": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs).",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-01T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-07T08:04:28Z"
+  },
+  {
    "id": "news:discussion:f07d59d5c8",
    "type": "discussion",
    "title": "Codex 明天上午 8 点重置",
@@ -5688,5 +5724,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-07T07:49:50Z"
+ "updated_at": "2026-12-07T08:04:38Z"
 }
