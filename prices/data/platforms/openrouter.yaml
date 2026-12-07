@@ -3149,9 +3149,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.875
-        cache_read: 0.105
+        input: 0.12
+        output: 0.9
+        cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-07
@@ -3536,27 +3536,19 @@ models:
     canonical: tencent/hy4-preview
     status: preview
     context_window: 1048576
-    max_output: 64000
+    max_output: 262144
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.7506
-        output: 2.2509
-        cache_read: 0.0378
-        when:
-          time: UTC 16:00-24:00
-      - currency: USD
         input: 0.834
         output: 2.501
         cache_read: 0.042
-        when:
-          time: UTC 00:00-16:00
     sources:
       pricing: https://openrouter.ai/tencent/hy4-preview
     verified: 2026-12-07
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.20
     name: Grok 4.20
