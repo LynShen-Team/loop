@@ -1,0 +1,776 @@
+AI21 Labs Jamba 1.5 Large | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 2 per 1M tokens
+AI21 Labs Jamba 1.5 Large | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 8 per 1M tokens
+AI21 Labs Jamba 1.5 Mini | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.2 per 1M tokens
+AI21 Labs Jamba 1.5 Mini | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 0.4 per 1M tokens
+AI21 Labs Jamba-Instruct | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.5 per 1M tokens
+AI21 Labs Jamba-Instruct | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 0.7 per 1M tokens
+AI21 Labs Jurassic Mid | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 12.5 per 1M tokens
+AI21 Labs Jurassic Mid | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 12.5 per 1M tokens
+AI21 Labs Jurassic Ultra | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 18.8 per 1M tokens
+AI21 Labs Jurassic Ultra | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 18.8 per 1M tokens
+AI21 Labs Jurassic Ultra | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 59.2 per hour
+AI21 Labs Jurassic Ultra | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 32.5 per hour
+AI21 Labs Jurassic Ultra | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No-Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 62 per hour
+Anthropic Claude 2.0 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 22.04 per 1M tokens
+Anthropic Claude 2.0 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 8 per 1M tokens
+Anthropic Claude 2.0 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 24 per 1M tokens
+Anthropic Claude 2.0 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 65.36 per 1M tokens
+Anthropic Claude 2.0 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 63 per hour
+Anthropic Claude 2.0 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 35 per hour
+Anthropic Claude 2.0 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 70 per hour
+Anthropic Claude 3 Haiku | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 0.125 per 1M tokens
+Anthropic Claude 3 Haiku | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_MillionBatchInputTokens-Units | USD 0.125 per 1M tokens
+Anthropic Claude 3 Haiku | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_MillionBatchOutputTokens-Units | USD 0.625 per 1M tokens
+Anthropic Claude 3 Haiku | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 0.625 per 1M tokens
+Anthropic Claude 3 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_1MonthCommit-Units | USD 120 per hour
+Anthropic Claude 3 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_6MonthCommit-Units | USD 66 per hour
+Anthropic Claude 3 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_NoCommit-Units | USD 132 per hour
+Anthropic Claude 3 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_NoCommit_ModelUnits-Units | USD 132 per hour
+Anthropic Claude 3 Haiku | Customized Model Storage 1 Month | USE1-MP:USE1_Customization_Storage-Units | USD 20 per Model/month
+Anthropic Claude 3 Haiku | Customized Model Storage 1 Month | USE1-MP:USE1_ModelStorage1Month-Units | USD 20 per Model/month
+Anthropic Claude 3 Haiku | Million model customization tokens | USE1-MP:USE1_CustomizationTokenCount-Units | USD 12 per Training Tokens
+Anthropic Claude 3 Haiku | Million model customization tokens | USE1-MP:USE1_Customization_Training-Units | USD 12 per Images Processed
+Anthropic Claude 3 Haiku | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.25 per 1M tokens
+Anthropic Claude 3 Haiku | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 1.25 per 1M tokens
+Anthropic Claude 3 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 80 per hour
+Anthropic Claude 3 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 44 per hour
+Anthropic Claude 3 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 88 per hour
+Anthropic Claude 3 Opus | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3 Opus | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_MillionBatchInputTokens-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3 Opus | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_MillionBatchOutputTokens-Units | USD 37.5 per 1M tokens
+Anthropic Claude 3 Opus | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 37.5 per 1M tokens
+Anthropic Claude 3 Opus | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude 3 Opus | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 75 per 1M tokens
+Anthropic Claude 3 Sonnet | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3 Sonnet | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_MillionBatchInputTokens-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3 Sonnet | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_MillionBatchOutputTokens-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3 Sonnet | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3 Sonnet | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Anthropic Claude 3 Sonnet | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude 3 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 80 per hour
+Anthropic Claude 3 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 44 per hour
+Anthropic Claude 3 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 88 per hour
+Anthropic Claude 3.5 Haiku | Batch Inference | Input tokens | Million Batch Input Tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 0.4 per 1M tokens
+Anthropic Claude 3.5 Haiku | Batch Inference | Output tokens | Million Batch Response Tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 2 per 1M tokens
+Anthropic Claude 3.5 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price 1 Month Commit | USE1-MP:USE1_CustomModel_ProvisionedThroughput_1MonthCommit-Units | USD 240.3 per hour
+Anthropic Claude 3.5 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price 6 Months Commit | USE1-MP:USE1_CustomModel_ProvisionedThroughput_6MonthCommit-Units | USD 133.5 per hour
+Anthropic Claude 3.5 Haiku | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price No Commit | USE1-MP:USE1_CustomModel_ProvisionedThroughput_NoCommit-Units | USD 267 per hour
+Anthropic Claude 3.5 Haiku | On-demand Inference | Input tokens | Million Input Tokens (Latency Optimized Inference) | USE1-MP:USE1_InputTokenCount_LatencyOptimized-Units | USD 1 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.8 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Output tokens | Million Output Tokens (Latency Optimized Inference) | USE1-MP:USE1_OutputTokenCount_LatencyOptimized-Units | USD 5 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 4 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens (Latency Optimized Inference) | USE1-MP:USE1_CacheReadInputTokenCount_LatencyOptimized-Units | USD 0.1 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.08 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens (Latency Optimized Inference) | USE1-MP:USE1_CacheWriteInputTokenCount_LatencyOptimized-Units | USD 1.25 per 1M tokens
+Anthropic Claude 3.5 Haiku | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 1 per 1M tokens
+Anthropic Claude 3.5 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price 1 Month Commit | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 160.2 per hour
+Anthropic Claude 3.5 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price 6 Months Commit | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 89 per hour
+Anthropic Claude 3.5 Haiku | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price No Commit | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 178 per hour
+Anthropic Claude 3.5 Sonnet v2 | Batch Inference | Input tokens | Million Batch Input Tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | Batch Inference | Output tokens | Million Batch Response Tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.3 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 3.75 per 1M tokens
+Anthropic Claude 3.5 Sonnet v2 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 158.4 per hour
+Anthropic Claude 3.5 Sonnet v2 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 88 per hour
+Anthropic Claude 3.5 Sonnet v2 | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 176 per hour
+Anthropic Claude 3.5 Sonnet | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet | Batch Inference | Input tokens | Million batch input tokens | USE1-MP:USE1_MillionBatchInputTokens-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_MillionBatchOutputTokens-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet | Batch Inference | Output tokens | Million batch output tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3.5 Sonnet | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Anthropic Claude 3.5 Sonnet | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude 3.5 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 158.4 per hour
+Anthropic Claude 3.5 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 88 per hour
+Anthropic Claude 3.5 Sonnet | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 176 per hour
+Anthropic Claude 3.7 Sonnet | Batch Inference | Input tokens | Million Batch Input Tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude 3.7 Sonnet | Batch Inference | Output tokens | Million Batch Response Tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude 3.7 Sonnet | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Anthropic Claude 3.7 Sonnet | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude 3.7 Sonnet | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.3 per 1M tokens
+Anthropic Claude 3.7 Sonnet | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 3.75 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 55 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 50 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 1.1 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 1 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 22 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 20 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 13.75 per 1M tokens
+Anthropic Claude Fable 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 12.5 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 55 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 50 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.275 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.25 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 22 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 20 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 13.75 per 1M tokens
+Anthropic Claude Fable 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 12.5 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 8.8 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 8 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 44 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 40 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 17.6 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 16 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Fable 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Haiku 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 0.5 per 1M tokens
+Anthropic Claude Haiku 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Regional | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 0.55 per 1M tokens
+Anthropic Claude Haiku 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 2.5 per 1M tokens
+Anthropic Claude Haiku 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Regional | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 2.75 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 1 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Input tokens | Million Input Tokens Regional | USE1-MP:USE1_InputTokenCount-Units | USD 1.1 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 5 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Output tokens | Million Response Tokens Regional | USE1-MP:USE1_OutputTokenCount-Units | USD 5.5 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.1 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Regional | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.11 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Global | USE1-MP:USE1_CacheWrite1hInputTokenCount_Global-Units | USD 2 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWrite1hInputTokenCount-Units | USD 2.2 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 1.25 per 1M tokens
+Anthropic Claude Haiku 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 1.375 per 1M tokens
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_InputTPM_Global-Units | USD 0.06 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_InputTPM_Geo-Units | USD 0.066 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_InputTPM_Global-Units | USD 0.054 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_InputTPM_Geo-Units | USD 0.0594 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_OutputTPM_Global-Units | USD 0.3 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_OutputTPM_Geo-Units | USD 0.33 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_OutputTPM_Global-Units | USD 0.27 per 1M TPM Hour
+Anthropic Claude Haiku 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_OutputTPM_Geo-Units | USD 0.297 per 1M TPM Hour
+Anthropic Claude Haiku 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 0.11 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 0.1 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard, Long Context | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 0.55 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard, Long Context, Global | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 0.5 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 0.55 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 0.5 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard, Long Context | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 2.75 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard, Long Context, Global | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 2.5 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.011 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.01 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Long Context | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.055 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Long Context, Global | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.05 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 0.22 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 0.2 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Long Context | USE1-MP:USE1_cache_write_tokens_1h_long_ctx_standard-Units | USD 1.1 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Long Context, Global | USE1-MP:USE1_cache_write_tokens_1h_long_ctx_global_standard-Units | USD 1 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 0.1375 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 0.125 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Long Context | USE1-MP:USE1_cache_write_tokens_long_ctx_standard-Units | USD 0.6875 per 1M tokens
+Anthropic Claude Haiku 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Long Context, Global | USE1-MP:USE1_cache_write_tokens_long_ctx_global_standard-Units | USD 0.625 per 1M tokens
+Anthropic Claude Instant | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_1MonthCommit-Units | USD 39.6 per hour
+Anthropic Claude Instant | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_6MonthCommit-Units | USD 22 per hour
+Anthropic Claude Instant | Custom Model Provisioned Throughput Inference | Model units | Custom Model Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_CustomModel_ProvisionedThroughput_NoCommit-Units | USD 44 per hour
+Anthropic Claude Instant | Customized model storage 1 month | USE1-MP:USE1_Customization_Storage-Units | USD 1.95 per Model/month
+Anthropic Claude Instant | Customized model storage 1 month | USE1-MP:USE1_ModelStorage1Month-Units | USD 1.95 per Model/month
+Anthropic Claude Instant | Million model customization tokens | USE1-MP:USE1_CustomizationTokenCount-Units | USD 2 per Training Tokens
+Anthropic Claude Instant | Million model customization tokens | USE1-MP:USE1_Customization_Training-Units | USD 2 per Images Processed
+Anthropic Claude Instant | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.8 per 1M tokens
+Anthropic Claude Instant | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3.26 per 1M tokens
+Anthropic Claude Instant | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 11.02 per 1M tokens
+Anthropic Claude Instant | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 2.4 per 1M tokens
+Anthropic Claude Instant | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 39.6 per hour
+Anthropic Claude Instant | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 22 per hour
+Anthropic Claude Instant | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 44 per hour
+Anthropic Claude Mythos 5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Mythos 5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 55 per 1M tokens
+Anthropic Claude Mythos 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 1.1 per 1M tokens
+Anthropic Claude Mythos 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 22 per 1M tokens
+Anthropic Claude Mythos 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 13.75 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 55 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 50 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.275 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.25 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 22 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 20 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 13.75 per 1M tokens
+Anthropic Claude Mythos 5.1 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 12.5 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 8.8 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 8 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 44 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 40 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 17.6 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 16 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Mythos 5.2 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Mythos Preview | On-demand Inference | Input tokens | Million Input Tokens Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 27.5 per 1M tokens
+Anthropic Claude Mythos Preview | On-demand Inference | Output tokens | Million Response Tokens Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 137.5 per 1M tokens
+Anthropic Claude Mythos Preview | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 2.75 per 1M tokens
+Anthropic Claude Mythos Preview | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 55 per 1M tokens
+Anthropic Claude Mythos Preview | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 34.375 per 1M tokens
+Anthropic Claude Opus 4 | Batch Inference | Input tokens | Million Batch Input Tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude Opus 4 | Batch Inference | Output tokens | Million Batch Response Tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 37.5 per 1M tokens
+Anthropic Claude Opus 4 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude Opus 4 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 75 per 1M tokens
+Anthropic Claude Opus 4 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 1.5 per 1M tokens
+Anthropic Claude Opus 4 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 18.75 per 1M tokens
+Anthropic Claude Opus 4.1 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude Opus 4.1 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 75 per 1M tokens
+Anthropic Claude Opus 4.1 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 1.5 per 1M tokens
+Anthropic Claude Opus 4.1 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 18.75 per 1M tokens
+Anthropic Claude Opus 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 2.5 per 1M tokens
+Anthropic Claude Opus 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Regional | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 2.75 per 1M tokens
+Anthropic Claude Opus 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 12.5 per 1M tokens
+Anthropic Claude Opus 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Regional | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 13.75 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 5 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Input tokens | Million Input Tokens Regional | USE1-MP:USE1_InputTokenCount-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 25 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Output tokens | Million Response Tokens Regional | USE1-MP:USE1_OutputTokenCount-Units | USD 27.5 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.5 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Regional | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.55 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Global | USE1-MP:USE1_CacheWrite1hInputTokenCount_Global-Units | USD 10 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWrite1hInputTokenCount-Units | USD 11 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 6.25 per 1M tokens
+Anthropic Claude Opus 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 6.875 per 1M tokens
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_InputTPM_Global-Units | USD 0.3 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_InputTPM_Geo-Units | USD 0.33 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_InputTPM_Global-Units | USD 0.27 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_InputTPM_Geo-Units | USD 0.297 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_OutputTPM_Global-Units | USD 1.5 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_OutputTPM_Geo-Units | USD 1.65 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_OutputTPM_Global-Units | USD 1.35 per 1M TPM Hour
+Anthropic Claude Opus 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_OutputTPM_Geo-Units | USD 1.485 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 2.5 per 1M tokens
+Anthropic Claude Opus 4.6 | Batch Inference | Input tokens | Million Batch Input Tokens Regional | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 2.75 per 1M tokens
+Anthropic Claude Opus 4.6 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 12.5 per 1M tokens
+Anthropic Claude Opus 4.6 | Batch Inference | Output tokens | Million Batch Response Tokens Regional | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 13.75 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 5 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Input tokens | Million Input Tokens Regional | USE1-MP:USE1_InputTokenCount-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 25 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Output tokens | Million Response Tokens Regional | USE1-MP:USE1_OutputTokenCount-Units | USD 27.5 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.5 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Regional | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.55 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Global | USE1-MP:USE1_CacheWrite1hInputTokenCount_Global-Units | USD 10 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWrite1hInputTokenCount-Units | USD 11 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 6.25 per 1M tokens
+Anthropic Claude Opus 4.6 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 6.875 per 1M tokens
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_InputTPM_Global-Units | USD 0.3 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_InputTPM_Geo-Units | USD 0.33 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_InputTPM_Global-Units | USD 0.27 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_InputTPM_Geo-Units | USD 0.297 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_OutputTPM_Global-Units | USD 1.5 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_OutputTPM_Geo-Units | USD 1.65 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_OutputTPM_Global-Units | USD 1.35 per 1M TPM Hour
+Anthropic Claude Opus 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_OutputTPM_Geo-Units | USD 1.485 per 1M TPM Hour
+Anthropic Claude Opus 4.7 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 5 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 27.5 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 25 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.55 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.5 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 6.875 per 1M tokens
+Anthropic Claude Opus 4.7 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 6.25 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 5 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 27.5 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 25 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.55 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.5 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 6.875 per 1M tokens
+Anthropic Claude Opus 4.8 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 6.25 per 1M tokens
+Anthropic Claude Opus 5 | Batch Inference | Input tokens | Input Tokens - Batch | USE1-MP:USE1_input_tokens_batch-Units | USD 2.75 per 1M tokens
+Anthropic Claude Opus 5 | Batch Inference | Input tokens | Input Tokens - Batch, Global | USE1-MP:USE1_input_tokens_global_batch-Units | USD 2.5 per 1M tokens
+Anthropic Claude Opus 5 | Batch Inference | Output tokens | Output Tokens - Batch | USE1-MP:USE1_output_tokens_batch-Units | USD 13.75 per 1M tokens
+Anthropic Claude Opus 5 | Batch Inference | Output tokens | Output Tokens - Batch, Global | USE1-MP:USE1_output_tokens_global_batch-Units | USD 12.5 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 5 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 27.5 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 25 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.55 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.5 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 6.875 per 1M tokens
+Anthropic Claude Opus 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 6.25 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 4.4 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 4 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 22 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 20 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 8.8 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 8 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 5.5 per 1M tokens
+Anthropic Claude Opus 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 5 per 1M tokens
+Anthropic Claude Sonnet 4 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude Sonnet 4 | Batch Inference | Input tokens | Million Batch Input Tokens | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude Sonnet 4 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude Sonnet 4 | Batch Inference | Output tokens | Million Batch Response Tokens | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 3 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Input tokens | Million Input Tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 15 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Output tokens | Million Response Tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.3 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.3 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 3.75 per 1M tokens
+Anthropic Claude Sonnet 4 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 3.75 per 1M tokens
+Anthropic Claude Sonnet 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude Sonnet 4.5 | Batch Inference | Input tokens | Million Batch Input Tokens Regional | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.65 per 1M tokens
+Anthropic Claude Sonnet 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude Sonnet 4.5 | Batch Inference | Output tokens | Million Batch Response Tokens Regional | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 8.25 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 3 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Input tokens | Million Input Tokens Regional | USE1-MP:USE1_InputTokenCount-Units | USD 3.3 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 15 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Output tokens | Million Response Tokens Regional | USE1-MP:USE1_OutputTokenCount-Units | USD 16.5 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.3 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Regional | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.33 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Global | USE1-MP:USE1_CacheWrite1hInputTokenCount_Global-Units | USD 6 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWrite1hInputTokenCount-Units | USD 6.6 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 3.75 per 1M tokens
+Anthropic Claude Sonnet 4.5 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Regional | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 4.125 per 1M tokens
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_InputTPM_Global-Units | USD 0.18 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_InputTPM_Geo-Units | USD 0.198 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_InputTPM_Global-Units | USD 0.162 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_InputTPM_Geo-Units | USD 0.1782 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_OutputTPM_Global-Units | USD 0.9 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Regional | USE1-MP:USE1_Reserved_1Month_OutputTPM_Geo-Units | USD 0.99 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_OutputTPM_Global-Units | USD 0.81 per 1M TPM Hour
+Anthropic Claude Sonnet 4.5 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Regional | USE1-MP:USE1_Reserved_3Month_OutputTPM_Geo-Units | USD 0.891 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Batch Inference | Input tokens | Million Batch Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global_Batch-Units | USD 1.5 per 1M tokens
+Anthropic Claude Sonnet 4.6 | Batch Inference | Input tokens | Million Batch Input Tokens Regional CRIS | USE1-MP:USE1_InputTokenCount_Batch-Units | USD 1.65 per 1M tokens
+Anthropic Claude Sonnet 4.6 | Batch Inference | Output tokens | Million Batch Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global_Batch-Units | USD 7.5 per 1M tokens
+Anthropic Claude Sonnet 4.6 | Batch Inference | Output tokens | Million Batch Response Tokens Regional CRIS | USE1-MP:USE1_OutputTokenCount_Batch-Units | USD 8.25 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Input tokens | Million Input Tokens Global | USE1-MP:USE1_InputTokenCount_Global-Units | USD 3 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Input tokens | Million Input Tokens Regional CRIS | USE1-MP:USE1_InputTokenCount-Units | USD 3.3 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Output tokens | Million Response Tokens Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 15 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Output tokens | Million Response Tokens Regional CRIS | USE1-MP:USE1_OutputTokenCount-Units | USD 16.5 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Global | USE1-MP:USE1_CacheReadInputTokenCount_Global-Units | USD 0.3 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache read input tokens | Million Cache Read Input Tokens Regional CRIS | USE1-MP:USE1_CacheReadInputTokenCount-Units | USD 0.33 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Global | USE1-MP:USE1_CacheWrite1hInputTokenCount_Global-Units | USD 6 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache write input tokens | Million 1 hour Cache Write Input Tokens Regional CRIS | USE1-MP:USE1_CacheWrite1hInputTokenCount-Units | USD 6.6 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Global | USE1-MP:USE1_CacheWriteInputTokenCount_Global-Units | USD 3.75 per 1M tokens
+Anthropic Claude Sonnet 4.6 | On-demand Inference | Prompt cache write input tokens | Million Cache Write Input Tokens Regional CRIS | USE1-MP:USE1_CacheWriteInputTokenCount-Units | USD 4.125 per 1M tokens
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_InputTPM_Global-Units | USD 0.18 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 1 Month Regional CRIS | USE1-MP:USE1_Reserved_1Month_InputTPM_Geo-Units | USD 0.198 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_InputTPM_Global-Units | USD 0.162 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Input tokens | Per Hour per 1K Input TPM Reserved 3 Month Regional CRIS | USE1-MP:USE1_Reserved_3Month_InputTPM_Geo-Units | USD 0.1782 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Global | USE1-MP:USE1_Reserved_1Month_OutputTPM_Global-Units | USD 0.9 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 1 Month Regional CRIS | USE1-MP:USE1_Reserved_1Month_OutputTPM_Geo-Units | USD 0.99 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Global | USE1-MP:USE1_Reserved_3Month_OutputTPM_Global-Units | USD 0.81 per 1M TPM Hour
+Anthropic Claude Sonnet 4.6 | Provisioned Throughput Inference | Output tokens | Per Hour per 1K Output TPM Reserved 3 Month Regional CRIS | USE1-MP:USE1_Reserved_3Month_OutputTPM_Geo-Units | USD 0.891 per 1M TPM Hour
+Anthropic Claude Sonnet 5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 4.4 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 4 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 2.75 per 1M tokens
+Anthropic Claude Sonnet 5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 2.5 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Input tokens | Input Tokens - Standard, Global | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Output tokens | Output Tokens - Standard, Global | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.11 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache read input tokens | Cache Read Tokens - Standard, Global | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.1 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard | USE1-MP:USE1_cache_write_tokens_1h_standard-Units | USD 4.4 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens (1h TTL) - Standard, Global | USE1-MP:USE1_cache_write_tokens_1h_global_standard-Units | USD 4 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard | USE1-MP:USE1_cache_write_tokens_standard-Units | USD 2.75 per 1M tokens
+Anthropic Claude Sonnet 5.5 | On-demand Inference | Prompt cache write input tokens | Cache Write Tokens - Standard, Global | USE1-MP:USE1_cache_write_tokens_global_standard-Units | USD 2.5 per 1M tokens
+Cohere Command R | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.5 per 1M tokens
+Cohere Command R | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 1.5 per 1M tokens
+Cohere Command R+ | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 3 per 1M tokens
+Cohere Command R+ | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 15 per 1M tokens
+Cohere Command | Customized model storage per month | USE1-MP:USE1_Customization_Storage-Units | USD 1.95 per Model/month
+Cohere Command | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 1 per 1M tokens
+Cohere Command | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 2 per 1M tokens
+Cohere Command | Price per million model customization tokens | USE1-MP:USE1_Customization_Training-Units | USD 4 per Images Processed
+Cohere Command | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 39.6 per hour
+Cohere Command | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 23.77 per hour
+Cohere Command | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 49.5 per hour
+Cohere Command-Light | Customization_Storage | USE1-MP:USE1_Customization_Storage-Units | USD 1.95 per Model/month
+Cohere Command-Light | Customization_Training | USE1-MP:USE1_Customization_Training-Units | USD 1 per Images Processed
+Cohere Command-Light | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.3 per 1M tokens
+Cohere Command-Light | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 0.6 per 1M tokens
+Cohere Command-Light | Provisioned Throughput Inference | Model units | ProvisionedThroughput_1MonthCommit_ModelUnits_Usage | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 6.85 per hour
+Cohere Command-Light | Provisioned Throughput Inference | Model units | ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 4.11 per hour
+Cohere Command-Light | Provisioned Throughput Inference | Model units | ProvisionedThroughput_NoCommit_ModelUnits_Usage | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 8.56 per hour
+Cohere Embed English | On-demand Inference | Input image | Price per 1 image | USE1-MP:USE1_InputImageCount-Units | USD 0.0001 per Input Images
+Cohere Embed English | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.1 per 1M tokens
+Cohere Embed English | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 6.76 per hour
+Cohere Embed English | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 6.41 per hour
+Cohere Embed English | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 7.12 per hour
+Cohere Embed Multilingual | On-demand Inference | Input image | Price per 1 image | USE1-MP:USE1_InputImageCount-Units | USD 0.0001 per Input Images
+Cohere Embed Multilingual | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.1 per 1M tokens
+Cohere Embed Multilingual | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 6.76 per hour
+Cohere Embed Multilingual | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 6.41 per hour
+Cohere Embed Multilingual | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 7.12 per hour
+Cohere Embed v4 | On-demand Inference | Input tokens | InputTokenCount | USE1-MP:USE1_Cohere_Embed_V4-Units | USD 2e-8 per Embeddings
+Cohere Embed v4 | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.12 per 1M tokens
+Cohere Rerank 3.5 | On-demand Inference | Input tokens | Price per 1 search unit | USE1-MP:USE1_search_units-Units | USD 0.002 per Search Units
+Meta Llama2-13B | Model Storage cost per month | USE1-MP:USE1_Customization_Storage-Units | USD 1.95 per Model/month
+Meta Llama2-13B | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.75 per 1M tokens
+Meta Llama2-13B | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 1 per 1M tokens
+Meta Llama2-13B | Price per million model customization tokens | USE1-MP:USE1_Customization_Training-Units | USD 1.49 per Images Processed
+Meta Llama2-13B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 21.18 per hour
+Meta Llama2-13B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 13.08 per hour
+Meta Llama2-13B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 23.5 per hour
+Meta Llama2-70B | Model Storage cost per month | USE1-MP:USE1_Customization_Storage-Units | USD 1.95 per Model/month
+Meta Llama2-70B | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 1.95 per 1M tokens
+Meta Llama2-70B | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 2.56 per 1M tokens
+Meta Llama2-70B | Price per million model customization tokens | USE1-MP:USE1_Customization_Training-Units | USD 7.99 per Images Processed
+Meta Llama2-70B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (1 Month Commit) | USE1-MP:USE1_ProvisionedThroughput_1MonthCommit_ModelUnits_Usage-Units | USD 21.18 per hour
+Meta Llama2-70B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (6 Months Commit) | USE1-MP:USE1_ProvisionedThroughput_6MonthsCommit_ModelUnits_Usage-Units | USD 13.08 per hour
+Meta Llama2-70B | Provisioned Throughput Inference | Model units | Provisioned Throughput Hourly Price (No Commit) | USE1-MP:USE1_ProvisionedThroughput_NoCommit_ModelUnits_Usage-Units | USD 23.5 per hour
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 0.1 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 0.11 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 0.5 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 0.75 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 0.825 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.01 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.02 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.022 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.011 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 0.125 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 0.25 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 0.275 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 0.1375 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 15 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI Daybreak Blue: GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 20 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 40 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 44 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 22 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 100 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 150 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 165 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 110 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 25 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 50 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 55 per 1M tokens
+OpenAI OpenAI Daybreak Red: GPT-6 Cyber | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 27.5 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 24.75 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI GPT-5.4 | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.275 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 49.5 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 33 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Prompt cache read input tokens | cached_input_tokens_long_ctx_standard | USE1-MP:USE1_cached_input_tokens_long_ctx_standard-Units | USD 1.1 per 1M tokens
+OpenAI OpenAI GPT-5.5 | On-demand Inference | Prompt cache read input tokens | cached_input_tokens_standard | USE1-MP:USE1_cached_input_tokens_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 1.2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 1.8 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 1.98 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 1.32 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.02 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.04 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.044 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.022 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 0.25 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 0.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI GPT-5.6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 0.275 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 30 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 45 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 49.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 33 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 1 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 1.1 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 6.25 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 12.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 13.75 per 1M tokens
+OpenAI OpenAI GPT-5.6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 6.875 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 12 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 18 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 19.8 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 13.2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-5.6 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_global_ultrafast | USE1-MP:USE1_input_tokens_global_ultrafast-Units | USD 60 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_global_ultrafast-Units | USD 120 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_ultrafast-Units | USD 132 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_ultrafast | USE1-MP:USE1_input_tokens_ultrafast-Units | USD 66 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 20 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 22 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_global_ultrafast | USE1-MP:USE1_output_tokens_global_ultrafast-Units | USD 300 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_global_ultrafast-Units | USD 450 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_ultrafast-Units | USD 495 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_ultrafast | USE1-MP:USE1_output_tokens_ultrafast-Units | USD 330 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 50 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 75 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 82.5 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 55 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_global_ultrafast | USE1-MP:USE1_cache_read_tokens_global_ultrafast-Units | USD 6 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_global_ultrafast-Units | USD 12 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_ultrafast-Units | USD 13.2 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_ultrafast | USE1-MP:USE1_cache_read_tokens_ultrafast-Units | USD 6.6 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 1 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 1.1 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_global_ultrafast-Units | USD 75 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_ultrafast-Units | USD 150 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_ultrafast-Units | USD 165 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_ultrafast-Units | USD 82.5 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 12.5 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 25 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 27.5 per 1M tokens
+OpenAI OpenAI GPT-6 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 13.75 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 0.1 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 0.11 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 0.5 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 0.75 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 0.825 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 0.55 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.01 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.02 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.022 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.011 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 0.125 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 0.25 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 0.275 per 1M tokens
+OpenAI OpenAI GPT-6 Luna | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 0.1375 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 15 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-6 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens ultrafast | input_tokens_global_ultrafast | USE1-MP:USE1_input_tokens_global_ultrafast-Units | USD 12 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_global_ultrafast-Units | USD 24 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_ultrafast-Units | USD 26.4 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens ultrafast | input_tokens_ultrafast | USE1-MP:USE1_input_tokens_ultrafast-Units | USD 13.2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens ultrafast | output_tokens_global_ultrafast | USE1-MP:USE1_output_tokens_global_ultrafast-Units | USD 60 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_global_ultrafast-Units | USD 90 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_ultrafast-Units | USD 99 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens ultrafast | output_tokens_ultrafast | USE1-MP:USE1_output_tokens_ultrafast-Units | USD 66 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 15 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_global_ultrafast | USE1-MP:USE1_cache_read_tokens_global_ultrafast-Units | USD 0.6 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_global_ultrafast-Units | USD 1.2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_ultrafast-Units | USD 1.32 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_ultrafast | USE1-MP:USE1_cache_read_tokens_ultrafast-Units | USD 0.66 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.1 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.11 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_global_ultrafast-Units | USD 15 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_ultrafast-Units | USD 30 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_ultrafast-Units | USD 33 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_ultrafast-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 1 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 1.1 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 7.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 8.25 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.05 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.1 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.11 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.055 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 1.25 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-6.1 Terra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 1.375 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_global_ultrafast | USE1-MP:USE1_input_tokens_global_ultrafast-Units | USD 24 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_global_ultrafast-Units | USD 48 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_long_ctx_ultrafast | USE1-MP:USE1_input_tokens_long_ctx_ultrafast-Units | USD 52.8 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens ultrafast | input_tokens_ultrafast | USE1-MP:USE1_input_tokens_ultrafast-Units | USD 26.4 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 8 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 16 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 17.6 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 8.8 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_global_ultrafast | USE1-MP:USE1_output_tokens_global_ultrafast-Units | USD 120 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_global_ultrafast-Units | USD 180 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_long_ctx_ultrafast | USE1-MP:USE1_output_tokens_long_ctx_ultrafast-Units | USD 198 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens ultrafast | output_tokens_ultrafast | USE1-MP:USE1_output_tokens_ultrafast-Units | USD 132 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 40 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 60 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 66 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 44 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_global_ultrafast | USE1-MP:USE1_cache_read_tokens_global_ultrafast-Units | USD 1.2 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_global_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_global_ultrafast-Units | USD 2.4 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_long_ctx_ultrafast | USE1-MP:USE1_cache_read_tokens_long_ctx_ultrafast-Units | USD 2.64 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens ultrafast | cache_read_tokens_ultrafast | USE1-MP:USE1_cache_read_tokens_ultrafast-Units | USD 1.32 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.8 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.88 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_global_ultrafast-Units | USD 30 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_global_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_ultrafast-Units | USD 60 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_long_ctx_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_ultrafast-Units | USD 66 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens ultrafast | cache_write_tokens_30m_ultrafast | USE1-MP:USE1_cache_write_tokens_30m_ultrafast-Units | USD 33 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 20 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 22 per 1M tokens
+OpenAI OpenAI GPT-6.2 Astra | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 2 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 2.2 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 15 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 16.5 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.1 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.2 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.22 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.11 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 2.5 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-6.2 Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 2.75 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 4 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_global_standard | USE1-MP:USE1_input_tokens_long_ctx_global_standard-Units | USD 8 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Input tokens | input_tokens_long_ctx_standard | USE1-MP:USE1_input_tokens_long_ctx_standard-Units | USD 8.8 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 4.4 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 20 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_global_standard | USE1-MP:USE1_output_tokens_long_ctx_global_standard-Units | USD 30 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Output tokens | output_tokens_long_ctx_standard | USE1-MP:USE1_output_tokens_long_ctx_standard-Units | USD 33 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 22 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 0.4 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_global_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_global_standard-Units | USD 0.8 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_long_ctx_standard | USE1-MP:USE1_cache_read_tokens_long_ctx_standard-Units | USD 0.88 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 0.44 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 5 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_global_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_global_standard-Units | USD 10 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_long_ctx_standard | USE1-MP:USE1_cache_write_tokens_30m_long_ctx_standard-Units | USD 11 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 5.5 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Input tokens | input_tokens_global_standard | USE1-MP:USE1_input_tokens_global_standard-Units | USD 12.5 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Input tokens | input_tokens_standard | USE1-MP:USE1_input_tokens_standard-Units | USD 13.75 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Output tokens | output_tokens_global_standard | USE1-MP:USE1_output_tokens_global_standard-Units | USD 75 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Output tokens | output_tokens_standard | USE1-MP:USE1_output_tokens_standard-Units | USD 82.5 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_global_standard | USE1-MP:USE1_cache_read_tokens_global_standard-Units | USD 1.25 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Prompt cache read input tokens | cache_read_tokens_standard | USE1-MP:USE1_cache_read_tokens_standard-Units | USD 1.375 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_global_standard | USE1-MP:USE1_cache_write_tokens_30m_global_standard-Units | USD 15.625 per 1M tokens
+OpenAI OpenAI GPT-Daybreak-Red-5.6-Sol | On-demand Inference | Prompt cache write input tokens | cache_write_tokens_30m_standard | USE1-MP:USE1_cache_write_tokens_30m_standard-Units | USD 17.1875 per 1M tokens
+Stability AI SD3.5LargeV1 | On-demand Inference | Output image | Output image, SD3.5 Large | USE1-MP:USE1_Created_image-Units | USD 0.08 per image
+Stability AI SD3.5LargeV1 | On-demand Inference | Output image | Output image, SD3.5 Large | USE1-MP:USE1_created_image-Units | USD 0.08 per image
+Stability AI SD3LargeV1 | On-demand Inference | Output image | Output image, SD3 Large | USE1-MP:USE1_Created_image-Units | USD 0.08 per image
+Stability AI SD3LargeV1 | On-demand Inference | Output image | Output image, SD3 Large | USE1-MP:USE1_created_image-Units | USD 0.08 per image
+Stability AI SD3LargeV1 | On-demand Inference | Output image | Output image, SD3 Large | USE1-MP:USE1_created_image_sd3_large-Units | USD 0.08 per image
+Stability AI SI-Core-V1 | On-demand Inference | Output image | Output image, Stable Image Core | USE1-MP:USE1_Created_image-Units | USD 0.04 per image
+Stability AI SI-Core-V1 | On-demand Inference | Output image | Output image, Stable Image Core | USE1-MP:USE1_created_image-Units | USD 0.04 per image
+Stability AI SI-Core-V1 | On-demand Inference | Output image | Output image, Stable Image Core | USE1-MP:USE1_created_image_stable_image_core-Units | USD 0.04 per image
+Stability AI SI-Ultra-V1 | On-demand Inference | Output image | Output image, Stable Image Ultra | USE1-MP:USE1_Created_image-Units | USD 0.14 per image
+Stability AI SI-Ultra-V1 | On-demand Inference | Output image | Output image, Stable Image Ultra | USE1-MP:USE1_created_image-Units | USD 0.14 per image
+Stability AI SI-Ultra-V1 | On-demand Inference | Output image | Output image, Stable Image Ultra | USE1-MP:USE1_created_image_stable_image_ultra-Units | USD 0.14 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Conservative Upscale | USE1-MP:USE1_CreatedImageUpscaleConservative-Units | USD 0.4 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Conservative Upscale | USE1-MP:USE1_created_image_upscale_conservative-Units | USD 0.4 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Control Sketch | USE1-MP:USE1_CreatedImageControlSketch-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Control Sketch | USE1-MP:USE1_created_image_control_sketch-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Control Structure | USE1-MP:USE1_CreatedImageControlStructure-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Control Structure | USE1-MP:USE1_created_image_control_structure-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Creative Upscale | USE1-MP:USE1_CreatedImageUpscaleCreative-Units | USD 0.6 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Creative Upscale | USE1-MP:USE1_created_image_upscale_creative-Units | USD 0.6 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Erase Object | USE1-MP:USE1_CreatedImageEraseObject-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Erase Object | USE1-MP:USE1_created_image_erase_object-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Fast Upscale | USE1-MP:USE1_CreatedImageUpscaleFast-Units | USD 0.03 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Fast Upscale | USE1-MP:USE1_created_image_upscale_fast-Units | USD 0.03 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Inpaint | USE1-MP:USE1_CreatedImageInpaint-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Inpaint | USE1-MP:USE1_created_image_inpaint-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Outpaint | USE1-MP:USE1_CreatedImageOutpaint-Units | USD 0.06 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Outpaint | USE1-MP:USE1_created_image_outpaint-Units | USD 0.06 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Recolor | USE1-MP:USE1_CreatedImageRecolor-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Recolor | USE1-MP:USE1_created_image_recolor-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Remove Background | USE1-MP:USE1_CreatedImageRemoveBg-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Remove Background | USE1-MP:USE1_created_image_remove_bg-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Search and Replace | USE1-MP:USE1_CreatedImageSearchReplace-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Search and Replace | USE1-MP:USE1_created_image_search_replace-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Style Guide | USE1-MP:USE1_CreatedImageStyleGuide-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Style Guide | USE1-MP:USE1_created_image_style_guide-Units | USD 0.07 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Style Transfer | USE1-MP:USE1_CreatedImageStyleTransfer-Units | USD 0.08 per image
+Stability AI Stability AI Image Services | On-demand Inference | Output image | One image output from Style Transfer | USE1-MP:USE1_created_image_style_transfer-Units | USD 0.08 per image
+TwelveLabs Marengo Embed 2.7 | On-demand Inference | Input Audio Token Count | Input Audio Seconds | USE1-MP:USE1_inputAudioSecond-Units | USD 0.00014 per seconds
+TwelveLabs Marengo Embed 2.7 | On-demand Inference | Input Video Token Count | Input Video Seconds | USE1-MP:USE1_inputVideoSecond-Units | USD 0.0007 per seconds
+TwelveLabs Marengo Embed 2.7 | On-demand Inference | Input image | Input Image Count | USE1-MP:USE1_InputImageCount-Units | USD 0.0001 per Input Images
+TwelveLabs Marengo Embed 2.7 | On-demand Inference | Input tokens | Input Text Request Count | USE1-MP:USE1_inputTextRequestCount-Units | USD 0.00007 per Text Requests
+TwelveLabs Marengo Embed 3.0 | On-demand Inference | Input Audio Token Count | Input Audio Seconds | USE1-MP:USE1_inputAudioSecond-Units | USD 0.00014 per seconds
+TwelveLabs Marengo Embed 3.0 | On-demand Inference | Input Video Token Count | Input Video Seconds | USE1-MP:USE1_inputVideoSecond-Units | USD 0.0007 per seconds
+TwelveLabs Marengo Embed 3.0 | On-demand Inference | Input image | Input Image Count | USE1-MP:USE1_InputImageCount-Units | USD 0.0001 per Input Images
+TwelveLabs Marengo Embed 3.0 | On-demand Inference | Input tokens | Input Text Request Count | USE1-MP:USE1_inputTextRequestCount-Units | USD 0.00007 per Text Requests
+TwelveLabs Pegasus 1.2 | On-demand Inference | Input Video Token Count | Input Video Seconds Global | USE1-MP:USE1_inputVideoSecond_Global-Units | USD 0.00049 per seconds
+TwelveLabs Pegasus 1.2 | On-demand Inference | Input Video Token Count | Input Video Seconds | USE1-MP:USE1_inputVideoSecond-Units | USD 0.00049 per seconds
+TwelveLabs Pegasus 1.2 | On-demand Inference | Output tokens | Output Token Count Global | USE1-MP:USE1_OutputTokenCount_Global-Units | USD 7.5 per 1M tokens
+TwelveLabs Pegasus 1.2 | On-demand Inference | Output tokens | Output Token Count | USE1-MP:USE1_OutputTokenCount-Units | USD 7.5 per 1M tokens
+TwelveLabs TwelveLabs Pegasus 1.5 | On-demand Inference | Input Video Token Count | Input Video Seconds Global | USE1-MP:USE1_inputVideoSecond_Global-Units | USD 0.00049 per seconds
+TwelveLabs TwelveLabs Pegasus 1.5 | On-demand Inference | Input Video Token Count | Input Video Seconds | USE1-MP:USE1_inputVideoSecond-Units | USD 0.00049 per seconds
+TwelveLabs TwelveLabs Pegasus 1.5 | On-demand Inference | Output tokens | Output Token Count Global | USE1-MP:USE1_outputTokenCount_Global-Units | USD 7.5 per 1M tokens
+TwelveLabs TwelveLabs Pegasus 1.5 | On-demand Inference | Output tokens | Output Token Count | USE1-MP:USE1_outputTokenCount-Units | USD 7.5 per 1M tokens
+Writer Palmyra X4 | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 2.5 per 1M tokens
+Writer Palmyra X4 | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 10 per 1M tokens
+Writer Palmyra X5 | On-demand Inference | Input tokens | Price per 1 million input tokens | USE1-MP:USE1_InputTokenCount-Units | USD 0.6 per 1M tokens
+Writer Palmyra X5 | On-demand Inference | Output tokens | Price per 1 million output tokens | USE1-MP:USE1_OutputTokenCount-Units | USD 6 per 1M tokens

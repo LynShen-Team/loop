@@ -1,0 +1,26 @@
+# Solar Mini 4.5
+> Source: /docs/models/solar-mini-4-5
+- **Intelligence**: 4 (Higher)
+- **Speed**: 5 (Fast)
+- **Price**: $0.01/1M tokens (Input Token)
+- **Price**: $0.04/1M tokens (Output Token)
+- **Price**: $0.001/1M tokens (Cached Token)
+Solar Mini 4.5 is Upstage's cost-efficient, compact language model, built for agentic use cases where response speed and cost matter. It brings a major step up in agentic performance while keeping a compact footprint (34B total / 3B active parameters) and a 512K context length.
+- 512K context length
+- 34B / 3B active parameters
+- Aug, 2026 training data cut-off
+128K
+$0.10 input / $0.40 output / $0.01 cached per 1M tokens. A 90% promotional discount is currently applied.
+- [OpenRouter](https://openrouter.ai/upstage/solar-mini-4-5)
+### solar-mini-4-5-261203 (Alias: solar-mini-4-5)
+Released on 2026-12-03
+Training data cut-off: Aug, 2026
+Solar Mini 4.5 is the official release of Upstage's cost-efficient, compact model built for agentic use.
+- Major step up in agentic performance over Solar Mini 4
+- 34B total parameters with 3B active
+- 512K context length and up to 128K output tokens
+- Requests to `solar-mini-4-5-preview` and the `solar-mini-4` alias are automatically routed to this version
+1. API input data is not used for model training.
+2. API input data is not stored, unless required for service delivery and explicitly stated.
+Chat with Solar Mini 4.5 in the Playground!
+✓ Chat with Solar Mini 4.5
