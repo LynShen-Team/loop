@@ -265,6 +265,23 @@
    ]
   },
   {
+   "id": "news:new-model:alibaba/qwen3827btee",
+   "canon": "qwen3827btee",
+   "name": "qwen3.8-27b:tee",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2026-08-14T15:55:10Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+     "seen_at": "2026-08-14T15:55:10Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:google/gemini31flashliteimagebatch",
    "canon": "gemini31flashliteimagebatch",
    "name": "gemini-3.1-flash-lite-image:batch",
@@ -6537,5 +6554,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T15:59:56Z"
+ "updated_at": "2026-12-08T16:04:44Z"
 }
