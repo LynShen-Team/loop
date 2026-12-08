@@ -49,6 +49,12 @@
      "class": "forum",
      "url": "https://news.ycombinator.com/item?id=50755448",
      "seen_at": "2026-12-04T02:12:12Z"
+    },
+    {
+     "source": "juejin",
+     "class": "forum",
+     "url": "https://juejin.cn/post/7715284568967462962",
+     "seen_at": "2026-12-04T15:08:09Z"
     }
    ]
   },
@@ -596,6 +602,18 @@
     "comments": 18,
     "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
    }
+  },
+  {
+   "id": "news:sdk-release:9963e99dd9",
+   "type": "sdk-release",
+   "title": "v0.35.0",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T07:29:15Z",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "source": "vllm-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T00:49:33Z"
   },
   {
    "id": "news:article:76b160d337",
@@ -1396,6 +1414,23 @@
    "class": "official",
    "seen_at": "2026-12-06T07:19:29Z",
    "date_only": true
+  },
+  {
+   "id": "news:discussion:326071feee",
+   "type": "discussion",
+   "title": "我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？",
+   "summary": null,
+   "provider": "alibaba",
+   "published_at": "2026-12-04T15:08:09Z",
+   "source_url": "https://juejin.cn/post/7715284568967462962",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-08T00:49:23Z",
+   "metrics": {
+    "likes": 8,
+    "comments": 5,
+    "views": 811
+   }
   },
   {
    "id": "news:release-note:a7691e6bda",
@@ -6149,5 +6184,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T00:34:37Z"
+ "updated_at": "2026-12-08T00:49:40Z"
 }
