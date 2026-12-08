@@ -403,6 +403,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:0bca6bdc39",
+   "type": "article",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
+   "provider": null,
+   "published_at": "2026-12-08T21:31:00Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T21:49:29Z"
+  },
+  {
    "id": "news:sdk-release:fb01976873",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.65",
@@ -6870,5 +6882,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T21:34:39Z"
+ "updated_at": "2026-12-08T21:49:38Z"
 }
