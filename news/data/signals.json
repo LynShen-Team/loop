@@ -348,6 +348,23 @@
      "seen_at": "2026-04-02T16:48:06Z"
     }
    ]
+  },
+  {
+   "id": "news:new-model:alibaba/qwen3527btee",
+   "canon": "qwen3527btee",
+   "name": "qwen3.5-27b:tee",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2026-02-25T21:10:10Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen3.5-27b:tee",
+     "seen_at": "2026-02-25T21:10:10Z"
+    }
+   ]
   }
  ],
  "posts": [
@@ -6479,5 +6496,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T15:19:40Z"
+ "updated_at": "2026-12-08T15:34:42Z"
 }
