@@ -335,6 +335,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:c85a0e9167",
+   "type": "release-note",
+   "title": "Context API: inline links in Markdown",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-08T08:19:30Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T08:19:32Z"
+  },
+  {
    "id": "news:article:d8333e7538",
    "type": "article",
    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
@@ -6373,5 +6385,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T08:04:40Z"
+ "updated_at": "2026-12-08T08:19:44Z"
 }
