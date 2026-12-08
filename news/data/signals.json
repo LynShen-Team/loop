@@ -352,6 +352,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:4e4ad04dc7",
+   "type": "discussion",
+   "title": "Local LLM Development is here?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T11:43:29Z",
+   "source_url": "https://news.ycombinator.com/item?id=50806994",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-08T13:34:23Z",
+   "metrics": {
+    "points": 68,
+    "comments": 85,
+    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+   }
+  },
+  {
    "id": "news:article:d39eee7ba1",
    "type": "article",
    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -398,6 +415,18 @@
    "source": "qbitai",
    "class": "media",
    "seen_at": "2026-12-08T07:04:35Z"
+  },
+  {
+   "id": "news:release-note:99463e088e",
+   "type": "release-note",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+   "provider": "openai",
+   "published_at": "2026-12-08T05:00:00Z",
+   "source_url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-08T13:34:20Z"
   },
   {
    "id": "news:discussion:11e1ea9e76",
@@ -6438,5 +6467,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T13:19:40Z"
+ "updated_at": "2026-12-08T13:34:42Z"
 }
