@@ -331,6 +331,23 @@
      "seen_at": "2026-04-03T14:53:09Z"
     }
    ]
+  },
+  {
+   "id": "news:new-model:google/gemma431bittee",
+   "canon": "gemma431bittee",
+   "name": "gemma-4-31b-it:tee",
+   "provider": "google",
+   "status": "unconfirmed",
+   "first_seen": "2026-04-02T16:48:06Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+     "seen_at": "2026-04-02T16:48:06Z"
+    }
+   ]
   }
  ],
  "posts": [
@@ -6397,5 +6414,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T11:49:46Z"
+ "updated_at": "2026-12-08T12:04:47Z"
 }
