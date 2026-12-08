@@ -439,6 +439,23 @@
    "seen_at": "2026-12-08T20:04:30Z"
   },
   {
+   "id": "news:discussion:3413a8cf52",
+   "type": "discussion",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T19:57:30Z",
+   "source_url": "https://news.ycombinator.com/item?id=50813672",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-08T22:19:23Z",
+   "metrics": {
+    "points": 71,
+    "comments": 23,
+    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+   }
+  },
+  {
    "id": "news:article:6f424f6f28",
    "type": "article",
    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -6882,5 +6899,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T22:04:39Z"
+ "updated_at": "2026-12-08T22:19:43Z"
 }
