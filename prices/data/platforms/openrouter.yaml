@@ -1216,7 +1216,7 @@ models:
   - id: inclusionai/ling-3.0-flash-vl
     name: Ling 3.0 Flash VL
     canonical: ant/Ling-3.0-flash-VL
-    status: active
+    status: deprecated
     context_window: 131072
     max_output: 32768
     modalities:
@@ -1230,7 +1230,7 @@ models:
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.0-flash-vl
     verified: 2026-12-08
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-15.
 
   - id: inclusionai/ling-3.1-flash
     name: Ling 3.1 Flash
