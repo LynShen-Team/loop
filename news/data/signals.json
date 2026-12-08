@@ -352,6 +352,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:32049e7d07",
+   "type": "article",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "provider": null,
+   "published_at": "2026-12-08T15:01:22Z",
+   "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T15:04:34Z"
+  },
+  {
    "id": "news:discussion:4e4ad04dc7",
    "type": "discussion",
    "title": "Local LLM Development is here?",
@@ -6467,5 +6479,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T14:49:42Z"
+ "updated_at": "2026-12-08T15:04:41Z"
 }
