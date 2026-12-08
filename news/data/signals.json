@@ -488,6 +488,18 @@
    "seen_at": "2026-12-07T22:49:28Z"
   },
   {
+   "id": "news:sdk-release:2c680def65",
+   "type": "sdk-release",
+   "title": "b13085",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T22:27:27Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13085",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T12:34:29Z"
+  },
+  {
    "id": "news:article:dea5f1765b",
    "type": "article",
    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -6414,5 +6426,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T12:19:44Z"
+ "updated_at": "2026-12-08T12:34:36Z"
 }
