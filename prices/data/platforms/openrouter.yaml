@@ -3189,9 +3189,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.111
+        output: 0.835
+        cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-08
@@ -3319,17 +3319,17 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.32
-        output: 1.28
-        cache_write: 0.4
-        cache_read: 0.064
+        input: 0.2208
+        output: 0.8808
+        cache_write: 0.2752
+        cache_read: 0.0448
         when:
           input_tokens_lte: 256000
       - currency: USD
-        input: 0.96
-        output: 3.84
-        cache_write: 1.2
-        cache_read: 0.192
+        input: 0.6608
+        output: 2.6408
+        cache_write: 0.8256
+        cache_read: 0.1328
         when:
           input_tokens_gt: 256000
       - tier: batch
@@ -3397,9 +3397,10 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.15
-        output: 0.47
-        cache_read: 0.016
+        input: 0.113
+        output: 0.382
+        cache_write: 0.177
+        cache_read: 0.014
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-flash
     verified: 2026-12-08
