@@ -403,6 +403,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:fee1054099",
+   "type": "sdk-release",
+   "title": "Release v0.73.0",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T22:45:44Z",
+   "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+   "source": "gemini-cli-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T22:49:27Z"
+  },
+  {
    "id": "news:article:0bca6bdc39",
    "type": "article",
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -6899,5 +6911,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T22:34:48Z"
+ "updated_at": "2026-12-08T22:49:40Z"
 }
