@@ -299,6 +299,23 @@
    ]
   },
   {
+   "id": "news:new-model:alibaba/qwen3627btee",
+   "canon": "qwen3627btee",
+   "name": "qwen3.6-27b:tee",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2026-04-27T01:57:44Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen3.6-27b:tee",
+     "seen_at": "2026-04-27T01:57:44Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:zhipu/glm51tee",
    "canon": "glm51tee",
    "name": "glm-5.1:tee",
@@ -604,6 +621,18 @@
    "source": "anthropic-sdk-typescript-releases",
    "class": "official",
    "seen_at": "2026-12-07T18:49:23Z"
+  },
+  {
+   "id": "news:sdk-release:03f51efd3c",
+   "type": "sdk-release",
+   "title": "langchain-openai==1.8.8",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T18:27:39Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T15:59:47Z"
   },
   {
    "id": "news:article:bc77b3ef9b",
@@ -1535,6 +1564,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-04T21:04:32Z"
+  },
+  {
+   "id": "news:sdk-release:18c84e8324",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-04T21:00:22Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T15:59:47Z"
   },
   {
    "id": "news:discussion:0a55d1b5d8",
@@ -6496,5 +6537,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T15:49:43Z"
+ "updated_at": "2026-12-08T15:59:56Z"
 }
