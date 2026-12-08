@@ -2431,17 +2431,17 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 5
-        output: 30
-        cache_write: 6.25
-        cache_read: 0.5
+        input: 5.5
+        output: 33
+        cache_write: 6.875
+        cache_read: 0.55
         when:
           input_tokens_lte: 272000
       - currency: USD
-        input: 10
-        output: 45
-        cache_write: 12.5
-        cache_read: 1
+        input: 11
+        output: 49.5
+        cache_write: 13.75
+        cache_read: 1.1
         when:
           input_tokens_gt: 272000
       - tier: batch
