@@ -40,7 +40,7 @@ models:
         note: Batch variant anthropic/claude-fable-5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-fable-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-fable-5.1
@@ -71,7 +71,7 @@ models:
         note: Batch variant anthropic/claude-fable-5.1:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-fable-5.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-fable-5.2
@@ -102,7 +102,7 @@ models:
         note: Batch variant anthropic/claude-fable-5.2:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-fable-5.2
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-haiku-4.5
@@ -133,7 +133,7 @@ models:
         note: Batch variant anthropic/claude-haiku-4.5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-haiku-4.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-haiku-5.5
@@ -188,7 +188,7 @@ models:
         note: Batch variant anthropic/claude-haiku-5.5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-haiku-5.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-mythos-5
@@ -210,7 +210,7 @@ models:
         cache_read: 1
     sources:
       pricing: https://openrouter.ai/anthropic/claude-mythos-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-mythos-5.1
@@ -232,7 +232,7 @@ models:
         cache_read: 0.25
     sources:
       pricing: https://openrouter.ai/anthropic/claude-mythos-5.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-mythos-5.2
@@ -254,7 +254,7 @@ models:
         cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/anthropic/claude-mythos-5.2
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-4.1
@@ -285,7 +285,7 @@ models:
         note: Batch variant anthropic/claude-opus-4.1:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-4.5
@@ -316,7 +316,7 @@ models:
         note: Batch variant anthropic/claude-opus-4.5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-4.6
@@ -347,7 +347,7 @@ models:
         note: Batch variant anthropic/claude-opus-4.6:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.6
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-4.7
@@ -378,7 +378,7 @@ models:
         note: Batch variant anthropic/claude-opus-4.7:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.7
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-4.8
@@ -409,7 +409,7 @@ models:
         note: Batch variant anthropic/claude-opus-4.8:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.8
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-5
@@ -440,7 +440,7 @@ models:
         note: Batch variant anthropic/claude-opus-5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-opus-5.5
@@ -471,7 +471,7 @@ models:
         note: Batch variant anthropic/claude-opus-5.5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-5.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-sonnet-4.5
@@ -493,7 +493,7 @@ models:
         cache_read: 0.3
     sources:
       pricing: https://openrouter.ai/anthropic/claude-sonnet-4.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-sonnet-4.6
@@ -524,7 +524,7 @@ models:
         note: Batch variant anthropic/claude-sonnet-4.6:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-sonnet-4.6
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-sonnet-5
@@ -555,7 +555,7 @@ models:
         note: Batch variant anthropic/claude-sonnet-5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-sonnet-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: anthropic/claude-sonnet-5.5
@@ -586,7 +586,7 @@ models:
         note: Batch variant anthropic/claude-sonnet-5.5:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-sonnet-5.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
 
   - id: baidu/ernie-5.5-flash-preview
@@ -605,7 +605,7 @@ models:
         cache_read: 0.028
     sources:
       pricing: https://openrouter.ai/baidu/ernie-5.5-flash-preview
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: bytedance-seed/seed-2-1-turbo
@@ -623,7 +623,7 @@ models:
         output: 2.5
     sources:
       pricing: https://openrouter.ai/bytedance-seed/seed-2-1-turbo
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: bytedance-seed/seed-2.0-lite
@@ -648,7 +648,7 @@ models:
           input_tokens_gt: 128000
     sources:
       pricing: https://openrouter.ai/bytedance-seed/seed-2.0-lite
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: bytedance-seed/seed-2.0-mini
@@ -673,7 +673,7 @@ models:
           input_tokens_gt: 128000
     sources:
       pricing: https://openrouter.ai/bytedance-seed/seed-2.0-mini
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: cohere/command-r-plus-08-2024
@@ -691,7 +691,7 @@ models:
         output: 10
     sources:
       pricing: https://openrouter.ai/cohere/command-r-plus-08-2024
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4-flash-vision-exp
@@ -710,7 +710,7 @@ models:
         cache_read: 0.00686
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4-pro
@@ -724,12 +724,12 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.58488
+        input: 0.89
         output: 1.5357
-        cache_read: 0.22
+        cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4-pro-0813
@@ -743,11 +743,12 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.1259
+        input: 0.2737
         output: 4.4
+        cache_read: 0.27
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro-0813
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4.1-flash
@@ -772,7 +773,7 @@ models:
         note: Batch variant deepseek/deepseek-v4.1-flash:batch.
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4.1-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4.1-flash-1017
@@ -797,7 +798,7 @@ models:
         note: Batch variant deepseek/deepseek-v4.1-flash-1017:batch.
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-2.5-flash-lite
@@ -817,7 +818,7 @@ models:
         cache_read: 0.01
     sources:
       pricing: https://openrouter.ai/google/gemini-2.5-flash-lite
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3-flash-preview
@@ -842,7 +843,7 @@ models:
         note: Batch variant google/gemini-3-flash-preview:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3-flash-preview
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3.1-flash-lite
@@ -868,7 +869,7 @@ models:
         note: Batch variant google/gemini-3.1-flash-lite:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3.1-flash-lite
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3.1-pro-preview
@@ -910,7 +911,7 @@ models:
         note: Batch variant google/gemini-3.1-pro-preview:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3.1-pro-preview
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3.5-flash-lite
@@ -936,7 +937,7 @@ models:
         note: Batch variant google/gemini-3.5-flash-lite:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3.5-flash-lite
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3.6-flash
@@ -963,7 +964,7 @@ models:
         note: Batch variant google/gemini-3.6-flash:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3.6-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-3.8-flash
@@ -990,7 +991,7 @@ models:
         note: Batch variant google/gemini-3.8-flash:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-3.8-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-4-argon
@@ -1017,7 +1018,7 @@ models:
         note: Batch variant google/gemini-4-argon:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-4-argon
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-4-carbon
@@ -1044,7 +1045,7 @@ models:
         note: Batch variant google/gemini-4-carbon:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-4-carbon
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-4-hydrogen
@@ -1071,7 +1072,7 @@ models:
         note: Batch variant google/gemini-4-hydrogen:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-4-hydrogen
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemini-4-neon
@@ -1098,7 +1099,7 @@ models:
         note: Batch variant google/gemini-4-neon:batch.
     sources:
       pricing: https://openrouter.ai/google/gemini-4-neon
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemma-3-12b-it
@@ -1116,7 +1117,7 @@ models:
         output: 0.15
     sources:
       pricing: https://openrouter.ai/google/gemma-3-12b-it
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemma-3-27b-it
@@ -1134,7 +1135,7 @@ models:
         output: 0.16
     sources:
       pricing: https://openrouter.ai/google/gemma-3-27b-it
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemma-3-4b-it
@@ -1142,17 +1143,18 @@ models:
     canonical: google/gemma-3-4b-it
     status: active
     context_window: 131072
-    max_output: 16384
+    max_output: 117964
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.05
-        output: 0.1
+        input: 0.04
+        output: 0.05
+        cache_read: 0.02
     sources:
       pricing: https://openrouter.ai/google/gemma-3-4b-it
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: google/gemma-4-26b-a4b-it
@@ -1171,7 +1173,7 @@ models:
         cache_read: 0.0125
     sources:
       pricing: https://openrouter.ai/google/gemma-4-26b-a4b-it
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant google/gemma-4-26b-a4b-it:free is also listed.
 
   - id: google/gemma-4-31b-it
@@ -1189,7 +1191,7 @@ models:
         output: 0.4
     sources:
       pricing: https://openrouter.ai/google/gemma-4-31b-it
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant google/gemma-4-31b-it:free is also listed.
 
   - id: inclusionai/ling-3.0-flash
@@ -1208,7 +1210,7 @@ models:
         cache_read: 0.0042
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.0-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: inclusionai/ling-3.0-flash-vl
@@ -1227,7 +1229,7 @@ models:
         cache_read: 0.012
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.0-flash-vl
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: inclusionai/ling-3.1-flash
@@ -1246,7 +1248,7 @@ models:
         cache_read: 0.06
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.1-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: inclusionai/ling-3.2-air
@@ -1265,7 +1267,7 @@ models:
         cache_read: 0.05
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.2-air
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: inclusionai/ling-3.2-flash
@@ -1284,7 +1286,7 @@ models:
         cache_read: 0.06
     sources:
       pricing: https://openrouter.ai/inclusionai/ling-3.2-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: meta/muse-spark-1.1
@@ -1303,7 +1305,7 @@ models:
         cache_read: 0.15
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: meta/muse-spark-1.2
@@ -1322,7 +1324,7 @@ models:
         cache_read: 0.15
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.2
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: meta/muse-spark-1.2-contributor
@@ -1341,7 +1343,7 @@ models:
         cache_read: 0.002
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.2-contributor
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: meta/muse-spark-1.3
@@ -1360,7 +1362,7 @@ models:
         cache_read: 0.15
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: meta/muse-spark-1.3-contributor
@@ -1379,7 +1381,7 @@ models:
         cache_read: 0.002
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.3-contributor
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: microsoft/phi-4
@@ -1397,7 +1399,7 @@ models:
         output: 0.14
     sources:
       pricing: https://openrouter.ai/microsoft/phi-4
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
 
   - id: minimax/minimax-m3
@@ -1422,7 +1424,7 @@ models:
         note: Batch variant minimax/minimax-m3:batch.
     sources:
       pricing: https://openrouter.ai/minimax/minimax-m3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: minimax/minimax-m3.1-flash
@@ -1449,7 +1451,7 @@ models:
           time: UTC 01:00-15:00
     sources:
       pricing: https://openrouter.ai/minimax/minimax-m3.1-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
 
   - id: minimax/minimax-m4
@@ -1468,7 +1470,7 @@ models:
         cache_read: 0.05
     sources:
       pricing: https://openrouter.ai/minimax/minimax-m4
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/ministral-14b-2512
@@ -1487,7 +1489,7 @@ models:
         cache_read: 0.02
     sources:
       pricing: https://openrouter.ai/mistralai/ministral-14b-2512
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/ministral-3b-2512
@@ -1506,7 +1508,7 @@ models:
         cache_read: 0.01
     sources:
       pricing: https://openrouter.ai/mistralai/ministral-3b-2512
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/ministral-8b-2512
@@ -1531,7 +1533,7 @@ models:
         note: Batch variant mistralai/ministral-8b-2512:batch.
     sources:
       pricing: https://openrouter.ai/mistralai/ministral-8b-2512
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/mistral-large-4-0
@@ -1550,7 +1552,7 @@ models:
         cache_read: 0.07
     sources:
       pricing: https://openrouter.ai/mistralai/mistral-large-4-0
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/mistral-medium-3-5
@@ -1573,7 +1575,7 @@ models:
         note: Batch variant mistralai/mistral-medium-3-5:batch.
     sources:
       pricing: https://openrouter.ai/mistralai/mistral-medium-3-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: mistralai/mistral-small-2603
@@ -1598,7 +1600,7 @@ models:
         note: Batch variant mistralai/mistral-small-2603:batch.
     sources:
       pricing: https://openrouter.ai/mistralai/mistral-small-2603
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: moonshotai/kimi-k2.6
@@ -1617,7 +1619,7 @@ models:
         cache_read: 0.16
     sources:
       pricing: https://openrouter.ai/moonshotai/kimi-k2.6
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: moonshotai/kimi-k2.7-code
@@ -1636,7 +1638,7 @@ models:
         cache_read: 0.15
     sources:
       pricing: https://openrouter.ai/moonshotai/kimi-k2.7-code
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: moonshotai/kimi-k3
@@ -1661,7 +1663,7 @@ models:
         note: Batch variant moonshotai/kimi-k3:batch.
     sources:
       pricing: https://openrouter.ai/moonshotai/kimi-k3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: moonshotai/kimi-k3.1-pro
@@ -1686,7 +1688,7 @@ models:
         note: Batch variant moonshotai/kimi-k3.1-pro:batch.
     sources:
       pricing: https://openrouter.ai/moonshotai/kimi-k3.1-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: nvidia/nemotron-3-nano-30b-a3b
@@ -1705,7 +1707,7 @@ models:
         cache_read: 0.012
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: nvidia/nemotron-3-super-120b-a12b
@@ -1723,7 +1725,7 @@ models:
         output: 0.4
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: nvidia/nemotron-3-ultra-550b-a55b
@@ -1742,7 +1744,7 @@ models:
         cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant nvidia/nemotron-3-ultra-550b-a55b:free is also listed.
 
   - id: nvidia/nemotron-3.5-lightning
@@ -1761,7 +1763,7 @@ models:
         cache_read: 0.03
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3.5-lightning
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant nvidia/nemotron-3.5-lightning:free is also listed.
 
   - id: nvidia/nemotron-3.5-super-vl
@@ -1780,7 +1782,7 @@ models:
         cache_read: 0.02
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3.5-super-vl
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant nvidia/nemotron-3.5-super-vl:free is also listed.
 
   - id: openai/gpt-4.1
@@ -1805,7 +1807,7 @@ models:
         note: Batch variant openai/gpt-4.1:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4.1-mini
@@ -1830,7 +1832,7 @@ models:
         note: Batch variant openai/gpt-4.1-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4.1-mini
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4o
@@ -1855,7 +1857,7 @@ models:
         note: Batch variant openai/gpt-4o:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4o-2024-08-06
@@ -1874,7 +1876,7 @@ models:
         cache_read: 1.25
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o-2024-08-06
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4o-2024-11-20
@@ -1893,7 +1895,7 @@ models:
         cache_read: 1.25
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o-2024-11-20
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4o-mini
@@ -1918,7 +1920,7 @@ models:
         note: Batch variant openai/gpt-4o-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o-mini
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-4o-mini-2024-07-18
@@ -1937,7 +1939,7 @@ models:
         cache_read: 0.075
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o-mini-2024-07-18
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5
@@ -1962,7 +1964,7 @@ models:
         note: Batch variant openai/gpt-5:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: openai/gpt-5-mini
@@ -1987,7 +1989,7 @@ models:
         note: Batch variant openai/gpt-5-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5-mini
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: openai/gpt-5-nano
@@ -2012,7 +2014,7 @@ models:
         note: Batch variant openai/gpt-5-nano:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5-nano
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: openai/gpt-5-pro
@@ -2035,7 +2037,7 @@ models:
         note: Batch variant openai/gpt-5-pro:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: openai/gpt-5.1
@@ -2060,7 +2062,7 @@ models:
         note: Batch variant openai/gpt-5.1:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.2
@@ -2085,7 +2087,7 @@ models:
         note: Batch variant openai/gpt-5.2:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.2
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.2-pro
@@ -2108,7 +2110,7 @@ models:
         note: Batch variant openai/gpt-5.2-pro:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.2-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.3-codex
@@ -2127,7 +2129,7 @@ models:
         cache_read: 0.175
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.3-codex
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.4
@@ -2170,7 +2172,7 @@ models:
         note: Batch variant openai/gpt-5.4:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.4
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.4-mini
@@ -2195,7 +2197,7 @@ models:
         note: Batch variant openai/gpt-5.4-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.4-mini
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.4-nano
@@ -2220,7 +2222,7 @@ models:
         note: Batch variant openai/gpt-5.4-nano:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.4-nano
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.4-pro
@@ -2259,7 +2261,7 @@ models:
         note: Batch variant openai/gpt-5.4-pro:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.4-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.5
@@ -2302,7 +2304,7 @@ models:
         note: Batch variant openai/gpt-5.5:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.5-pro
@@ -2341,7 +2343,7 @@ models:
         note: Batch variant openai/gpt-5.5-pro:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.5-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.6-cyber
@@ -2370,7 +2372,7 @@ models:
           input_tokens_gt: 272000
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.6-cyber
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.6-luna
@@ -2415,7 +2417,7 @@ models:
         note: Batch variant openai/gpt-5.6-luna:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.6-luna
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.6-sol
@@ -2462,7 +2464,7 @@ models:
         note: Batch variant openai/gpt-5.6-sol:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.6-sol
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-5.6-terra
@@ -2507,7 +2509,7 @@ models:
         note: Batch variant openai/gpt-5.6-terra:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-5.6-terra
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6-astra
@@ -2554,7 +2556,7 @@ models:
         note: Batch variant openai/gpt-6-astra:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6-astra
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6-luna
@@ -2601,7 +2603,7 @@ models:
         note: Batch variant openai/gpt-6-luna:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6-luna
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6-sol
@@ -2648,7 +2650,7 @@ models:
         note: Batch variant openai/gpt-6-sol:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6-sol
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6.1-sol
@@ -2695,7 +2697,7 @@ models:
         note: Batch variant openai/gpt-6.1-sol:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6.1-sol
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6.1-terra
@@ -2742,7 +2744,7 @@ models:
         note: Batch variant openai/gpt-6.1-terra:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6.1-terra
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6.2-astra
@@ -2789,7 +2791,7 @@ models:
         note: Batch variant openai/gpt-6.2-astra:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6.2-astra
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-6.2-sol
@@ -2836,7 +2838,7 @@ models:
         note: Batch variant openai/gpt-6.2-sol:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-6.2-sol
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-chat-latest
@@ -2855,7 +2857,7 @@ models:
         cache_read: 0.5
     sources:
       pricing: https://openrouter.ai/openai/gpt-chat-latest
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-oss-120b
@@ -2878,7 +2880,7 @@ models:
         note: Batch variant openai/gpt-oss-120b:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-oss-120b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/gpt-oss-20b
@@ -2902,7 +2904,7 @@ models:
         note: Batch variant openai/gpt-oss-20b:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-oss-20b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: openai/o3
@@ -2927,7 +2929,7 @@ models:
         note: Batch variant openai/o3:batch.
     sources:
       pricing: https://openrouter.ai/openai/o3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: openai/o3-pro
@@ -2945,7 +2947,7 @@ models:
         output: 80
     sources:
       pricing: https://openrouter.ai/openai/o3-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-11.
 
   - id: qwen/qwen-plus
@@ -2974,7 +2976,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen-plus
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3-coder-flash
@@ -3011,7 +3013,7 @@ models:
           input_tokens_gt: 128000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3-coder-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-122b-a10b
@@ -3029,7 +3031,7 @@ models:
         output: 2.08
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-122b-a10b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-27b
@@ -3047,7 +3049,7 @@ models:
         output: 2.6
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-27b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-35b-a3b
@@ -3066,7 +3068,7 @@ models:
         cache_read: 0.05
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-35b-a3b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-397b-a17b
@@ -3085,7 +3087,7 @@ models:
         cache_read: 0.3
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-397b-a17b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-flash-02-23
@@ -3103,7 +3105,7 @@ models:
         output: 0.26
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-flash-02-23
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-plus-02-15
@@ -3128,7 +3130,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-plus-02-15
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.5-plus-20260420
@@ -3155,7 +3157,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-plus-20260420
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.6-27b
@@ -3174,7 +3176,7 @@ models:
         cache_read: 0.025
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-27b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.6-35b-a3b
@@ -3193,7 +3195,7 @@ models:
         cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.6-flash
@@ -3220,7 +3222,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.6-plus
@@ -3247,7 +3249,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-plus
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.7-flash
@@ -3284,7 +3286,7 @@ models:
           input_tokens_gt: 256000
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.7-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.7-max
@@ -3304,7 +3306,7 @@ models:
         cache_read: 0.295
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.7-max
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.7-plus
@@ -3338,7 +3340,7 @@ models:
         note: Batch variant qwen/qwen3.7-plus:batch.
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.7-plus
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.8-2.4t-a95b
@@ -3357,7 +3359,7 @@ models:
         cache_read: 0.25
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-2.4t-a95b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.8-27b
@@ -3382,7 +3384,7 @@ models:
         note: Batch variant qwen/qwen3.8-27b:batch.
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-27b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.8-flash
@@ -3401,7 +3403,7 @@ models:
         cache_read: 0.016
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.8-max-0902
@@ -3425,7 +3427,7 @@ models:
         note: Batch variant qwen/qwen3.8-max-0902:batch.
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-max-0902
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen3.8-omni-flash
@@ -3444,7 +3446,7 @@ models:
         cache_read: 0.016
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-omni-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen4-35b-a3b
@@ -3463,7 +3465,7 @@ models:
         cache_read: 0.003
     sources:
       pricing: https://openrouter.ai/qwen/qwen4-35b-a3b
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: qwen/qwen4-max
@@ -3483,7 +3485,7 @@ models:
         cache_read: 0.07125
     sources:
       pricing: https://openrouter.ai/qwen/qwen4-max
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: stepfun/step-3.7-flash
@@ -3502,7 +3504,7 @@ models:
         cache_read: 0.04
     sources:
       pricing: https://openrouter.ai/stepfun/step-3.7-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: stepfun/step-5
@@ -3521,7 +3523,7 @@ models:
         cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/stepfun/step-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: tencent/hy3
@@ -3548,7 +3550,7 @@ models:
           time: UTC 00:00-16:00
     sources:
       pricing: https://openrouter.ai/tencent/hy3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
 
   - id: tencent/hy4
@@ -3567,7 +3569,7 @@ models:
         cache_read: 0.042
     sources:
       pricing: https://openrouter.ai/tencent/hy4
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: tencent/hy4-flash
@@ -3586,7 +3588,7 @@ models:
         cache_read: 0.003
     sources:
       pricing: https://openrouter.ai/tencent/hy4-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: tencent/hy4-preview
@@ -3605,7 +3607,7 @@ models:
         cache_read: 0.042
     sources:
       pricing: https://openrouter.ai/tencent/hy4-preview
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.20
@@ -3632,7 +3634,7 @@ models:
           input_tokens_gt: 200000
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.20
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.20-multi-agent
@@ -3659,7 +3661,7 @@ models:
           input_tokens_gt: 200000
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.20-multi-agent
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.3
@@ -3702,7 +3704,7 @@ models:
         note: Batch variant x-ai/grok-4.3:batch.
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.5
@@ -3729,7 +3731,7 @@ models:
           input_tokens_gt: 200000
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.6
@@ -3772,7 +3774,7 @@ models:
         note: Batch variant x-ai/grok-4.6:batch.
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.6
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: x-ai/grok-4.7
@@ -3815,7 +3817,7 @@ models:
         note: Batch variant x-ai/grok-4.7:batch.
     sources:
       pricing: https://openrouter.ai/x-ai/grok-4.7
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: xiaomi/mimo-v2.6-flash
@@ -3834,7 +3836,7 @@ models:
         cache_read: 0.0028
     sources:
       pricing: https://openrouter.ai/xiaomi/mimo-v2.6-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: xiaomi/mimo-v2.6-pro
@@ -3853,7 +3855,7 @@ models:
         cache_read: 0.0036
     sources:
       pricing: https://openrouter.ai/xiaomi/mimo-v2.6-pro
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: xiaomi/mimo-v2.6-pro-ultraspeed
@@ -3872,7 +3874,7 @@ models:
         cache_read: 0.036
     sources:
       pricing: https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.5
@@ -3891,7 +3893,7 @@ models:
         cache_read: 0.11
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
 
   - id: z-ai/glm-4.5-air
@@ -3910,7 +3912,7 @@ models:
         cache_read: 0.03
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.5-air
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.5v
@@ -3929,7 +3931,7 @@ models:
         cache_read: 0.11
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.5v
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
 
   - id: z-ai/glm-4.6
@@ -3948,7 +3950,7 @@ models:
         cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.6
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.6v
@@ -3967,7 +3969,7 @@ models:
         cache_read: 0.05
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.6v
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.7
@@ -3986,7 +3988,7 @@ models:
         cache_read: 0.08
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.7
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.7-flash
@@ -4004,7 +4006,7 @@ models:
         output: 0.4
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.7-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5
@@ -4023,7 +4025,7 @@ models:
         cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5-turbo
@@ -4042,7 +4044,7 @@ models:
         cache_read: 0.24
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5-turbo
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.1
@@ -4061,7 +4063,7 @@ models:
         cache_read: 0.26
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.1
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.2
@@ -4080,7 +4082,7 @@ models:
         cache_read: 0.006
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.2
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.3
@@ -4105,7 +4107,7 @@ models:
         note: Batch variant z-ai/glm-5.3:batch.
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.3
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.3-flash
@@ -4130,7 +4132,7 @@ models:
         note: Batch variant z-ai/glm-5.3-flash:batch.
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.3-flash
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.3-flashx
@@ -4149,7 +4151,7 @@ models:
         cache_read: 0.075
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.3-flashx
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.3-flashx-legal
@@ -4168,7 +4170,7 @@ models:
         cache_read: 0.075
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.3-flashx-legal
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5.4
@@ -4187,7 +4189,7 @@ models:
         cache_read: 0.26
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.4
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-5v-turbo
@@ -4206,5 +4208,5 @@ models:
         cache_read: 0.24
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5v-turbo
-    verified: 2026-12-07
+    verified: 2026-12-08
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
