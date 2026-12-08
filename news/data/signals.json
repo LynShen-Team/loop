@@ -619,6 +619,30 @@
    "seen_at": "2026-12-07T22:49:33Z"
   },
   {
+   "id": "news:release-note:5983985e18",
+   "type": "release-note",
+   "title": "Introducing the new Amazon Bedrock console",
+   "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-07T15:43:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-08T08:04:30Z"
+  },
+  {
+   "id": "news:release-note:2abb069389",
+   "type": "release-note",
+   "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+   "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-07T15:11:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-08T08:04:30Z"
+  },
+  {
    "id": "news:release-note:9df9ac2f43",
    "type": "release-note",
    "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
@@ -671,6 +695,18 @@
     "comments": 18,
     "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
    }
+  },
+  {
+   "id": "news:release-note:102d695b13",
+   "type": "release-note",
+   "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+   "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-07T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-08T08:04:30Z"
   },
   {
    "id": "news:sdk-release:9963e99dd9",
@@ -6337,5 +6373,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T07:49:43Z"
+ "updated_at": "2026-12-08T08:04:40Z"
 }
