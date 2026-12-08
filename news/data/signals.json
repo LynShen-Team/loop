@@ -318,6 +318,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:b7dc8d5865",
+   "type": "article",
+   "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+   "summary": "做出“影像云平台+大模型”长期运营新模式",
+   "provider": null,
+   "published_at": "2026-12-08T01:01:02Z",
+   "source_url": "https://www.qbitai.com/2026/12/515891.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-08T02:19:33Z"
+  },
+  {
    "id": "news:article:167af3b709",
    "type": "article",
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -6212,5 +6224,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T02:04:37Z"
+ "updated_at": "2026-12-08T02:19:36Z"
 }
