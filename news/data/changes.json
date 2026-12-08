@@ -1,10 +1,45 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-08T00:42:38Z",
+ "generated_at": "2026-12-08T01:12:38Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/openai/gpt-5.6-sol:2026-12-08T01:12:38Z",
+   "type": "price-change",
+   "title": "OpenRouter: GPT-5.6 Sol price changed",
+   "title_zh": "OpenRouter：GPT-5.6 Sol 调价",
+   "summary": "input $5 → $5.5, output $30 → $33, cache read $0.5 → $0.55, cache write $6.25 → $6.875 (per 1M tokens).",
+   "summary_zh": "输入 $5 → $5.5，输出 $30 → $33，缓存读取 $0.5 → $0.55，缓存写入 $6.25 → $6.875（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-08T01:12:38Z",
+   "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-5.6-sol",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 5,
+     "output": 30,
+     "cache_read": 0.5,
+     "cache_write": 6.25
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 5.5,
+     "output": 33,
+     "cache_read": 0.55,
+     "cache_write": 6.875
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro-0813:2026-12-08T00:42:38Z",
    "type": "price-change",
