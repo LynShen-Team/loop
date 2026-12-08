@@ -953,6 +953,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7bfd5ec64a",
+   "type": "release-note",
+   "title": "Fine-tuning: multi-LoRA deployment",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-07T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T19:19:33Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:950490b2b8",
    "type": "article",
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
@@ -6756,5 +6769,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T19:04:38Z"
+ "updated_at": "2026-12-08T19:19:43Z"
 }
