@@ -403,6 +403,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:049ac9a90c",
+   "type": "article",
+   "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "provider": null,
+   "published_at": "2026-12-08T19:22:29Z",
+   "source_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T19:34:36Z"
+  },
+  {
+   "id": "news:article:e9a302ac1c",
+   "type": "article",
+   "title": "Quoting Anthropic",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its secur…",
+   "provider": null,
+   "published_at": "2026-12-08T19:17:25Z",
+   "source_url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-08T19:34:36Z"
+  },
+  {
    "id": "news:sdk-release:0703aeed79",
    "type": "sdk-release",
    "title": "v0.40.22",
@@ -6769,5 +6793,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T19:19:43Z"
+ "updated_at": "2026-12-08T19:34:45Z"
 }
