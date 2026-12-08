@@ -653,7 +653,7 @@
       "shutdown": "2026-06-25",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -691,7 +691,7 @@
       "shutdown": "2026-01-15",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -710,7 +710,7 @@
       "shutdown": "2025-11-14",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -729,7 +729,7 @@
       "shutdown": "2026-08-17",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -748,7 +748,7 @@
       "shutdown": "2026-08-17",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -767,7 +767,7 @@
       "shutdown": "2026-08-17",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -786,7 +786,7 @@
       "shutdown": "2026-02-17",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -805,7 +805,7 @@
       "shutdown": "2026-02-17",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -824,7 +824,7 @@
       "shutdown": "2025-11-10",
       "precision": "exact",
       "replacement": [
-        "gemini-nano-banana-2.1"
+        "gemini-nano-banana-3"
       ],
       "replacement_text": null,
       "note": null,
@@ -1020,6 +1020,23 @@
       "note": null,
       "source": "https://ai.google.dev/gemini-api/docs/deprecations",
       "first_seen": "2026-12-01"
+    },
+    {
+      "key": "lyria-realtime-exp",
+      "kind": "model",
+      "models": [
+        "lyria-realtime-exp"
+      ],
+      "label": null,
+      "state": "deprecated",
+      "announced": null,
+      "shutdown": "2026-12-15",
+      "precision": "earliest",
+      "replacement": [],
+      "replacement_text": "None",
+      "note": "lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.",
+      "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "first_seen": "2026-12-08"
     },
     {
       "key": "gemini-robotics-er-1.6-preview",
