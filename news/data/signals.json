@@ -335,6 +335,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:d39eee7ba1",
+   "type": "article",
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+   "provider": null,
+   "published_at": "2026-12-08T11:35:34Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T11:49:31Z"
+  },
+  {
    "id": "news:release-note:c85a0e9167",
    "type": "release-note",
    "title": "Context API: inline links in Markdown",
@@ -6385,5 +6397,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T11:34:44Z"
+ "updated_at": "2026-12-08T11:49:46Z"
 }
