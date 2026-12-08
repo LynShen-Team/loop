@@ -692,6 +692,22 @@
    }
   },
   {
+   "id": "news:discussion:361e676135",
+   "type": "discussion",
+   "title": "有人能和我讲讲 orca 的优势在哪呢，我怎么感觉和 codex、Claude code 没啥区别呢",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-07T02:55:24Z",
+   "source_url": "https://www.v2ex.com/t/1262688",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-08T02:34:22Z",
+   "metrics": {
+    "replies": 36,
+    "node": "programmer"
+   }
+  },
+  {
    "id": "news:sdk-release:17cfdde505",
    "type": "sdk-release",
    "title": "langchain-core==1.9.2",
@@ -6224,5 +6240,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T02:19:36Z"
+ "updated_at": "2026-12-08T02:34:40Z"
 }
