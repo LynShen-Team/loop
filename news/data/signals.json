@@ -403,6 +403,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:6f424f6f28",
+   "type": "article",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "provider": null,
+   "published_at": "2026-12-08T19:45:07Z",
+   "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T19:49:43Z"
+  },
+  {
    "id": "news:article:049ac9a90c",
    "type": "article",
    "title": "NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",
@@ -413,6 +425,18 @@
    "source": "ars-technica-ai",
    "class": "media",
    "seen_at": "2026-12-08T19:34:36Z"
+  },
+  {
+   "id": "news:article:9d672ca4ac",
+   "type": "article",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "provider": null,
+   "published_at": "2026-12-08T19:22:29Z",
+   "source_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-08T19:49:43Z"
   },
   {
    "id": "news:article:e9a302ac1c",
@@ -6793,5 +6817,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T19:34:45Z"
+ "updated_at": "2026-12-08T19:49:53Z"
 }
