@@ -687,7 +687,7 @@ models:
   - id: inclusionAI/Ling-3.0-flash
     name: Ling-3.0-flash
     canonical: ant/Ling-3.0-flash
-    status: active
+    status: deprecated
     context_window: 131072
     prices:
       - currency: USD
@@ -697,12 +697,12 @@ models:
     sources:
       pricing: https://deepinfra.com/inclusionAI/Ling-3.0-flash
     verified: 2026-12-08
-    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4. DeepInfra marks it deprecated on 2026-12-15, replaced by inclusionAI/Ling-3.2-flash."
 
   - id: inclusionAI/Ling-3.0-flash-VL
     name: Ling-3.0-flash-VL
     canonical: ant/Ling-3.0-flash-VL
-    status: active
+    status: deprecated
     context_window: 131072
     prices:
       - currency: USD
@@ -712,7 +712,7 @@ models:
     sources:
       pricing: https://deepinfra.com/inclusionAI/Ling-3.0-flash-VL
     verified: 2026-12-08
-    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4. DeepInfra marks it deprecated on 2026-12-15, replaced by inclusionAI/Ling-3.2-flash."
 
   - id: inclusionAI/Ling-3.2-flash
     name: Ling-3.2-flash

@@ -1751,7 +1751,7 @@ models:
     name: Nemotron 3.5 Lightning
     canonical: nvidia/nemotron-3.5-lightning
     status: active
-    context_window: 262144
+    context_window: 1048576
     max_output: 32768
     modalities:
       input: [text]
