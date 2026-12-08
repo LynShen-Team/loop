@@ -403,6 +403,113 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:5a645d5133",
+   "type": "release-note",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "summary": "Create and edit images in Google Search with Nano Banana 3.",
+   "provider": "google",
+   "published_at": "2026-12-08T17:00:00Z",
+   "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:21Z"
+  },
+  {
+   "id": "news:release-note:2b080932bc",
+   "type": "release-note",
+   "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:ff7c13978a",
+   "type": "release-note",
+   "title": "Native alpha transparency",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:56b9a5b7fb",
+   "type": "release-note",
+   "title": "Layer decomposition",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:52fe4d24d7",
+   "type": "release-note",
+   "title": "Object segmentation",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:8b524180d8",
+   "type": "release-note",
+   "title": "Promptable dense visual perception",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:8ff8a13572",
+   "type": "release-note",
+   "title": "Direct upsampling",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:discussion:09aae93bb8",
+   "type": "discussion",
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T15:34:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50809692",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-08T17:04:23Z",
+   "metrics": {
+    "points": 63,
+    "comments": 46,
+    "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+   }
+  },
+  {
    "id": "news:article:32049e7d07",
    "type": "article",
    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -413,6 +520,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-08T15:04:34Z"
+  },
+  {
+   "id": "news:release-note:e9f0b85557",
+   "type": "release-note",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T14:20:38Z",
+   "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:04:28Z"
   },
   {
    "id": "news:discussion:4e4ad04dc7",
@@ -6554,5 +6673,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T16:49:43Z"
+ "updated_at": "2026-12-08T17:04:41Z"
 }
