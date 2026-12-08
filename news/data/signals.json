@@ -403,6 +403,35 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:0703aeed79",
+   "type": "sdk-release",
+   "title": "v0.40.22",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T18:24:16Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T18:34:38Z"
+  },
+  {
+   "id": "news:discussion:56dfa312ff",
+   "type": "discussion",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T18:09:27Z",
+   "source_url": "https://news.ycombinator.com/item?id=50812001",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-08T18:34:24Z",
+   "metrics": {
+    "points": 144,
+    "comments": 33,
+    "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
+   }
+  },
+  {
    "id": "news:release-note:5a645d5133",
    "type": "release-note",
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -534,6 +563,23 @@
    "seen_at": "2026-12-08T15:04:34Z"
   },
   {
+   "id": "news:discussion:4a8f448f40",
+   "type": "discussion",
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T14:48:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=50809071",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-08T18:34:24Z",
+   "metrics": {
+    "points": 343,
+    "comments": 248,
+    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+   }
+  },
+  {
    "id": "news:release-note:e9f0b85557",
    "type": "release-note",
    "title": "Nano Banana 3 brings precise creative control to your images",
@@ -597,6 +643,18 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-08T08:19:32Z"
+  },
+  {
+   "id": "news:release-note:728a74ca6b",
+   "type": "release-note",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "provider": "openai",
+   "published_at": "2026-12-08T08:00:00Z",
+   "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-08T18:34:21Z"
   },
   {
    "id": "news:article:d8333e7538",
@@ -6698,5 +6756,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T18:19:38Z"
+ "updated_at": "2026-12-08T18:34:43Z"
 }
