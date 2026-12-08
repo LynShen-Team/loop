@@ -1865,6 +1865,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:947b4a99e0",
+   "type": "release-note",
+   "title": "Post-training: single-node DeepSeek V4.1 Flash variants",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-04T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-08T17:49:40Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:326071feee",
    "type": "discussion",
    "title": "我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？",
@@ -6685,5 +6698,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T17:34:40Z"
+ "updated_at": "2026-12-08T17:49:52Z"
 }
