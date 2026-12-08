@@ -403,6 +403,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:fb01976873",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.65",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T20:01:44Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.65",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T20:04:30Z"
+  },
+  {
+   "id": "news:sdk-release:6debc8a169",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@5.0.58",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-08T20:01:41Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.58",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-08T20:04:30Z"
+  },
+  {
    "id": "news:article:6f424f6f28",
    "type": "article",
    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -6817,5 +6841,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-08T19:49:53Z"
+ "updated_at": "2026-12-08T20:05:52Z"
 }
