@@ -1143,15 +1143,14 @@ models:
     canonical: google/gemma-3-4b-it
     status: active
     context_window: 131072
-    max_output: 117964
+    max_output: 16384
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 0.05
-        cache_read: 0.02
+        input: 0.05
+        output: 0.1
     sources:
       pricing: https://openrouter.ai/google/gemma-3-4b-it
     verified: 2026-12-08
@@ -3190,9 +3189,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.111
+        output: 0.835
+        cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-08
@@ -3594,7 +3593,7 @@ models:
   - id: tencent/hy4-preview
     name: Hy4 preview
     canonical: tencent/hy4-preview
-    status: preview
+    status: deprecated
     context_window: 1048576
     max_output: 262144
     modalities:
@@ -3608,7 +3607,7 @@ models:
     sources:
       pricing: https://openrouter.ai/tencent/hy4-preview
     verified: 2026-12-08
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-09.
 
   - id: x-ai/grok-4.20
     name: Grok 4.20
