@@ -1753,6 +1753,18 @@
    "seen_at": "2026-12-09T19:19:36Z"
   },
   {
+   "id": "news:article:d34d9a2e50",
+   "type": "article",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "provider": null,
+   "published_at": "2026-12-09T19:00:00Z",
+   "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-09T20:04:30Z"
+  },
+  {
    "id": "news:sdk-release:8e5920af32",
    "type": "sdk-release",
    "title": "vertex-sdk-v1.2.0",
@@ -8607,5 +8619,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T19:50:13Z"
+ "updated_at": "2026-12-09T20:04:38Z"
 }
