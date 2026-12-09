@@ -403,6 +403,34 @@
  ],
  "posts": [
   {
+   "id": "news:article:fe221cd025",
+   "type": "article",
+   "title": "千问创作上线HappyWan，首次生成限时免费",
+   "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+   "provider": null,
+   "published_at": "2026-12-09T02:36:50Z",
+   "source_url": "https://www.qbitai.com/2026/12/516091.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-09T03:34:37Z"
+  },
+  {
+   "id": "news:discussion:7d3de47f9b",
+   "type": "discussion",
+   "title": "claude kyc 现在啥价格",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T00:39:17Z",
+   "source_url": "https://www.v2ex.com/t/1263217",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-09T03:34:25Z",
+   "metrics": {
+    "replies": 22,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:8e42ed8ee8",
    "type": "sdk-release",
    "title": "rust-v0.175.0",
@@ -6936,5 +6964,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T03:19:38Z"
+ "updated_at": "2026-12-09T03:34:48Z"
 }
