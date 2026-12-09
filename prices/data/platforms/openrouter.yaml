@@ -1143,15 +1143,14 @@ models:
     canonical: google/gemma-3-4b-it
     status: active
     context_window: 131072
-    max_output: 117964
+    max_output: 16384
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 0.05
-        cache_read: 0.02
+        input: 0.05
+        output: 0.1
     sources:
       pricing: https://openrouter.ai/google/gemma-3-4b-it
     verified: 2026-12-09
