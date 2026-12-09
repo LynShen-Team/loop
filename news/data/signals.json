@@ -1741,6 +1741,18 @@
    "seen_at": "2026-12-09T16:04:18Z"
   },
   {
+   "id": "news:release-note:d5e132b751",
+   "type": "release-note",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "provider": "openai",
+   "published_at": "2026-12-09T16:00:00Z",
+   "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-09T16:19:17Z"
+  },
+  {
    "id": "news:article:ce718677a7",
    "type": "article",
    "title": "Google is rolling out its Gemini AI agent for work",
@@ -8458,5 +8470,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T16:04:38Z"
+ "updated_at": "2026-12-09T16:19:39Z"
 }
