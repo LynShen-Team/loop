@@ -712,6 +712,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:f078c2b70c",
+   "type": "release-note",
+   "title": "Centralized Management is out of beta.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-09T06:34:28Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:148898b79d",
+   "type": "release-note",
+   "title": "Compliance API keys restricted to one organization can read more of the Activity Feed.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-09T06:34:28Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:cd7f45a93b",
+   "type": "release-note",
+   "title": "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-09T06:34:28Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:09aae93bb8",
    "type": "discussion",
    "title": "Anthropic makes first payment in record £1.1B settlement",
@@ -6571,6 +6610,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:5710b01fec",
+   "type": "release-note",
+   "title": "The Usage and Cost API is now a legacy API, and so are the usage_report, cost_report, user_usage_report, and user_cost_report endpo…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-29T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-09T06:34:28Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:b1febc9458",
    "type": "discussion",
    "title": "DeepSeek V4.1 Flash 1017 一周跑了 35 万亿 token 登顶 OpenRouter，你们 agent 默认模型换了吗？",
@@ -6964,5 +7016,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T06:19:39Z"
+ "updated_at": "2026-12-09T06:34:43Z"
 }
