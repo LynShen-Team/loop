@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:a182a19a19",
+   "type": "release-note",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+   "provider": "google",
+   "published_at": "2026-12-09T16:04:18Z",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-09T16:04:18Z"
+  },
+  {
    "id": "news:article:ce718677a7",
    "type": "article",
    "title": "Google is rolling out its Gemini AI agent for work",
@@ -4972,6 +4984,18 @@
    "source": "gemini-cli-releases",
    "class": "official",
    "seen_at": "2026-12-02T05:53:37Z"
+  },
+  {
+   "id": "news:release-note:59baa053f6",
+   "type": "release-note",
+   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+   "provider": "mistral",
+   "published_at": "2026-12-02T05:19:19Z",
+   "source_url": "https://mistral.ai/news/glm-5-4/",
+   "source": "mistral-news",
+   "class": "official",
+   "seen_at": "2026-12-09T16:04:26Z"
   },
   {
    "id": "news:release-note:cd18d58759",
@@ -8434,5 +8458,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T15:49:42Z"
+ "updated_at": "2026-12-09T16:04:38Z"
 }
