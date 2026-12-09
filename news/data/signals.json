@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:17e89da7b3",
+   "type": "release-note",
+   "title": "Specialized Model Inference is generally available",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-09T17:19:46Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-09T17:19:47Z"
+  },
+  {
    "id": "news:release-note:a182a19a19",
    "type": "release-note",
    "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -8470,5 +8482,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T17:04:41Z"
+ "updated_at": "2026-12-09T17:20:01Z"
 }
