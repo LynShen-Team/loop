@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:6b4c6b0db5",
+   "type": "article",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T19:14:53Z",
+   "source_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "huggingface-blog",
+   "class": "media",
+   "seen_at": "2026-12-09T19:19:36Z"
+  },
+  {
    "id": "news:sdk-release:8e5920af32",
    "type": "sdk-release",
    "title": "vertex-sdk-v1.2.0",
@@ -8571,5 +8583,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T19:04:39Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }
