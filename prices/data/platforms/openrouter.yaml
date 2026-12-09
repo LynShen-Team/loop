@@ -724,8 +724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.666
-        output: 1.5639
+        input: 0.64572
+        output: 1.578
         cache_read: 0.21
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -780,15 +780,15 @@ models:
     canonical: deepseek/deepseek-flash
     status: active
     context_window: 1048576
-    max_output: 384000
+    max_output: 943718
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.02
-        output: 0.2
-        cache_read: 0.001
+        input: 0.045
+        output: 0.25
+        cache_read: 0.0025
       - tier: batch
         currency: USD
         input: 0.035
@@ -1179,14 +1179,15 @@ models:
     canonical: google/gemma-4-31b-it
     status: active
     context_window: 262144
-    max_output: 16384
+    max_output: 65024
     modalities:
       input: [image, text, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.2
-        output: 0.4
+        input: 0.1
+        output: 0.34
+        cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/google/gemma-4-31b-it
     verified: 2026-12-09
@@ -4095,15 +4096,15 @@ models:
     canonical: zhipu/glm-5.3-flash
     status: active
     context_window: 1048576
-    max_output: 943718
+    max_output: 131072
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.042
-        output: 0.184
-        cache_read: 0.041
+        input: 0.105
+        output: 0.34
+        cache_read: 0.02
       - tier: batch
         currency: USD
         input: 0.023
