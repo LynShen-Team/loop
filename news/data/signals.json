@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:0cddbff4f6",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.3",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T19:30:10Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T19:34:33Z"
+  },
+  {
    "id": "news:article:6b4c6b0db5",
    "type": "article",
    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -1928,6 +1940,18 @@
    "source": "llama-cpp-releases",
    "class": "official",
    "seen_at": "2026-12-09T14:19:35Z"
+  },
+  {
+   "id": "news:sdk-release:6b82bffc72",
+   "type": "sdk-release",
+   "title": "langchain==1.5.3",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T02:16:00Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T19:34:33Z"
   },
   {
    "id": "news:discussion:d8466c7d86",
@@ -8583,5 +8607,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T19:19:39Z"
+ "updated_at": "2026-12-09T19:34:42Z"
 }
