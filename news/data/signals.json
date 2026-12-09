@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:53b7e88d07",
+   "type": "article",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "provider": null,
+   "published_at": "2026-12-09T17:47:47Z",
+   "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-09T17:49:28Z"
+  },
+  {
    "id": "news:release-note:17e89da7b3",
    "type": "release-note",
    "title": "Specialized Model Inference is generally available",
@@ -2073,6 +2085,18 @@
    "source": "google-ai-blog",
    "class": "official",
    "seen_at": "2026-12-08T17:19:18Z"
+  },
+  {
+   "id": "news:article:f2c2cacd16",
+   "type": "article",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+   "provider": null,
+   "published_at": "2026-12-08T16:12:03Z",
+   "source_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-09T17:49:31Z"
   },
   {
    "id": "news:release-note:2b080932bc",
@@ -2455,6 +2479,18 @@
    "source": "fireworks-changelog",
    "class": "official",
    "seen_at": "2026-12-07T23:34:33Z"
+  },
+  {
+   "id": "news:article:aad922e83f",
+   "type": "article",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future.",
+   "provider": null,
+   "published_at": "2026-12-07T23:05:46Z",
+   "source_url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-09T17:49:31Z"
   },
   {
    "id": "news:release-note:5e74fb706d",
@@ -8482,5 +8518,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T17:34:40Z"
+ "updated_at": "2026-12-09T17:49:37Z"
 }
