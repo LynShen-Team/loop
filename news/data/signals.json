@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:3b85ad8765",
+   "type": "release-note",
+   "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+   "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector.",
+   "provider": "azure",
+   "published_at": "2026-12-09T18:13:23Z",
+   "source_url": "https://azure.microsoft.com/updates?id=582477",
+   "source": "azure-updates",
+   "class": "official",
+   "seen_at": "2026-12-09T18:34:30Z"
+  },
+  {
    "id": "news:article:53b7e88d07",
    "type": "article",
    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
@@ -8535,5 +8547,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T18:19:41Z"
+ "updated_at": "2026-12-09T18:34:40Z"
 }
