@@ -671,6 +671,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:ea185fbc54",
+   "type": "release-note",
+   "title": "Managed Agents Dashboard in Google AI Studio",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-09T01:34:19Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:09aae93bb8",
    "type": "discussion",
    "title": "Anthropic makes first payment in record £1.1B settlement",
@@ -6923,5 +6936,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T01:19:46Z"
+ "updated_at": "2026-12-09T01:34:40Z"
 }
