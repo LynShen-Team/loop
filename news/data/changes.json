@@ -1,10 +1,45 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-09T00:42:37Z",
+ "generated_at": "2026-12-09T01:12:36Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/nvidia/nemotron-3-ultra-550b-a55b:2026-12-09T01:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: Nemotron 3 Ultra price changed",
+   "title_zh": "OpenRouter：Nemotron 3 Ultra 调价",
+   "summary": "input $0.5 → $0.6, output $2.2 → $2.4, cache read $0.1 → $0.12 (per 1M tokens).",
+   "summary_zh": "输入 $0.5 → $0.6，输出 $2.2 → $2.4，缓存读取 $0.1 → $0.12（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-09T01:12:36Z",
+   "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.5,
+     "output": 2.2,
+     "cache_read": 0.1,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.6,
+     "output": 2.4,
+     "cache_read": 0.12,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro-0813:2026-12-09T00:42:37Z",
    "type": "price-change",
