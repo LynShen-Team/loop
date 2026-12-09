@@ -2,6 +2,1332 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:mistral/codestral2405",
+   "canon": "codestral2405",
+   "name": "codestral-24-05",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestral2501",
+   "canon": "codestral2501",
+   "name": "codestral-25-01",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestralembed2505",
+   "canon": "codestralembed2505",
+   "name": "codestral-embed-25-05",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestralmamba7b01",
+   "canon": "codestralmamba7b01",
+   "name": "codestral-mamba-7b-0-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstral22512",
+   "canon": "devstral22512",
+   "name": "devstral-2-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstralmedium102507",
+   "canon": "devstralmedium102507",
+   "name": "devstral-medium-1-0-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstralsmall102505",
+   "canon": "devstralsmall102505",
+   "name": "devstral-small-1-0-25-05",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstralsmall112507",
+   "canon": "devstralsmall112507",
+   "name": "devstral-small-1-1-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstralsmall22512",
+   "canon": "devstralsmall22512",
+   "name": "devstral-small-2-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralmedium102506",
+   "canon": "magistralmedium102506",
+   "name": "magistral-medium-1-0-25-06",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralmedium112507",
+   "canon": "magistralmedium112507",
+   "name": "magistral-medium-1-1-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralmedium122509",
+   "canon": "magistralmedium122509",
+   "name": "magistral-medium-1-2-25-09",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralsmall102506",
+   "canon": "magistralsmall102506",
+   "name": "magistral-small-1-0-25-06",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralsmall112507",
+   "canon": "magistralsmall112507",
+   "name": "magistral-small-1-1-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistralsmall122509",
+   "canon": "magistralsmall122509",
+   "name": "magistral-small-1-2-25-09",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral3",
+   "canon": "ministral3",
+   "name": "ministral-3",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral314b2512",
+   "canon": "ministral314b2512",
+   "name": "ministral-3-14b-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral33b2512",
+   "canon": "ministral33b2512",
+   "name": "ministral-3-3b-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral38b2512",
+   "canon": "ministral38b2512",
+   "name": "ministral-3-8b-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral3b241",
+   "canon": "ministral3b241",
+   "name": "ministral-3b-24-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral8b241",
+   "canon": "ministral8b241",
+   "name": "ministral-8b-24-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge102402",
+   "canon": "mistrallarge102402",
+   "name": "mistral-large-1-0-24-02",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge202407",
+   "canon": "mistrallarge202407",
+   "name": "mistral-large-2-0-24-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge212411",
+   "canon": "mistrallarge212411",
+   "name": "mistral-large-2-1-24-11",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge32512",
+   "canon": "mistrallarge32512",
+   "name": "mistral-large-3-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium102312",
+   "canon": "mistralmedium102312",
+   "name": "mistral-medium-1-0-23-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium312508",
+   "canon": "mistralmedium312508",
+   "name": "mistral-medium-3-1-25-08",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium32505",
+   "canon": "mistralmedium32505",
+   "name": "mistral-medium-3-25-05",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium352604",
+   "canon": "mistralmedium352604",
+   "name": "mistral-medium-3-5-26-04",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralnemo12b2407",
+   "canon": "mistralnemo12b2407",
+   "name": "mistral-nemo-12b-24-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsaba2502",
+   "canon": "mistralsaba2502",
+   "name": "mistral-saba-25-02",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall102402",
+   "canon": "mistralsmall102402",
+   "name": "mistral-small-1-0-24-02",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall202409",
+   "canon": "mistralsmall202409",
+   "name": "mistral-small-2-0-24-09",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall302501",
+   "canon": "mistralsmall302501",
+   "name": "mistral-small-3-0-25-01",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall312503",
+   "canon": "mistralsmall312503",
+   "name": "mistral-small-3-1-25-03",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall322506",
+   "canon": "mistralsmall322506",
+   "name": "mistral-small-3-2-25-06",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall402603",
+   "canon": "mistralsmall402603",
+   "name": "mistral-small-4-0-26-03",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmallcreative2512",
+   "canon": "mistralsmallcreative2512",
+   "name": "mistral-small-creative-25-12",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/pixtral12b2409",
+   "canon": "pixtral12b2409",
+   "name": "pixtral-12b-24-09",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/pixtrallarge2411",
+   "canon": "pixtrallarge2411",
+   "name": "pixtral-large-24-11",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralmini2507",
+   "canon": "voxtralmini2507",
+   "name": "voxtral-mini-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscribe2507",
+   "canon": "voxtralminitranscribe2507",
+   "name": "voxtral-mini-transcribe-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscribe2602",
+   "canon": "voxtralminitranscribe2602",
+   "name": "voxtral-mini-transcribe-26-02",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscribe30",
+   "canon": "voxtralminitranscribe30",
+   "name": "voxtral-mini-transcribe-3-0",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscriberealtime2602",
+   "canon": "voxtralminitranscriberealtime2602",
+   "name": "voxtral-mini-transcribe-realtime-26-02",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscriberealtime30",
+   "canon": "voxtralminitranscriberealtime30",
+   "name": "voxtral-mini-transcribe-realtime-3-0",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitts30",
+   "canon": "voxtralminitts30",
+   "name": "voxtral-mini-tts-3-0",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralsmall2507",
+   "canon": "voxtralsmall2507",
+   "name": "voxtral-small-25-07",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralsmalltranscribe30",
+   "canon": "voxtralsmalltranscribe30",
+   "name": "voxtral-small-transcribe-3-0",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtraltts2603",
+   "canon": "voxtraltts2603",
+   "name": "voxtral-tts-26-03",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge4reasoningeffortupdate",
+   "canon": "mistrallarge4reasoningeffortupdate",
+   "name": "mistral-large-4-reasoning-effort-update",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtral3audiofamilyrelease",
+   "canon": "voxtral3audiofamilyrelease",
+   "name": "voxtral-3-audio-family-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge4public",
+   "canon": "mistrallarge4public",
+   "name": "mistral-large-4-public-preview",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralocr40",
+   "canon": "mistralocr40",
+   "name": "mistral-ocr-4-0",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium35release",
+   "canon": "mistralmedium35release",
+   "name": "mistral-medium-3-5-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall4release",
+   "canon": "mistralsmall4release",
+   "name": "mistral-small-4-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscribe2andrealtime",
+   "canon": "voxtralminitranscribe2andrealtime",
+   "name": "voxtral-mini-transcribe-2-and-realtime",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstral2paidapi",
+   "canon": "devstral2paidapi",
+   "name": "devstral-2-paid-api",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstral2anddevstralsmall2release",
+   "canon": "devstral2anddevstralsmall2release",
+   "name": "devstral-2-and-devstral-small-2-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge3andministral3release",
+   "canon": "mistrallarge3andministral3release",
+   "name": "mistral-large-3-and-ministral-3-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistral12multimodalreasoningrelease",
+   "canon": "magistral12multimodalreasoningrelease",
+   "name": "magistral-1-2-multimodal-reasoning-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium31release",
+   "canon": "mistralmedium31release",
+   "name": "mistral-medium-3-1-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestral2508release",
+   "canon": "codestral2508release",
+   "name": "codestral-2508-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/magistral11release",
+   "canon": "magistral11release",
+   "name": "magistral-1-1-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/devstralsmall11anddevstralmediumrelease",
+   "canon": "devstralsmall11anddevstralmediumrelease",
+   "name": "devstral-small-1-1-and-devstral-medium-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall32apiavailable",
+   "canon": "mistralsmall32apiavailable",
+   "name": "mistral-small-3-2-api-available",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall32release",
+   "canon": "mistralsmall32release",
+   "name": "mistral-small-3-2-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralocr2andannotations",
+   "canon": "mistralocr2andannotations",
+   "name": "mistral-ocr-2-and-annotations",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralmedium3release",
+   "canon": "mistralmedium3release",
+   "name": "mistral-medium-3-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall31release",
+   "canon": "mistralsmall31release",
+   "name": "mistral-small-3-1-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistralsmall3release",
+   "canon": "mistralsmall3release",
+   "name": "mistral-small-3-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestral2501release",
+   "canon": "codestral2501release",
+   "name": "codestral-2501-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge21andpixtrallargerelease",
+   "canon": "mistrallarge21andpixtrallargerelease",
+   "name": "mistral-large-2-1-and-pixtral-large-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/ministral3band8brelease",
+   "canon": "ministral3band8brelease",
+   "name": "ministral-3b-and-8b-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge2pricereductionandfreeapitier",
+   "canon": "mistrallarge2pricereductionandfreeapitier",
+   "name": "mistral-large-2-price-reduction-and-free-api-tier",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/pixtral12bandmistralsmall2409release",
+   "canon": "pixtral12bandmistralsmall2409release",
+   "name": "pixtral-12b-and-mistral-small-2409-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistrallarge2release",
+   "canon": "mistrallarge2release",
+   "name": "mistral-large-2-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/codestral2405release",
+   "canon": "codestral2405release",
+   "name": "codestral-2405-release",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-09T13:19:16Z",
+   "confirmed_at": "2026-12-09T13:19:16Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-09T13:19:16Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:openai/gpt35",
    "canon": "gpt35",
    "name": "GPT-3.5",
@@ -7072,5 +8398,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T13:04:42Z"
+ "updated_at": "2026-12-09T13:19:42Z"
 }
