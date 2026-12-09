@@ -1781,6 +1781,18 @@
    "seen_at": "2026-12-09T03:34:37Z"
   },
   {
+   "id": "news:sdk-release:2828ee1022",
+   "type": "sdk-release",
+   "title": "b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T02:32:28Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13119",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T14:19:35Z"
+  },
+  {
    "id": "news:discussion:d8466c7d86",
    "type": "discussion",
    "title": "claude 被封了之后，刚订阅的 20 美刀被 Apple 拒绝退款了",
@@ -8398,5 +8410,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T14:04:40Z"
+ "updated_at": "2026-12-09T14:19:43Z"
 }
