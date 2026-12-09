@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.7167
+        input: 0.70656
         output: 1.5287
         cache_read: 0.21
     sources:
@@ -1160,15 +1160,15 @@ models:
     canonical: google/gemma-4-26b-a4b-it
     status: active
     context_window: 262144
-    max_output: 65536
+    max_output: 235929
     modalities:
       input: [image, text, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.0433
-        output: 0.159
-        cache_read: 0.011691
+        input: 0.04455
+        output: 0.16335
+        cache_read: 0.0125
     sources:
       pricing: https://openrouter.ai/google/gemma-4-26b-a4b-it
     verified: 2026-12-09
@@ -3188,9 +3188,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.12
-        output: 0.9
-        cache_read: 0.108
+        input: 0.117
+        output: 0.875
+        cache_read: 0.105
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-09
