@@ -403,6 +403,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:b04eb543fa",
+   "type": "discussion",
+   "title": "UnderSky 中转站开业：主打 Gemini 4 Neon，回帖送 ¥10 赠金，送完为止",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T04:20:14Z",
+   "source_url": "https://www.v2ex.com/t/1263316",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-09T08:49:22Z",
+   "metrics": {
+    "replies": 47,
+    "node": "promotions"
+   }
+  },
+  {
    "id": "news:article:fe221cd025",
    "type": "article",
    "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -7016,5 +7032,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T08:34:41Z"
+ "updated_at": "2026-12-09T08:49:41Z"
 }
