@@ -431,6 +431,22 @@
    "seen_at": "2026-12-09T03:34:37Z"
   },
   {
+   "id": "news:discussion:d8466c7d86",
+   "type": "discussion",
+   "title": "claude 被封了之后，刚订阅的 20 美刀被 Apple 拒绝退款了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T01:43:46Z",
+   "source_url": "https://www.v2ex.com/t/1263245",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-09T09:04:35Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:discussion:7d3de47f9b",
    "type": "discussion",
    "title": "claude kyc 现在啥价格",
@@ -7032,5 +7048,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T08:49:41Z"
+ "updated_at": "2026-12-09T09:04:54Z"
 }
