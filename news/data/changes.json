@@ -1,10 +1,115 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-09T15:42:43Z",
+ "generated_at": "2026-12-09T16:12:36Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-09T16:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.8181 → $0.79782, output $1.5499 → $1.564 (per 1M tokens).",
+   "summary_zh": "输入 $0.8181 → $0.79782，输出 $1.5499 → $1.564（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-09T16:12:36Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.8181,
+     "output": 1.5499,
+     "cache_read": 0.2,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.79782,
+     "output": 1.564,
+     "cache_read": 0.2,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4.1-flash-1017:2026-12-09T16:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4.1 Flash 1017 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4.1 Flash 1017 调价",
+   "summary": "input $0.02 → $0.0019, output $0.2 → $0.33, cache read $0.001 → $0.0019 (per 1M tokens).",
+   "summary_zh": "输入 $0.02 → $0.0019，输出 $0.2 → $0.33，缓存读取 $0.001 → $0.0019（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-09T16:12:36Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.02,
+     "output": 0.2,
+     "cache_read": 0.001,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0019,
+     "output": 0.33,
+     "cache_read": 0.0019,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4.1-flash:2026-12-09T16:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4.1 Flash price changed",
+   "title_zh": "OpenRouter：DeepSeek V4.1 Flash 调价",
+   "summary": "input $0.12 → $0.0019, output $0.48 → $0.5, cache read $0.0024 → $0.0019 (per 1M tokens).",
+   "summary_zh": "输入 $0.12 → $0.0019，输出 $0.48 → $0.5，缓存读取 $0.0024 → $0.0019（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-09T16:12:36Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.48,
+     "cache_read": 0.0024,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0019,
+     "output": 0.5,
+     "cache_read": 0.0019,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-09T15:42:43Z",
    "type": "price-change",
