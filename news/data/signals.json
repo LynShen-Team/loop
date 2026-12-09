@@ -1729,6 +1729,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:8e5920af32",
+   "type": "sdk-release",
+   "title": "vertex-sdk-v1.2.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T18:49:29Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T19:04:24Z"
+  },
+  {
+   "id": "news:sdk-release:d9e3a8fe21",
+   "type": "sdk-release",
+   "title": "sdk-v1.19.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T18:49:25Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T19:04:24Z"
+  },
+  {
    "id": "news:release-note:3b85ad8765",
    "type": "release-note",
    "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
@@ -8547,5 +8571,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T18:49:41Z"
+ "updated_at": "2026-12-09T19:04:39Z"
 }
