@@ -4116,15 +4116,15 @@ models:
     canonical: zhipu/glm-5.3-flash
     status: active
     context_window: 1048576
-    max_output: 131072
+    max_output: 943718
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.105
-        output: 0.34
-        cache_read: 0.02
+        input: 0.042
+        output: 0.184
+        cache_read: 0.041
       - tier: batch
         currency: USD
         input: 0.023
