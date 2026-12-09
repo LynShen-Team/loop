@@ -1948,6 +1948,18 @@
    "seen_at": "2026-12-09T11:19:35Z"
   },
   {
+   "id": "news:release-note:4ac856a570",
+   "type": "release-note",
+   "title": "How much water and electricity does AI use?",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
+   "provider": "openai",
+   "published_at": "2026-12-09T09:00:00Z",
+   "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-09T21:19:17Z"
+  },
+  {
    "id": "news:article:79e90f7e76",
    "type": "article",
    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
@@ -8665,5 +8677,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T21:04:49Z"
+ "updated_at": "2026-12-09T21:19:38Z"
 }
