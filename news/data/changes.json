@@ -1,10 +1,45 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-09T02:12:59Z",
+ "generated_at": "2026-12-09T02:42:38Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-27b:2026-12-09T02:42:38Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 27B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 27B 调价",
+   "summary": "cache read $0.0249 → $0.09462 (per 1M tokens).",
+   "summary_zh": "缓存读取 $0.0249 → $0.09462（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-09T02:42:38Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-27b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.249,
+     "output": 2.43,
+     "cache_read": 0.0249,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.249,
+     "output": 2.43,
+     "cache_read": 0.09462,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/z-ai/glm-5.3-flash:2026-12-09T02:12:59Z",
    "type": "price-change",
