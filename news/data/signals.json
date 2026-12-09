@@ -1789,6 +1789,23 @@
    "seen_at": "2026-12-09T19:04:24Z"
   },
   {
+   "id": "news:discussion:1b105f83ba",
+   "type": "discussion",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T18:24:12Z",
+   "source_url": "https://news.ycombinator.com/item?id=50826435",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-09T20:19:19Z",
+   "metrics": {
+    "points": 70,
+    "comments": 23,
+    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   }
+  },
+  {
    "id": "news:release-note:3b85ad8765",
    "type": "release-note",
    "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
@@ -8619,5 +8636,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T20:04:38Z"
+ "updated_at": "2026-12-09T20:19:37Z"
 }
