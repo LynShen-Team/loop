@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "9hy5kp9hjyd2",
+      "title": "Some users unable to make purchases in the Claude iOS app",
+      "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+      "started_at": "2026-12-09T01:17:10Z",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_raw": "minor",
+      "components": [
+        "claude.ai"
+      ],
+      "updated_at": "2026-12-09T01:17:10Z"
+    },
+    {
       "id": "ghh37vs48662",
       "title": "Elevated errors for multiple models",
       "url": "https://status.claude.com/incidents/ghh37vs48662",
