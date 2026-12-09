@@ -3173,7 +3173,7 @@ models:
       - currency: USD
         input: 0.249
         output: 2.43
-        cache_read: 0.0249
+        cache_read: 0.09462
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-27b
     verified: 2026-12-09
