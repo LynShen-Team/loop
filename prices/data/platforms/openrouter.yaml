@@ -1272,7 +1272,7 @@ models:
     name: Ling 3.2 Flash
     canonical: ant/Ling-3.2-flash
     status: active
-    context_window: 262144
+    context_window: 1048576
     max_output: 235929
     modalities:
       input: [text, image]
@@ -1737,9 +1737,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.6
-        output: 2.4
-        cache_read: 0.12
+        input: 0.3
+        output: 1.2
+        cache_read: 0.06
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b
     verified: 2026-12-09
@@ -3188,9 +3188,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.12
-        output: 0.9
-        cache_read: 0.108
+        input: 0.117
+        output: 0.875
+        cache_read: 0.105
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-09
