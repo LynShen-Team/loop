@@ -1729,6 +1729,47 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:ed2656b1a8",
+   "type": "release-note",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "provider": "google",
+   "published_at": "2026-12-09T22:30:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-09T22:34:19Z"
+  },
+  {
+   "id": "news:sdk-release:d2ced2f9ec",
+   "type": "sdk-release",
+   "title": "v7.72.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-09T22:20:14Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.72.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T22:34:24Z"
+  },
+  {
+   "id": "news:discussion:86272c8312",
+   "type": "discussion",
+   "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T20:56:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50828710",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-09T22:34:22Z",
+   "metrics": {
+    "points": 64,
+    "comments": 26,
+    "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l"
+   }
+  },
+  {
    "id": "news:sdk-release:0cddbff4f6",
    "type": "sdk-release",
    "title": "langchain-core==1.9.3",
@@ -3498,6 +3539,18 @@
    "source": "bair-blog",
    "class": "media",
    "seen_at": "2026-12-05T07:34:41Z"
+  },
+  {
+   "id": "news:sdk-release:3cb4e6171a",
+   "type": "sdk-release",
+   "title": "v7.71.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-05T04:19:34Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T22:34:24Z"
   },
   {
    "id": "news:sdk-release:7d961dd2f1",
@@ -8677,5 +8730,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T22:19:42Z"
+ "updated_at": "2026-12-09T22:34:46Z"
 }
