@@ -403,6 +403,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:8e42ed8ee8",
+   "type": "sdk-release",
+   "title": "rust-v0.175.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-09T00:10:35Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-09T00:19:25Z"
+  },
+  {
    "id": "news:sdk-release:fee1054099",
    "type": "sdk-release",
    "title": "Release v0.73.0",
@@ -6911,5 +6923,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-09T00:04:39Z"
+ "updated_at": "2026-12-09T00:19:47Z"
 }
