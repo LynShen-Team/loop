@@ -1,10 +1,115 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-10T03:42:40Z",
+ "generated_at": "2026-12-10T04:12:35Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-10T04:12:35Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.5139 → $0.49362, output $1.5639 → $1.5004, cache read $0.22 → $0.23 (per 1M tokens).",
+   "summary_zh": "输入 $0.5139 → $0.49362，输出 $1.5639 → $1.5004，缓存读取 $0.22 → $0.23（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-10T04:12:35Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.5139,
+     "output": 1.5639,
+     "cache_read": 0.22,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.49362,
+     "output": 1.5004,
+     "cache_read": 0.23,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/google/gemma-4-26b-a4b-it:2026-12-10T04:12:35Z",
+   "type": "price-change",
+   "title": "OpenRouter: Gemma 4 26B A4B price changed",
+   "title_zh": "OpenRouter：Gemma 4 26B A4B 调价",
+   "summary": "input $0.04455 → $0.0765, output $0.16335 → $0.2295, cache read $0.0125 → $0.03825 (per 1M tokens).",
+   "summary_zh": "输入 $0.04455 → $0.0765，输出 $0.16335 → $0.2295，缓存读取 $0.0125 → $0.03825（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-10T04:12:35Z",
+   "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/google/gemma-4-26b-a4b-it",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.04455,
+     "output": 0.16335,
+     "cache_read": 0.0125,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0765,
+     "output": 0.2295,
+     "cache_read": 0.03825,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/google/gemma-4-31b-it:2026-12-10T04:12:35Z",
+   "type": "price-change",
+   "title": "OpenRouter: Gemma 4 31B price changed",
+   "title_zh": "OpenRouter：Gemma 4 31B 调价",
+   "summary": "input $0.1 → $0.2, output $0.34 → $0.4, cache read $0.1 → – (per 1M tokens).",
+   "summary_zh": "输入 $0.1 → $0.2，输出 $0.34 → $0.4，缓存读取 $0.1 → –（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-10T04:12:35Z",
+   "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/google/gemma-4-31b-it",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.1,
+     "output": 0.34,
+     "cache_read": 0.1,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.2,
+     "output": 0.4,
+     "cache_read": null,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-10T03:42:40Z",
    "type": "price-change",
