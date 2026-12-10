@@ -1729,6 +1729,42 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:18913d9468",
+   "type": "release-note",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-10T17:06:40Z",
+   "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:19:27Z"
+  },
+  {
+   "id": "news:release-note:8db8b17185",
+   "type": "release-note",
+   "title": "New updates to SynthID Detector",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+   "provider": "google",
+   "published_at": "2026-12-10T17:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:19:20Z"
+  },
+  {
+   "id": "news:release-note:012f07186b",
+   "type": "release-note",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages.",
+   "provider": "google",
+   "published_at": "2026-12-10T17:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:19:20Z"
+  },
+  {
    "id": "news:release-note:287cac2628",
    "type": "release-note",
    "title": "Agent API: browser tool",
@@ -2189,6 +2225,18 @@
     "comments": 37,
     "link": "https://www.bbc.com/news/articles/cmg46px4gee7o"
    }
+  },
+  {
+   "id": "news:release-note:706ac8f07a",
+   "type": "release-note",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations.",
+   "provider": "google",
+   "published_at": "2026-12-09T17:00:00Z",
+   "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:19:20Z"
   },
   {
    "id": "news:release-note:a182a19a19",
@@ -9073,5 +9121,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T17:04:48Z"
+ "updated_at": "2026-12-10T17:19:40Z"
 }
