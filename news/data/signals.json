@@ -1741,6 +1741,23 @@
    "seen_at": "2026-12-10T17:34:34Z"
   },
   {
+   "id": "news:discussion:5618317ecc",
+   "type": "discussion",
+   "title": "Gemini Transcribe 1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T17:17:34Z",
+   "source_url": "https://news.ycombinator.com/item?id=50841026",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T17:49:21Z",
+   "metrics": {
+    "points": 63,
+    "comments": 6,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   }
+  },
+  {
    "id": "news:release-note:18913d9468",
    "type": "release-note",
    "title": "Accurate, robust transcription for real-world audio",
@@ -1751,6 +1768,23 @@
    "source": "deepmind-blog",
    "class": "official",
    "seen_at": "2026-12-10T17:19:27Z"
+  },
+  {
+   "id": "news:discussion:39f4a8c97e",
+   "type": "discussion",
+   "title": "What 490k people told Anthropic they want from AI",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T17:04:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50840859",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T17:49:21Z",
+   "metrics": {
+    "points": 62,
+    "comments": 59,
+    "link": "https://institute.anthropic.com/your-thoughts-on-ai/"
+   }
   },
   {
    "id": "news:release-note:8db8b17185",
@@ -9133,5 +9167,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T17:34:41Z"
+ "updated_at": "2026-12-10T17:49:41Z"
 }
