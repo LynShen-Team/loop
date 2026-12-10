@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:e200b8bf17",
+   "type": "article",
+   "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+   "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。",
+   "provider": null,
+   "published_at": "2026-12-10T00:15:46Z",
+   "source_url": "https://sspai.com/post/120288",
+   "source": "sspai",
+   "class": "media",
+   "seen_at": "2026-12-10T01:19:38Z"
+  },
+  {
    "id": "news:article:4468c4ceaf",
    "type": "article",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -2087,6 +2099,18 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-09T19:34:33Z"
+  },
+  {
+   "id": "news:sdk-release:82073ab58e",
+   "type": "sdk-release",
+   "title": "0.175.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-09T01:56:07Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-10T01:19:29Z"
   },
   {
    "id": "news:discussion:d8466c7d86",
@@ -8771,5 +8795,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T01:04:42Z"
+ "updated_at": "2026-12-10T01:19:42Z"
 }
