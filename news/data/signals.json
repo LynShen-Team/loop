@@ -1729,6 +1729,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:71fb870f24",
+   "type": "discussion",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T08:34:00Z",
+   "source_url": "https://news.ycombinator.com/item?id=50835309",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T12:34:24Z",
+   "metrics": {
+    "points": 60,
+    "comments": 20,
+    "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+   }
+  },
+  {
    "id": "news:article:b2a553ab8d",
    "type": "article",
    "title": "Quoting Claude Model 4",
@@ -8888,5 +8905,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T12:19:49Z"
+ "updated_at": "2026-12-10T12:34:41Z"
 }
