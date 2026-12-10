@@ -1729,6 +1729,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f5fb066baf",
+   "type": "discussion",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T19:11:45Z",
+   "source_url": "https://news.ycombinator.com/item?id=50842707",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T19:34:21Z",
+   "metrics": {
+    "points": 60,
+    "comments": 16,
+    "link": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+   }
+  },
+  {
    "id": "news:article:38b8ae643f",
    "type": "article",
    "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -9179,5 +9196,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T19:19:38Z"
+ "updated_at": "2026-12-10T19:34:39Z"
 }
