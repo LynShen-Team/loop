@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:f9e3a43381",
+   "type": "release-note",
+   "title": "Spot now available on 8 more models and on US-only Serverless",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-10T06:49:32Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-10T06:49:33Z"
+  },
+  {
    "id": "news:article:e200b8bf17",
    "type": "article",
    "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
@@ -2004,6 +2016,45 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-09T16:19:17Z"
+  },
+  {
+   "id": "news:release-note:921df215db",
+   "type": "release-note",
+   "title": "We’ve added permission policies to custom tools in Claude Managed Agents.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-10T06:49:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:cec6a64a7a",
+   "type": "release-note",
+   "title": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-10T06:49:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a25cd9e549",
+   "type": "release-note",
+   "title": "We’ve launched async tools on the Messages API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-10T06:49:26Z",
+   "date_only": true
   },
   {
    "id": "news:article:ce718677a7",
@@ -4498,6 +4549,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-04T06:19:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:24f0b3c2a6",
+   "type": "release-note",
+   "title": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-03T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-10T06:49:26Z",
    "date_only": true
   },
   {
@@ -8812,5 +8876,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T06:34:38Z"
+ "updated_at": "2026-12-10T06:49:39Z"
 }
