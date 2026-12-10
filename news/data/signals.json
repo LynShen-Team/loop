@@ -1729,6 +1729,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:742f134de0",
+   "type": "discussion",
+   "title": "Qwen-SVG",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T12:50:21Z",
+   "source_url": "https://news.ycombinator.com/item?id=50837516",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T13:34:23Z",
+   "metrics": {
+    "points": 73,
+    "comments": 13,
+    "link": "https://github.com/QwenLM/Qwen-SVG"
+   }
+  },
+  {
    "id": "news:discussion:71fb870f24",
    "type": "discussion",
    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
@@ -8905,5 +8922,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T13:23:50Z"
+ "updated_at": "2026-12-10T13:34:42Z"
 }
