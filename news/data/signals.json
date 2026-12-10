@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:697feb9d4c",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.4",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T21:01:42Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-10T21:04:30Z"
+  },
+  {
    "id": "news:article:fcae9535fa",
    "type": "article",
    "title": "Google’s new Gemini transcription models are built right into the app",
@@ -1755,6 +1767,23 @@
     "points": 60,
     "comments": 16,
     "link": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+   }
+  },
+  {
+   "id": "news:discussion:6552d3a6bb",
+   "type": "discussion",
+   "title": "Claude likes to silently change your contracts",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T18:55:46Z",
+   "source_url": "https://news.ycombinator.com/item?id=50842439",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T21:04:20Z",
+   "metrics": {
+    "points": 63,
+    "comments": 12,
+    "link": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
    }
   },
   {
@@ -1992,6 +2021,18 @@
    }
   },
   {
+   "id": "news:release-note:dafe551779",
+   "type": "release-note",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "provider": "openai",
+   "published_at": "2026-12-10T12:00:00Z",
+   "source_url": "https://openai.com/policies/au-privacy-information",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-10T21:04:17Z"
+  },
+  {
    "id": "news:discussion:f7bd564bbc",
    "type": "discussion",
    "title": "我这 token 用量什么水平，",
@@ -2023,6 +2064,18 @@
     "comments": 20,
     "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
    }
+  },
+  {
+   "id": "news:release-note:1d16278083",
+   "type": "release-note",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+   "provider": "openai",
+   "published_at": "2026-12-10T08:00:00Z",
+   "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-10T21:04:17Z"
   },
   {
    "id": "news:article:b2a553ab8d",
@@ -4172,6 +4225,18 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-07T02:19:37Z"
+  },
+  {
+   "id": "news:sdk-release:3243bd682e",
+   "type": "sdk-release",
+   "title": "langchain-anthropic==1.9.0",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-04T21:15:19Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-10T21:04:30Z"
   },
   {
    "id": "news:article:54b676983a",
@@ -9208,5 +9273,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T20:49:53Z"
+ "updated_at": "2026-12-10T21:04:56Z"
 }
