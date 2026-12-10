@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:9d16164b7c",
+   "type": "release-note",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "provider": "google",
+   "published_at": "2026-12-10T13:59:25Z",
+   "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-10T14:04:26Z"
+  },
+  {
    "id": "news:discussion:742f134de0",
    "type": "discussion",
    "title": "Qwen-SVG",
@@ -8922,5 +8934,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T13:49:53Z"
+ "updated_at": "2026-12-10T14:04:37Z"
 }
