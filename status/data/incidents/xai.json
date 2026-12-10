@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "ps_ff669d22e205588a",
+      "title": "Elevated error rates affecting Grok Bot",
+      "url": "https://status.x.ai/grok-bot/ps_ff669d22e205588a",
+      "started_at": "2026-12-10T12:54:30Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "disruption",
+      "components": [
+        "Grok Bot"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "ps_45bb55f3127cb516",
       "title": "Bugbot reviews delayed or not completing",
       "url": "https://status.x.ai/review-agents/ps_45bb55f3127cb516",
