@@ -992,13 +992,13 @@
       "label": null,
       "state": "deprecated",
       "announced": null,
-      "shutdown": "2026-12-03",
-      "precision": "exact",
+      "shutdown": "2026-12-10",
+      "precision": "earliest",
       "replacement": [
         "gemini-omni-1.2-flash"
       ],
       "replacement_text": null,
-      "note": "Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash",
+      "note": "gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.",
       "source": "https://ai.google.dev/gemini-api/docs/deprecations",
       "first_seen": "2026-12-01"
     },

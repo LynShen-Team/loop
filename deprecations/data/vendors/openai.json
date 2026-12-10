@@ -6,8 +6,8 @@
     "page": "https://developers.openai.com/api/docs/deprecations"
   },
   "http": {
-    "etag": "W/\"c032c2950c62d349bf35766a8f875391\"",
-    "last_modified": "Tue, 01 Dec 2026 23:29:59 GMT"
+    "etag": "W/\"3cfe5ea74e19d40f6df89db178cf6123\"",
+    "last_modified": "Thu, 10 Dec 2026 22:29:55 GMT"
   },
   "checked_at": "2026-12-10",
   "records": [
@@ -659,10 +659,10 @@
       "first_seen": "2026-12-01"
     },
     {
-      "key": "self-serve-fine-tuning-job-creation",
+      "key": "self-serve-fine-tuning-api-and-dashboard",
       "kind": "feature",
       "models": [],
-      "label": "Self-serve fine-tuning job creation",
+      "label": "Self-serve fine-tuning API and dashboard",
       "state": "restricted",
       "announced": "2026-05-07",
       "shutdown": "2026-12-15",
@@ -671,7 +671,7 @@
       "replacement_text": "See the fine-tuning timeline.",
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-10"
     },
     {
       "key": "gpt-5-2-gpt-5-4-and-gpt-5-4-mini-with-eu-data-residency-and-",
