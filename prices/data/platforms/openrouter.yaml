@@ -724,8 +724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.745334
-        output: 1.5075
+        input: 0.73529
+        output: 1.5228
         cache_read: 0.21
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -1802,7 +1802,6 @@ models:
         currency: USD
         input: 1
         output: 4
-        cache_read: 0.25
         note: Batch variant openai/gpt-4.1:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4.1
@@ -1827,7 +1826,6 @@ models:
         currency: USD
         input: 0.2
         output: 0.8
-        cache_read: 0.05
         note: Batch variant openai/gpt-4.1-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4.1-mini
@@ -1852,7 +1850,6 @@ models:
         currency: USD
         input: 1.25
         output: 5
-        cache_read: 0.625
         note: Batch variant openai/gpt-4o:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o
@@ -1915,7 +1912,6 @@ models:
         currency: USD
         input: 0.075
         output: 0.3
-        cache_read: 0.0375
         note: Batch variant openai/gpt-4o-mini:batch.
     sources:
       pricing: https://openrouter.ai/openai/gpt-4o-mini
@@ -2402,6 +2398,7 @@ models:
         currency: USD
         input: 0.1
         output: 0.6
+        cache_write: 0.125
         cache_read: 0.01
         when:
           input_tokens_lte: 272000
@@ -2410,6 +2407,7 @@ models:
         currency: USD
         input: 0.2
         output: 0.9
+        cache_write: 0.25
         cache_read: 0.02
         when:
           input_tokens_gt: 272000
@@ -2494,6 +2492,7 @@ models:
         currency: USD
         input: 1
         output: 6
+        cache_write: 1.25
         cache_read: 0.1
         when:
           input_tokens_lte: 272000
@@ -2502,6 +2501,7 @@ models:
         currency: USD
         input: 2
         output: 9
+        cache_write: 2.5
         cache_read: 0.2
         when:
           input_tokens_gt: 272000
@@ -2924,7 +2924,6 @@ models:
         currency: USD
         input: 1
         output: 4
-        cache_read: 0.25
         note: Batch variant openai/o3:batch.
     sources:
       pricing: https://openrouter.ai/openai/o3
