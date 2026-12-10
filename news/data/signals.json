@@ -1753,6 +1753,45 @@
    "seen_at": "2026-12-10T16:04:27Z"
   },
   {
+   "id": "news:release-note:6132baba0b",
+   "type": "release-note",
+   "title": "Gemini Transcribe 1 (gemini-transcribe-1)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:04:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:59f07d8075",
+   "type": "release-note",
+   "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:04:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:3b77f50404",
+   "type": "release-note",
+   "title": "Gemini Omni 1.1 Flash deprecation",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-10T17:04:19Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:2c2198104b",
    "type": "release-note",
    "title": "Investing in San Francisco",
@@ -9034,5 +9073,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T16:49:40Z"
+ "updated_at": "2026-12-10T17:04:48Z"
 }
