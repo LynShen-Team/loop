@@ -1789,6 +1789,23 @@
    "seen_at": "2026-12-09T22:34:24Z"
   },
   {
+   "id": "news:discussion:b1b3980d18",
+   "type": "discussion",
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-09T21:50:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=50829443",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-10T03:04:22Z",
+   "metrics": {
+    "points": 66,
+    "comments": 44,
+    "link": "https://claude.com/resources/articles/explore-artifacts"
+   }
+  },
+  {
    "id": "news:discussion:86272c8312",
    "type": "discussion",
    "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
@@ -8795,5 +8812,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T02:49:41Z"
+ "updated_at": "2026-12-10T03:04:40Z"
 }
