@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:7786d2bdaf",
+   "type": "release-note",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
+   "provider": "openai",
+   "published_at": "2026-12-10T14:00:00Z",
+   "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-10T14:34:19Z"
+  },
+  {
    "id": "news:release-note:9d16164b7c",
    "type": "release-note",
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -8934,5 +8946,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T14:19:45Z"
+ "updated_at": "2026-12-10T14:34:40Z"
 }
