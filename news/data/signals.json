@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:b2a553ab8d",
+   "type": "article",
+   "title": "Quoting Claude Model 4",
+   "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can s…",
+   "provider": null,
+   "published_at": "2026-12-10T07:35:15Z",
+   "source_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-10T07:49:37Z"
+  },
+  {
    "id": "news:release-note:f9e3a43381",
    "type": "release-note",
    "title": "Spot now available on 8 more models and on US-only Serverless",
@@ -8876,5 +8888,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T07:34:41Z"
+ "updated_at": "2026-12-10T07:49:44Z"
 }
