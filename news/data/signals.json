@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:b43a4b9431",
+   "type": "article",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "provider": null,
+   "published_at": "2026-12-10T17:25:57Z",
+   "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-10T17:34:34Z"
+  },
+  {
    "id": "news:release-note:18913d9468",
    "type": "release-note",
    "title": "Accurate, robust transcription for real-world audio",
@@ -9121,5 +9133,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T17:19:40Z"
+ "updated_at": "2026-12-10T17:34:41Z"
 }
