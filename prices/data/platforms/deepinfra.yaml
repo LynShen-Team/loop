@@ -727,7 +727,7 @@ models:
     sources:
       pricing: https://deepinfra.com/inclusionAI/Ling-3.2-flash
     verified: 2026-12-10
-    notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
 
   - id: microsoft/phi-4
     name: phi-4
@@ -881,7 +881,7 @@ models:
     sources:
       pricing: https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Lightning
     verified: 2026-12-10
-    notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
 
   - id: nvidia/NVIDIA-Nemotron-3.5-Super-VL
     name: NVIDIA-Nemotron-3.5-Super-VL
