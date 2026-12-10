@@ -7,14 +7,14 @@
   "incidents": [
     {
       "id": "c98f0978-bea6-4f0a-8916-d98c859c0d77",
-      "title": "Increased latency on OCR",
+      "title": "Latency regression resolved",
       "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77",
       "started_at": "2026-12-09T19:45:15Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-10T16:54:17Z",
       "severity": "minor",
       "severity_raw": "minor",
       "components": [],
-      "updated_at": "2026-12-10T16:31:12Z"
+      "updated_at": "2026-12-10T16:54:17Z"
     },
     {
       "id": "2e92be1b-4f29-4c2c-a21b-b8a33871006e",
