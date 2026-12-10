@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:4468c4ceaf",
+   "type": "article",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-ser…",
+   "provider": null,
+   "published_at": "2026-12-09T23:56:27Z",
+   "source_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-10T00:49:40Z"
+  },
+  {
    "id": "news:article:91a0a6c896",
    "type": "article",
    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -8759,5 +8771,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T00:34:40Z"
+ "updated_at": "2026-12-10T00:49:49Z"
 }
