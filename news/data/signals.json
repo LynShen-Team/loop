@@ -1729,6 +1729,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:0f64be17f6",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.68",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T21:55:14Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.68",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-10T22:04:29Z"
+  },
+  {
+   "id": "news:sdk-release:6c6853aaac",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@5.0.61",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T21:55:12Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.61",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-10T22:04:29Z"
+  },
+  {
    "id": "news:sdk-release:697feb9d4c",
    "type": "sdk-release",
    "title": "langchain-core==1.9.4",
@@ -2076,6 +2100,18 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-10T21:04:17Z"
+  },
+  {
+   "id": "news:release-note:c7883faa3e",
+   "type": "release-note",
+   "title": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+   "summary": "Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way c…",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-10T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-10T22:04:26Z"
   },
   {
    "id": "news:article:b2a553ab8d",
@@ -9273,5 +9309,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T21:49:40Z"
+ "updated_at": "2026-12-10T22:04:37Z"
 }
