@@ -1729,6 +1729,30 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:2c2198104b",
+   "type": "release-note",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+   "provider": "openai",
+   "published_at": "2026-12-10T15:00:00Z",
+   "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-10T15:19:19Z"
+  },
+  {
+   "id": "news:article:0f322bfec2",
+   "type": "article",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT…",
+   "provider": null,
+   "published_at": "2026-12-10T15:00:00Z",
+   "source_url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-10T15:19:32Z"
+  },
+  {
    "id": "news:article:3e6794d0b3",
    "type": "article",
    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -8958,5 +8982,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T15:04:38Z"
+ "updated_at": "2026-12-10T15:19:41Z"
 }
