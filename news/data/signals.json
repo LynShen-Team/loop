@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:8b03782b38",
+   "type": "article",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major…",
+   "provider": null,
+   "published_at": "2026-12-10T21:59:56Z",
+   "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-10T23:49:30Z"
+  },
+  {
    "id": "news:sdk-release:0f64be17f6",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.68",
@@ -9309,5 +9321,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-10T23:34:38Z"
+ "updated_at": "2026-12-10T23:49:38Z"
 }
