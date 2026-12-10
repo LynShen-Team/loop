@@ -6,6 +6,17 @@
   },
   "incidents": [
     {
+      "id": "c98f0978-bea6-4f0a-8916-d98c859c0d77",
+      "title": "Increased network latency on models",
+      "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77",
+      "started_at": "2026-12-09T19:45:15Z",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_raw": "minor",
+      "components": [],
+      "updated_at": "2026-12-10T15:23:00Z"
+    },
+    {
       "id": "2e92be1b-4f29-4c2c-a21b-b8a33871006e",
       "title": "ML4 occasional unexpected output in Vibe Work",
       "url": "https://status.mistral.ai/incidents/2e92be1b-4f29-4c2c-a21b-b8a33871006e",
