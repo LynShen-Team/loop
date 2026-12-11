@@ -1,10 +1,115 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-11T18:42:38Z",
+ "generated_at": "2026-12-11T19:12:51Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T19:12:51Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.60347 → $0.59333 (per 1M tokens).",
+   "summary_zh": "输入 $0.60347 → $0.59333（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T19:12:51Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.60347,
+     "output": 1.5228,
+     "cache_read": 0.22,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.59333,
+     "output": 1.5228,
+     "cache_read": 0.22,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/google/gemma-4-26b-a4b-it:2026-12-11T19:12:51Z",
+   "type": "price-change",
+   "title": "OpenRouter: Gemma 4 26B A4B price changed",
+   "title_zh": "OpenRouter：Gemma 4 26B A4B 调价",
+   "summary": "input $0.09 → $0.0675, output $0.27 → $0.2025, cache read $0.045 → $0.03375 (per 1M tokens).",
+   "summary_zh": "输入 $0.09 → $0.0675，输出 $0.27 → $0.2025，缓存读取 $0.045 → $0.03375（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T19:12:51Z",
+   "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/google/gemma-4-26b-a4b-it",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.09,
+     "output": 0.27,
+     "cache_read": 0.045,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0675,
+     "output": 0.2025,
+     "cache_read": 0.03375,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/nvidia/nemotron-3.5-lightning:2026-12-11T19:12:51Z",
+   "type": "price-change",
+   "title": "OpenRouter: Nemotron 3.5 Lightning price changed",
+   "title_zh": "OpenRouter：Nemotron 3.5 Lightning 调价",
+   "summary": "input $0.025 → $0.05, output $0.1 → $0.16, cache read $0.005 → $0.01 (per 1M tokens).",
+   "summary_zh": "输入 $0.025 → $0.05，输出 $0.1 → $0.16，缓存读取 $0.005 → $0.01（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T19:12:51Z",
+   "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/nvidia/nemotron-3.5-lightning",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.025,
+     "output": 0.1,
+     "cache_read": 0.005,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.16,
+     "cache_read": 0.01,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T18:42:38Z",
    "type": "price-change",
