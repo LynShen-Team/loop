@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:google/gemini4cachingpricingchanges",
+   "canon": "gemini4cachingpricingchanges",
+   "name": "gemini-4-caching-pricing-changes",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-11T13:34:15Z",
+   "confirmed_at": "2026-12-11T13:34:15Z",
+   "sources": [
+    {
+     "source": "google-gemini-changelog",
+     "class": "official",
+     "url": "https://aistudio.google.com/docs/changelog.md.txt",
+     "seen_at": "2026-12-11T13:34:15Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:mistral/codestral2405",
    "canon": "codestral2405",
    "name": "codestral-24-05",
@@ -1728,6 +1745,19 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:release-note:3705ace80d",
+   "type": "release-note",
+   "title": "January 12, 2027): Starting January 12, 2027, cache writes on all Gemini",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-11T13:34:16Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-11T13:34:16Z",
+   "date_only": true
+  },
   {
    "id": "news:discussion:2ca69bb70c",
    "type": "discussion",
@@ -9568,5 +9598,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T13:19:44Z"
+ "updated_at": "2026-12-11T13:34:38Z"
 }
