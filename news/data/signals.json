@@ -1746,6 +1746,23 @@
    }
   },
   {
+   "id": "news:discussion:67dad4b2cd",
+   "type": "discussion",
+   "title": "Anthropic claims that their internal model can improve itself",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T09:13:04Z",
+   "source_url": "https://news.ycombinator.com/item?id=50850547",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T13:19:27Z",
+   "metrics": {
+    "points": 60,
+    "comments": 35,
+    "link": "https://www.anthropic.com/news/risk-report-updates"
+   }
+  },
+  {
    "id": "news:release-note:3aaf035a3b",
    "type": "release-note",
    "title": "MiniMax-Internal-Model",
@@ -9551,5 +9568,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T13:04:36Z"
+ "updated_at": "2026-12-11T13:19:44Z"
 }
