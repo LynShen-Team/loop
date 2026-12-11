@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.32969
+        input: 0.338174
         output: 1.5227
         cache_read: 0.24
     sources:
@@ -3188,9 +3188,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.12
-        output: 0.9
-        cache_read: 0.108
+        input: 0.116
+        output: 0.867
+        cache_read: 0.104
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-11
@@ -4011,9 +4011,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 1.4
-        output: 4.4
-        cache_read: 0.26
+        input: 0.9394
+        output: 2.9524
+        cache_read: 0.17446
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.1
     verified: 2026-12-11
