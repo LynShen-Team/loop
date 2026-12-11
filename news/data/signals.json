@@ -1745,6 +1745,23 @@
    }
   },
   {
+   "id": "news:discussion:5fdb474e61",
+   "type": "discussion",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T01:58:35Z",
+   "source_url": "https://news.ycombinator.com/item?id=50847550",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T06:04:22Z",
+   "metrics": {
+    "points": 62,
+    "comments": 53,
+    "link": "https://twitter.com/echinaceous/status/2130878499208724658"
+   }
+  },
+  {
    "id": "news:sdk-release:9ccd55e253",
    "type": "sdk-release",
    "title": "v0.40.22",
@@ -9389,5 +9406,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T05:49:40Z"
+ "updated_at": "2026-12-11T06:04:41Z"
 }
