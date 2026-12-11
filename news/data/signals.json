@@ -1809,6 +1809,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:96577c6baa",
+   "type": "release-note",
+   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+   "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers.",
+   "provider": "nvidia",
+   "published_at": "2026-12-11T22:35:56Z",
+   "source_url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+   "source": "nvidia-dev-blog",
+   "class": "official",
+   "seen_at": "2026-12-11T22:49:27Z"
+  },
+  {
    "id": "news:release-note:d1c5238083",
    "type": "release-note",
    "title": "GPT-6.3 Astra on the Agent API and Orchestrator API",
@@ -9867,5 +9879,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T22:34:35Z"
+ "updated_at": "2026-12-11T22:49:57Z"
 }
