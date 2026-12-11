@@ -724,8 +724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.70487
-        output: 1.531
+        input: 0.68459
+        output: 1.551
         cache_read: 0.21
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -1273,7 +1273,7 @@ models:
     name: Ling 3.2 Flash
     canonical: ant/Ling-3.2-flash
     status: active
-    context_window: 1048576
+    context_window: 262144
     max_output: 235929
     modalities:
       input: [text, image]
