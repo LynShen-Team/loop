@@ -1809,6 +1809,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:79372ca504",
+   "type": "sdk-release",
+   "title": "langchain-fireworks==1.8.1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T23:18:19Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T23:19:29Z"
+  },
+  {
    "id": "news:release-note:96577c6baa",
    "type": "release-note",
    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
@@ -1834,6 +1846,23 @@
    "metrics": {
     "points": 85,
     "comments": 30,
+    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+   }
+  },
+  {
+   "id": "news:discussion:b0cc994f53",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T21:12:51Z",
+   "source_url": "https://news.ycombinator.com/item?id=50859326",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T23:19:20Z",
+   "metrics": {
+    "points": 106,
+    "comments": 38,
     "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
    }
   },
@@ -2008,6 +2037,18 @@
    "source": "transformers-releases",
    "class": "official",
    "seen_at": "2026-12-11T15:34:37Z"
+  },
+  {
+   "id": "news:sdk-release:64dc15b7e7",
+   "type": "sdk-release",
+   "title": "langchain-mistralai==1.2.1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T15:17:22Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T23:19:29Z"
   },
   {
    "id": "news:release-note:15e3ec84fb",
@@ -9908,5 +9949,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T23:04:40Z"
+ "updated_at": "2026-12-11T23:19:36Z"
 }
