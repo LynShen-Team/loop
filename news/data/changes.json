@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-11T13:12:36Z",
+ "generated_at": "2026-12-11T13:42:37Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T13:42:37Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.75557 → $0.74543, output $1.5793 → $1.5087 (per 1M tokens).",
+   "summary_zh": "输入 $0.75557 → $0.74543，输出 $1.5793 → $1.5087（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:42:37Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.75557,
+     "output": 1.5793,
+     "cache_read": 0.21,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.74543,
+     "output": 1.5087,
+     "cache_read": 0.21,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/openai/gpt-oss-20b:2026-12-11T13:42:37Z",
+   "type": "price-change",
+   "title": "OpenRouter: gpt-oss-20b price changed",
+   "title_zh": "OpenRouter：gpt-oss-20b 调价",
+   "summary": "input $0.018 → $0.03, output $0.09 → $0.13, cache read $0.009 → $0.03 (per 1M tokens).",
+   "summary_zh": "输入 $0.018 → $0.03，输出 $0.09 → $0.13，缓存读取 $0.009 → $0.03（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:42:37Z",
+   "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-oss-20b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.018,
+     "output": 0.09,
+     "cache_read": 0.009,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.03,
+     "output": 0.13,
+     "cache_read": 0.03,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T13:12:36Z",
    "type": "price-change",
