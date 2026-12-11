@@ -1758,6 +1758,22 @@
    }
   },
   {
+   "id": "news:discussion:1d9e6622b5",
+   "type": "discussion",
+   "title": "你的 Gemini 订阅从 Pro 升级到 Ultra 了吗",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T03:30:09Z",
+   "source_url": "https://www.v2ex.com/t/1263845",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-11T08:34:25Z",
+   "metrics": {
+    "replies": 20,
+    "node": "gemini"
+   }
+  },
+  {
    "id": "news:discussion:5fdb474e61",
    "type": "discussion",
    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
@@ -9501,5 +9517,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T08:23:32Z"
+ "updated_at": "2026-12-11T08:34:37Z"
 }
