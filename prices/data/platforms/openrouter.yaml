@@ -724,9 +724,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.64403
-        output: 1.5722
-        cache_read: 0.21
+        input: 0.62375
+        output: 1.5016
+        cache_read: 0.22
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
     verified: 2026-12-11
@@ -756,23 +756,15 @@ models:
     canonical: deepseek/deepseek-flash
     status: active
     context_window: 1048576
-    max_output: 393216
+    max_output: 943718
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.09
-        output: 0.36
-        cache_read: 0.0018
-        when:
-          time: UTC 14:00-24:00
-      - currency: USD
-        input: 0.18
-        output: 0.72
-        cache_read: 0.0036
-        when:
-          time: UTC 00:00-14:00
+        input: 0.05
+        output: 0.48
+        cache_read: 0.018
       - tier: batch
         currency: USD
         input: 0.05
@@ -782,7 +774,7 @@ models:
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4.1-flash
     verified: 2026-12-11
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4.1-flash-1017
     name: DeepSeek V4.1 Flash 1017
