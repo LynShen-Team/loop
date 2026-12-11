@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "ps_3e32036412245933",
+      "title": "Grok Bot computer tool errors and delays",
+      "url": "https://status.x.ai/grok-bot-computer/ps_3e32036412245933",
+      "started_at": "2026-12-11T16:28:06Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "disruption",
+      "components": [
+        "Grok Bot: Bot computer"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "ps_ff669d22e205588a",
       "title": "Elevated error rates affecting Grok Bot",
       "url": "https://status.x.ai/grok-bot/ps_ff669d22e205588a",
