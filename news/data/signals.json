@@ -1746,6 +1746,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:b55b617af9",
+   "type": "sdk-release",
+   "title": "v5.27.1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T15:34:15Z",
+   "source_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+   "source": "transformers-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T15:34:37Z"
+  },
+  {
    "id": "news:release-note:15e3ec84fb",
    "type": "release-note",
    "title": "Easing power grid congestion",
@@ -9622,5 +9634,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T15:19:48Z"
+ "updated_at": "2026-12-11T15:34:39Z"
 }
