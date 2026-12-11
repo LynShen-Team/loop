@@ -1,10 +1,201 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-11T12:42:40Z",
+ "generated_at": "2026-12-11T13:12:36Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T13:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.77585 → $0.75557, cache read $0.2 → $0.21 (per 1M tokens).",
+   "summary_zh": "输入 $0.77585 → $0.75557，缓存读取 $0.2 → $0.21（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.77585,
+     "output": 1.5793,
+     "cache_read": 0.2,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.75557,
+     "output": 1.5793,
+     "cache_read": 0.21,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/openai/gpt-5-mini:2026-12-11T13:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: GPT-5 Mini price changed",
+   "title_zh": "OpenRouter：GPT-5 Mini 调价",
+   "summary": "cache read $0.025 → $0.03 (per 1M tokens).",
+   "summary_zh": "缓存读取 $0.025 → $0.03（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/openai/gpt-5-mini",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-5-mini",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.25,
+     "output": 2,
+     "cache_read": 0.025,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.25,
+     "output": 2,
+     "cache_read": 0.03,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/openai/gpt-5-nano:2026-12-11T13:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: GPT-5 Nano price changed",
+   "title_zh": "OpenRouter：GPT-5 Nano 调价",
+   "summary": "cache read $0.005 → $0.01 (per 1M tokens).",
+   "summary_zh": "缓存读取 $0.005 → $0.01（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/openai/gpt-5-nano",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-5-nano",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.4,
+     "cache_read": 0.005,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.4,
+     "cache_read": 0.01,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen4-35b-a3b:2026-12-11T13:12:36Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen4 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen4 35B A3B 调价",
+   "summary": "input $0.06 → $0.024, output $0.36 → $0.144, cache read $0.003 → $0.0012 (per 1M tokens).",
+   "summary_zh": "输入 $0.06 → $0.024，输出 $0.36 → $0.144，缓存读取 $0.003 → $0.0012（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen4-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.06,
+     "output": 0.36,
+     "cache_read": 0.003,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.024,
+     "output": 0.144,
+     "cache_read": 0.0012,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/openai/gpt-5-pro:2026-12-11",
+   "type": "removed",
+   "title": "OpenRouter no longer lists GPT-5 Pro",
+   "title_zh": "OpenRouter 下架 GPT-5 Pro",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/openai/gpt-5-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/gpt-5-pro"
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/openai/o3-pro:2026-12-11",
+   "type": "removed",
+   "title": "OpenRouter no longer lists o3 Pro",
+   "title_zh": "OpenRouter 下架 o3 Pro",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/openai/o3-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/o3-pro"
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/openai/o3:2026-12-11",
+   "type": "removed",
+   "title": "OpenRouter no longer lists o3",
+   "title_zh": "OpenRouter 下架 o3",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T13:12:36Z",
+   "source_url": "https://openrouter.ai/openai/o3",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/openai/o3"
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T12:42:40Z",
    "type": "price-change",
