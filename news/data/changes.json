@@ -1,10 +1,115 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-11T01:58:48Z",
+ "generated_at": "2026-12-11T02:12:39Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T02:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.52235 → $0.51221 (per 1M tokens).",
+   "summary_zh": "输入 $0.52235 → $0.51221（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T02:12:39Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.52235,
+     "output": 1.5721,
+     "cache_read": 0.22,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.51221,
+     "output": 1.5721,
+     "cache_read": 0.22,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/nvidia/nemotron-3.5-lightning:2026-12-11T02:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: Nemotron 3.5 Lightning price changed",
+   "title_zh": "OpenRouter：Nemotron 3.5 Lightning 调价",
+   "summary": "input $0.025 → $0.05, output $0.1 → $0.16, cache read $0.005 → $0.01 (per 1M tokens).",
+   "summary_zh": "输入 $0.025 → $0.05，输出 $0.1 → $0.16，缓存读取 $0.005 → $0.01（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T02:12:39Z",
+   "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/nvidia/nemotron-3.5-lightning",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.025,
+     "output": 0.1,
+     "cache_read": 0.005,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.05,
+     "output": 0.16,
+     "cache_read": 0.01,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-11T02:12:39Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.12 → $0.116, output $0.9 → $0.867, cache read $0.108 → $0.104 (per 1M tokens).",
+   "summary_zh": "输入 $0.12 → $0.116，输出 $0.9 → $0.867，缓存读取 $0.108 → $0.104（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T02:12:39Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.9,
+     "cache_read": 0.108,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.116,
+     "output": 0.867,
+     "cache_read": 0.104,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T01:58:48Z",
    "type": "price-change",
