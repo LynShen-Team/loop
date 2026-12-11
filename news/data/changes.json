@@ -1,10 +1,132 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-11T07:42:48Z",
+ "generated_at": "2026-12-11T08:12:41Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-11T08:12:41Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.34997 → $0.32969, output $1.5015 → $1.5227 (per 1M tokens).",
+   "summary_zh": "输入 $0.34997 → $0.32969，输出 $1.5015 → $1.5227（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T08:12:41Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.34997,
+     "output": 1.5015,
+     "cache_read": 0.24,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.32969,
+     "output": 1.5227,
+     "cache_read": 0.24,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4.1-flash:2026-12-11T08:12:41Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4.1 Flash price changed",
+   "title_zh": "OpenRouter：DeepSeek V4.1 Flash 调价",
+   "summary": "input $0.0498 → $0.12, output $0.1992 → $0.48, cache read $0.000996 → $0.0024 (per 1M tokens).",
+   "summary_zh": "输入 $0.0498 → $0.12，输出 $0.1992 → $0.48，缓存读取 $0.000996 → $0.0024（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T08:12:41Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.0498,
+     "output": 0.1992,
+     "cache_read": 0.000996,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.48,
+     "cache_read": 0.0024,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-5.1:2026-12-11T08:12:41Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 5.1 price changed",
+   "title_zh": "OpenRouter：GLM 5.1 调价",
+   "summary": "input $0.9394 → $1.4, output $2.9524 → $4.4, cache read $0.17446 → $0.26 (per 1M tokens).",
+   "summary_zh": "输入 $0.9394 → $1.4，输出 $2.9524 → $4.4，缓存读取 $0.17446 → $0.26（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T08:12:41Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-5.1",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.9394,
+     "output": 2.9524,
+     "cache_read": 0.17446,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 1.4,
+     "output": 4.4,
+     "cache_read": 0.26,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/tencent/hy3:2026-12-11",
+   "type": "removed",
+   "title": "OpenRouter no longer lists Hy3",
+   "title_zh": "OpenRouter 下架 Hy3",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-11T08:12:41Z",
+   "source_url": "https://openrouter.ai/tencent/hy3",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/tencent/hy3"
+   }
+  },
   {
    "id": "prices:platform-listing:deepinfra/Qwen/Qwen4-35B-A3B:2026-12-11",
    "type": "platform-listing",
