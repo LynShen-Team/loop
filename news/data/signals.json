@@ -1729,6 +1729,19 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:3aaf035a3b",
+   "type": "release-note",
+   "title": "MiniMax-Internal-Model",
+   "summary": null,
+   "provider": "minimax",
+   "published_at": "2026-12-11T07:34:18Z",
+   "source_url": "https://platform.minimaxi.com/docs/release-notes/models",
+   "source": "minimax-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T07:34:18Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:1b9e8ebde8",
    "type": "discussion",
    "title": "Anthropic CEO 达里奥表明反对的是 CCP，非中国大陆公民",
@@ -5118,6 +5131,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-10T06:49:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:64f51bab9c",
+   "type": "release-note",
+   "title": "MiniMax M4",
+   "summary": null,
+   "provider": "minimax",
+   "published_at": "2026-12-03T15:59:59Z",
+   "source_url": "https://platform.minimaxi.com/docs/release-notes/models",
+   "source": "minimax-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T07:34:18Z",
    "date_only": true
   },
   {
@@ -9458,5 +9484,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T07:19:39Z"
+ "updated_at": "2026-12-11T07:34:36Z"
 }
