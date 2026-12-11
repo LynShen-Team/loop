@@ -1753,6 +1753,18 @@
    "seen_at": "2026-12-11T01:49:29Z"
   },
   {
+   "id": "news:sdk-release:bacff7b73f",
+   "type": "sdk-release",
+   "title": "v0.40.22: mlx: expire unused disk caches and clarify disk limits (#20323)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-10T23:47:56Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T05:04:35Z"
+  },
+  {
    "id": "news:article:8b03782b38",
    "type": "article",
    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -9361,5 +9373,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T04:49:38Z"
+ "updated_at": "2026-12-11T05:04:39Z"
 }
