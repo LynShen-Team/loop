@@ -1746,6 +1746,30 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:ffc768dd19",
+   "type": "release-note",
+   "title": "Orchestrator API: Google Gemini generateContent format",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-11T19:04:41Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-11T19:04:44Z"
+  },
+  {
+   "id": "news:article:acba07b332",
+   "type": "article",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+   "provider": null,
+   "published_at": "2026-12-11T19:00:00Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-11T19:04:46Z"
+  },
+  {
    "id": "news:discussion:8baa1fd2c1",
    "type": "discussion",
    "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
@@ -9686,5 +9710,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T18:49:54Z"
+ "updated_at": "2026-12-11T19:04:53Z"
 }
