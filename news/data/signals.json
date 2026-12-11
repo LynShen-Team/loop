@@ -2,6 +2,63 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:openai/gpt63",
+   "canon": "gpt63",
+   "name": "GPT-6.3",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-11T18:57:48Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=50857431",
+     "seen_at": "2026-12-11T18:57:48Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:openai/gpt63astra",
+   "canon": "gpt63astra",
+   "name": "gpt-6.3-astra",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-11T13:42:30Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+     "seen_at": "2026-12-11T13:42:30Z"
+    },
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-11T19:19:33Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:openai/gpt63astrabatch",
+   "canon": "gpt63astrabatch",
+   "name": "gpt-6.3-astra:batch",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-11T13:42:30Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch",
+     "seen_at": "2026-12-11T13:42:30Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:google/gemini4cachingpricingchanges",
    "canon": "gemini4cachingpricingchanges",
    "name": "gemini-4-caching-pricing-changes",
@@ -1746,6 +1803,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:8be6932db0",
+   "type": "release-note",
+   "title": "GPT-5 removed from the model lists",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-11T19:19:39Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-11T19:19:41Z"
+  },
+  {
    "id": "news:release-note:ffc768dd19",
    "type": "release-note",
    "title": "Orchestrator API: Google Gemini generateContent format",
@@ -1768,6 +1837,23 @@
    "source": "the-verge-ai",
    "class": "media",
    "seen_at": "2026-12-11T19:04:46Z"
+  },
+  {
+   "id": "news:discussion:c0a99a2772",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T18:57:48Z",
+   "source_url": "https://news.ycombinator.com/item?id=50857431",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T19:19:35Z",
+   "metrics": {
+    "points": 180,
+    "comments": 64,
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   }
   },
   {
    "id": "news:discussion:8baa1fd2c1",
@@ -9710,5 +9796,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T19:04:53Z"
+ "updated_at": "2026-12-11T19:19:55Z"
 }
