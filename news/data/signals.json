@@ -1857,6 +1857,18 @@
    "seen_at": "2026-12-11T19:04:46Z"
   },
   {
+   "id": "news:release-note:08a65255f8",
+   "type": "release-note",
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "provider": "openai",
+   "published_at": "2026-12-11T19:00:00Z",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-11T20:04:22Z"
+  },
+  {
    "id": "news:discussion:c0a99a2772",
    "type": "discussion",
    "title": "GPT-6.3 Astra",
@@ -9826,5 +9838,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T19:49:56Z"
+ "updated_at": "2026-12-11T20:04:43Z"
 }
