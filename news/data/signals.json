@@ -1729,6 +1729,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:2ca69bb70c",
+   "type": "discussion",
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T12:28:05Z",
+   "source_url": "https://news.ycombinator.com/item?id=50852005",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T13:04:19Z",
+   "metrics": {
+    "points": 63,
+    "comments": 11,
+    "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+   }
+  },
+  {
    "id": "news:release-note:3aaf035a3b",
    "type": "release-note",
    "title": "MiniMax-Internal-Model",
@@ -9534,5 +9551,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T12:49:41Z"
+ "updated_at": "2026-12-11T13:04:36Z"
 }
