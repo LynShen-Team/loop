@@ -1729,6 +1729,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:9ccd55e253",
+   "type": "sdk-release",
+   "title": "v0.40.22",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T00:40:13Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T00:49:34Z"
+  },
+  {
    "id": "news:article:8b03782b38",
    "type": "article",
    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -9321,5 +9333,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T00:34:57Z"
+ "updated_at": "2026-12-11T00:49:39Z"
 }
