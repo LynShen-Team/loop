@@ -1729,6 +1729,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:1b9e8ebde8",
+   "type": "discussion",
+   "title": "Anthropic CEO 达里奥表明反对的是 CCP，非中国大陆公民",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T04:19:55Z",
+   "source_url": "https://www.v2ex.com/t/1263859",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-11T05:34:31Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:9ccd55e253",
    "type": "sdk-release",
    "title": "v0.40.22",
@@ -9373,5 +9389,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T05:19:48Z"
+ "updated_at": "2026-12-11T05:34:47Z"
 }
