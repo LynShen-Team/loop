@@ -1746,6 +1746,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:c57e1a160a",
+   "type": "release-note",
+   "title": "GPT-5 mini and GPT-5 nano removed from the Orchestrator API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-11T13:49:27Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-11T13:49:28Z"
+  },
+  {
    "id": "news:release-note:3705ace80d",
    "type": "release-note",
    "title": "January 12, 2027): Starting January 12, 2027, cache writes on all Gemini",
@@ -9598,5 +9610,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T13:34:38Z"
+ "updated_at": "2026-12-11T13:49:38Z"
 }
