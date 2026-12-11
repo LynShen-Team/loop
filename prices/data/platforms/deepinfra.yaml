@@ -249,6 +249,21 @@ models:
     verified: 2026-12-11
     notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
 
+  - id: Qwen/Qwen4-35B-A3B
+    name: Qwen4-35B-A3B
+    canonical: alibaba/qwen4-35b-a3b
+    status: active
+    context_window: 1048576
+    prices:
+      - currency: USD
+        input: 0.06
+        output: 0.36
+        cache_read: 0.003
+    sources:
+      pricing: https://deepinfra.com/Qwen/Qwen4-35B-A3B
+    verified: 2026-12-11
+    notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
+
   - id: Qwen/Qwen4-Max
     name: Qwen4-Max
     canonical: alibaba/qwen4-max
