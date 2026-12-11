@@ -2049,6 +2049,32 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:4824061e7a",
+   "type": "release-note",
+   "title": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-11T07:04:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:289cae9cd6",
+   "type": "release-note",
+   "title": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-11T07:04:25Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:2c2198104b",
    "type": "release-note",
    "title": "Investing in San Francisco",
@@ -9013,6 +9039,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:76456f0412",
+   "type": "release-note",
+   "title": "We’ve raised the maximum request size for the Messages API and the Token Counting API from 32 MB to 128 MB on the first-party Claude API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-28T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-11T07:04:25Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:b1febc9458",
    "type": "discussion",
    "title": "DeepSeek V4.1 Flash 1017 一周跑了 35 万亿 token 登顶 OpenRouter，你们 agent 默认模型换了吗？",
@@ -9052,6 +9091,19 @@
    "source": "google-gemini-changelog",
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0f156aa114",
+   "type": "release-note",
+   "title": "The Claude Tag API is available in beta for Claude Enterprise organizations with the experimental-claude-tag-2026-10-21 beta header.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-23T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-11T07:04:25Z",
    "date_only": true
   },
   {
@@ -9406,5 +9458,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T06:50:03Z"
+ "updated_at": "2026-12-11T07:04:39Z"
 }
