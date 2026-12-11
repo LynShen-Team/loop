@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.60347
+        input: 0.59333
         output: 1.5228
         cache_read: 0.22
     sources:
@@ -1167,9 +1167,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.09
-        output: 0.27
-        cache_read: 0.045
+        input: 0.0675
+        output: 0.2025
+        cache_read: 0.03375
     sources:
       pricing: https://openrouter.ai/google/gemma-4-26b-a4b-it
     verified: 2026-12-11
@@ -1751,15 +1751,15 @@ models:
     canonical: nvidia/nemotron-3.5-lightning
     status: active
     context_window: 1048576
-    max_output: 235929
+    max_output: 943718
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.025
-        output: 0.1
-        cache_read: 0.005
+        input: 0.05
+        output: 0.16
+        cache_read: 0.01
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3.5-lightning
     verified: 2026-12-11
