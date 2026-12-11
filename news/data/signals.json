@@ -1746,6 +1746,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:8baa1fd2c1",
+   "type": "discussion",
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T16:36:22Z",
+   "source_url": "https://news.ycombinator.com/item?id=50855390",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T17:34:30Z",
+   "metrics": {
+    "points": 80,
+    "comments": 45,
+    "link": "https://twitter.com/jcenters/status/2131159012800626885"
+   }
+  },
+  {
    "id": "news:sdk-release:c955943d1d",
    "type": "sdk-release",
    "title": "Patch release v5.27.1",
@@ -9656,5 +9673,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T17:19:41Z"
+ "updated_at": "2026-12-11T17:34:47Z"
 }
