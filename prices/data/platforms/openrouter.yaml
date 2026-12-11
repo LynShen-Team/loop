@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.65417
+        input: 0.64403
         output: 1.5722
         cache_read: 0.21
     sources:
@@ -3290,15 +3290,15 @@ models:
     canonical: alibaba/qwen3.8-27b
     status: active
     context_window: 1024000
-    max_output: 235929
+    max_output: 65536
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.06
-        output: 1.96
-        cache_read: 0.059
+        input: 0.04
+        output: 1.35
+        cache_read: 0.018
       - tier: batch
         currency: USD
         input: 0.16
