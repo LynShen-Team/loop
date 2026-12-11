@@ -1821,6 +1821,23 @@
    "seen_at": "2026-12-11T22:49:27Z"
   },
   {
+   "id": "news:discussion:bf51244c08",
+   "type": "discussion",
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T21:12:51Z",
+   "source_url": "https://news.ycombinator.com/item?id=50859326",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-11T23:04:22Z",
+   "metrics": {
+    "points": 85,
+    "comments": 30,
+    "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+   }
+  },
+  {
    "id": "news:release-note:d1c5238083",
    "type": "release-note",
    "title": "GPT-6.3 Astra on the Agent API and Orchestrator API",
@@ -1908,6 +1925,18 @@
     "comments": 64,
     "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
    }
+  },
+  {
+   "id": "news:release-note:483295dff0",
+   "type": "release-note",
+   "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+   "summary": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-11T18:54:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-11T23:04:28Z"
   },
   {
    "id": "news:discussion:db946a5349",
@@ -9879,5 +9908,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T22:49:57Z"
+ "updated_at": "2026-12-11T23:04:40Z"
 }
