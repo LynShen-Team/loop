@@ -1763,6 +1763,19 @@
    }
   },
   {
+   "id": "news:release-note:1224ea2b1c",
+   "type": "release-note",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+   "provider": "openai",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-11T17:49:22Z",
+   "date_only": true
+  },
+  {
    "id": "news:sdk-release:c955943d1d",
    "type": "sdk-release",
    "title": "Patch release v5.27.1",
@@ -9673,5 +9686,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T17:34:47Z"
+ "updated_at": "2026-12-11T17:49:46Z"
 }
