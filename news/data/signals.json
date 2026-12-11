@@ -1746,6 +1746,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:15e3ec84fb",
+   "type": "release-note",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "provider": "google",
+   "published_at": "2026-12-11T14:59:34Z",
+   "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-11T15:04:27Z"
+  },
+  {
    "id": "news:release-note:c57e1a160a",
    "type": "release-note",
    "title": "GPT-5 mini and GPT-5 nano removed from the Orchestrator API",
@@ -9610,5 +9622,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T14:49:49Z"
+ "updated_at": "2026-12-11T15:04:35Z"
 }
