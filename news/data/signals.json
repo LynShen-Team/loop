@@ -1741,6 +1741,18 @@
    "seen_at": "2026-12-11T00:49:34Z"
   },
   {
+   "id": "news:sdk-release:1c45320674",
+   "type": "sdk-release",
+   "title": "0.177.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T00:33:58Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-11T01:49:29Z"
+  },
+  {
    "id": "news:article:8b03782b38",
    "type": "article",
    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -9333,5 +9345,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-11T01:34:42Z"
+ "updated_at": "2026-12-11T01:49:49Z"
 }
