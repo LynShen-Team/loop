@@ -1815,6 +1815,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:d95bfd4999",
+   "type": "article",
+   "title": "Qwen-SVG离大谱，连声音都能Coding了",
+   "summary": "纯代码Coding出有声视频",
+   "provider": null,
+   "published_at": "2026-12-12T06:51:10Z",
+   "source_url": "https://www.qbitai.com/2026/12/516721.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-12T10:19:33Z"
+  },
+  {
    "id": "news:article:c4828fbb6e",
    "type": "article",
    "title": "2026 全球主流 AI 大模型实测盘点",
@@ -1841,6 +1853,18 @@
     "replies": 22,
     "node": "openai"
    }
+  },
+  {
+   "id": "news:article:c1b8a3c773",
+   "type": "article",
+   "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+   "summary": "机器人必须及时应对变化",
+   "provider": null,
+   "published_at": "2026-12-12T04:21:43Z",
+   "source_url": "https://www.qbitai.com/2026/12/516713.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-12T10:19:33Z"
   },
   {
    "id": "news:sdk-release:6ba382ffcf",
@@ -10148,5 +10172,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T10:04:40Z"
+ "updated_at": "2026-12-12T10:19:38Z"
 }
