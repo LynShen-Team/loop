@@ -2084,6 +2084,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:42d087468d",
+   "type": "release-note",
+   "title": "The Compliance API can delete projects in the new projects experience and their files.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-12T07:19:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:sdk-release:a8ce2ef9cc",
    "type": "sdk-release",
    "title": "v0.40.22",
@@ -9705,6 +9718,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:d04a9414c5",
+   "type": "release-note",
+   "title": "We’ve launched Claude Models on Google Cloud (Anthropic managed), the Claude API operated by Anthropic and reached through your Google Clou…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-12T07:19:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:fd1c921c55",
+   "type": "release-note",
+   "title": "Fast mode is available for Claude Opus 5.5 on Claude Models on Google Cloud (Anthropic managed).",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-12T07:19:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:56abf747dc",
+   "type": "release-note",
+   "title": "We’ve released API version 2026-10-21.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-12T07:19:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:d6fa79b2e3",
    "type": "release-note",
    "title": "MiniMax M3.1 Flash",
@@ -10030,5 +10082,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T07:04:34Z"
+ "updated_at": "2026-12-12T07:19:34Z"
 }
