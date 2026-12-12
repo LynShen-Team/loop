@@ -1866,6 +1866,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:8c1aab9e06",
+   "type": "article",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "provider": null,
+   "published_at": "2026-12-12T17:27:55Z",
+   "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-12T17:34:26Z"
+  },
+  {
+   "id": "news:article:bcdfe34ac9",
+   "type": "article",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+   "provider": null,
+   "published_at": "2026-12-12T17:24:57Z",
+   "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-12T17:34:26Z"
+  },
+  {
    "id": "news:article:d95bfd4999",
    "type": "article",
    "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -10235,5 +10259,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T17:19:37Z"
+ "updated_at": "2026-12-12T17:34:34Z"
 }
