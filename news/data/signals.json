@@ -1809,6 +1809,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:6c67026435",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.69",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T03:01:32Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-12T03:04:31Z"
+  },
+  {
+   "id": "news:sdk-release:09a9b8c599",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@5.0.62",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T03:01:29Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.62",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-12T03:04:31Z"
+  },
+  {
    "id": "news:sdk-release:79372ca504",
    "type": "sdk-release",
    "title": "langchain-fireworks==1.8.1",
@@ -9978,5 +10002,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T02:49:50Z"
+ "updated_at": "2026-12-12T03:04:38Z"
 }
