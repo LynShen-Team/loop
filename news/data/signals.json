@@ -1866,6 +1866,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:135467941b",
+   "type": "discussion",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T18:11:14Z",
+   "source_url": "https://news.ycombinator.com/item?id=50867875",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-12T18:34:27Z",
+   "metrics": {
+    "points": 80,
+    "comments": 40,
+    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+   }
+  },
+  {
    "id": "news:article:ee1018f779",
    "type": "article",
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -10271,5 +10288,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T18:19:36Z"
+ "updated_at": "2026-12-12T18:34:44Z"
 }
