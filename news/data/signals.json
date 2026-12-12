@@ -1866,6 +1866,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:06292a4575",
+   "type": "discussion",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T21:35:37Z",
+   "source_url": "https://news.ycombinator.com/item?id=50869920",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-12T22:49:18Z",
+   "metrics": {
+    "points": 77,
+    "comments": 26,
+    "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+   }
+  },
+  {
    "id": "news:discussion:135467941b",
    "type": "discussion",
    "title": "OpenAI proves the abc conjecture [pdf]",
@@ -10305,5 +10322,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T22:34:37Z"
+ "updated_at": "2026-12-12T22:49:35Z"
 }
