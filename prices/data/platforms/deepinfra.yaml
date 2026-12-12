@@ -262,7 +262,7 @@ models:
     sources:
       pricing: https://deepinfra.com/Qwen/Qwen4-35B-A3B
     verified: 2026-12-12
-    notes: Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate.
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
 
   - id: Qwen/Qwen4-Max
     name: Qwen4-Max
