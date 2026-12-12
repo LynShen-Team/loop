@@ -1,4 +1,4 @@
-更新时间：2026-12-04 08:31:05
+更新时间：2026-12-11 07:50:50
 qwen4-max: Prompt Cache.
 显式缓存：需要主动开启的缓存模式。需要主动为指定内容创建缓存，以在有效期（默认 5 分钟）内实现确定性命中。除了输入 Token 计费，用于创建缓存的 Token 通常按输入 Token 标准单价的 125% 计费，后续命中通常仅需支付 10% 的费用，具体价格见如何计费。 qwen4-max 的显式缓存用法请参见 显式缓存。
 隐式缓存：此为自动模式，无需额外配置，且无法关闭，适合追求便捷的通用场景。系统会自动识别请求内容的公共前缀并进行缓存，但缓存命中率不确定。对命中缓存的部分，通常按输入 Token 标准单价的 20% 计费，具体价格见如何计费。
@@ -77,14 +77,14 @@ DeepSeek（阿里云百炼部署）：deepseek-v4.1-flash、deepseek-v4.1-flash-
 DeepSeek（快手万擎部署）：vanchin/deepseek-v4.1-flash、vanchin/deepseek-v4-pro、vanchin/deepseek-v4-pro-0813、vanchin/deepseek-v3.2-think、vanchin/deepseek-v3.1-terminus、vanchin/deepseek-r1、vanchin/deepseek-v3
 Kimi（阿里云百炼部署）：kimi-k3.1-pro、kimi-k3.1-pro-prime、kimi-k3、kimi-k2.7-code、kimi-k2.6、kimi-k2.5
 Kimi（月之暗面部署）：kimi/kimi-k3.1-pro、kimi/kimi-k3.1-pro-highspeed、kimi/kimi-k3、kimi/kimi-k2.8-preview、kimi/kimi-k2.7-code-highspeed、kimi/kimi-k2.7-code、kimi/kimi-k2.6
-GLM（阿里云百炼部署）：glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview、glm-5.1、glm-5
+GLM（阿里云百炼部署）：glm-5.4、glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview、glm-5.1、glm-5
 GLM（智谱部署）：ZHIPU/GLM-5.4、ZHIPU/GLM-5.3-FlashX、ZHIPU/GLM-5.3-Flash、ZHIPU/GLM-5.3、ZHIPU/GLM-5.2、ZHIPU/GLM-5.1、ZHIPU/GLM-5
 MiniMax（阿里云百炼部署）：MiniMax-M2.5
 MiniMax（稀宇科技部署）：MiniMax/MiniMax-M4、MiniMax/MiniMax-M3.1-Flash、MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7、MiniMax/MiniMax-M2.5、MiniMax/MiniMax-M2.1
 MiMo（小米部署）：xiaomi/mimo-v2.6-pro-ultraspeed、xiaomi/mimo-v2.5-pro
 Stepfun（阶跃星辰部署）：stepfun/step-3.7-flash、stepfun/step-5、stepfun/step-5-preview
 Unisound（云知声部署）：unisound/unisound-u2
-Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash
+Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash、antdigital/ling-3.2-air
 Xing（星辰大模型部署）：Xing/Xing4.1-Preview
 千问 VL：qwen3-vl-plus
 系统会定期清理长期未使用的缓存数据。上下文缓存命中概率并非100%，即使请求上下文完全一致，仍可能未命中，具体命中概率由系统判定。
@@ -98,11 +98,11 @@ qwen4-max、qwen4-35b-a3b、qwen3.8-max、qwen3.8-max-0902、qwen3.8-flash、qwe
 DeepSeek（快手万擎部署）：vanchin/deepseek-v4.1-flash 为 2%；vanchin/deepseek-v4-pro-0813 为 3.33%；vanchin/deepseek-v4-pro 为 8.33%；vanchin/deepseek-v3.2-think 为 10%；vanchin/deepseek-v3.1-terminus、vanchin/deepseek-r1、vanchin/deepseek-v3 为 40%
 Kimi（阿里云百炼部署）：kimi-k3 为 10%
 Kimi（月之暗面部署）：kimi/kimi-k3.1-pro、kimi/kimi-k3 为 10%；kimi/kimi-k3.1-pro-highspeed 为 5%；kimi/kimi-k2.6 为 16.9%；kimi/kimi-k2.8-preview 为 26.15%
-GLM（阿里云百炼部署）：cached_token 单价比例因地域而异，具体价格请参见百炼控制台。glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview 在新加坡以及美国（弗吉尼亚）的美国服务部署范围下为 20%，在其他地域为 25%；glm-5.1 在新加坡为 18.57%，在其他地域为 20%；glm-5 为 20%
+GLM（阿里云百炼部署）：cached_token 单价比例因地域而异，具体价格请参见百炼控制台。glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview 在新加坡以及美国（弗吉尼亚）的美国服务部署范围下为 20%，在其他地域为 25%；glm-5.1 在新加坡为 18.57%，在其他地域为 20%；glm-5 为 20%；glm-5.4 在新加坡为 20%，在其他地域为 25%
 MiniMax（稀宇科技部署）：MiniMax/MiniMax-M4 为 6%，MiniMax/MiniMax-M3.1-Flash、MiniMax/MiniMax-M2.5、MiniMax/MiniMax-M2.1 为 10%，MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7 为 20%
 GLM（智谱部署）：ZHIPU/GLM-5.4、ZHIPU/GLM-5.3、ZHIPU/GLM-5.2、ZHIPU/GLM-5.1、ZHIPU/GLM-5 均为 25%；ZHIPU/GLM-5.3-Flash 为 28.75%；ZHIPU/GLM-5.3-FlashX 为 28.5%
 Stepfun（阶跃星辰部署）：stepfun/step-5 为 10%；stepfun/step-5-preview 为 5%
-Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash 为 20%
+Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash、antdigital/ling-3.2-air 为 20%
 Xing（星辰大模型部署）：Xing/Xing4.1-Preview 为 2%
 示例：某请求包含 10,000 个输入 Token，其中 5,000 个命中缓存。费用计算如下：
 未命中 Token (5,000)：按 100% 单价计费
@@ -146,7 +146,6 @@ GLM-5.4
 智谱新一代旗舰大语言模型，以约 750B 参数实现 2–3T 级智能水平
 Wan3.0-Video
 Qwen-Image-3.0-Pro
-HappyHorse-1.1-T2V
 Qwen3-TTS-Flash
 Cosyvoice-V3-Flash
 个人版上线、团队版降价；千问3.8-Max首发发尝鲜
@@ -157,10 +156,9 @@ Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
 国内短信简单易用，安全可靠，秒级触达，全球覆盖200+国家和地区。
-100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
 提供一站式管理容器应用的 K8s 服务
-阿里云百炼 Qwen-Audio-3.1-Live 实时语音模型上线
-云数据库 RDS PostgreSQL 版发布 Ontology V2.0
+100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
+EIP 按流量计费实例带宽峰值上限提升至 5Gbps
 MiniMax-H3：一键部署，即刻创作
 通过计算巢快速部署 MiniMax H3 全模态视频创作环境。
 Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
@@ -177,8 +175,9 @@ Qwen4-Max：百万上下文，重塑专业生产力
 170+云产品 免费试用
 产品新客免费试用，最长12个月
 Token Plan 39元起，节省计划低至 4.5 折
+首发上线 Token Plan 低至5折，赢百万 AI 助力金
 万小智 AI 建站低至 15元/月
-万镜一刻，视频创作低至59元/月
+万镜一刻，视频创作低至99元/月
 0 代码专业建站，无忧落地极速上线
 一句话做分析，99 元开启经营洞察
 覆盖90%+业务场景，专享组合折扣价

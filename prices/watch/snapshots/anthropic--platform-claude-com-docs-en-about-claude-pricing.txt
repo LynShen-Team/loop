@@ -331,5 +331,6 @@ Cache read tokens 40,000 × $4 USD × 0.05 / 1,000,000 $0.008 USD
 Output tokens 15,000 × $20 USD / 1,000,000 $0.30 USD
 Session runtime 1.0 hour × $0.08 USD $0.08 USD
 Total $0.428 USD
+Use appropriate models: Start with Claude Opus 5.5 for most workloads. Then, try a lower effort level, Claude Sonnet 5.5, or Claude Haiku 5.5, and compare cost per completed task. See Optimizing for cost and intelligence.
 Tokens are pieces of text that models process. How many tokens the same text produces depends on the model’s tokenizer, the language, and the type of content. Claude 4.7 and later models and Claude Mythos Preview (claude-mythos-preview) use a newer tokenizer that produces approximately 30 percent more tokens for the same text than earlier models. To see how many tokens a request uses on a specific …
 Buy credits on the Billing page (platform.claude.com/spending/billing) in the Claude Console. The minimum purchase is $5 USD.

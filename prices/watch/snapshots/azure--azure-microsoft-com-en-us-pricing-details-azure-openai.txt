@@ -4,7 +4,6 @@ East US 2
 West US 2
 West US 3
 Australia Central 2
-Notice: As of Nov 1, 2026, 12-hour prompt cache writes are billed at the applicable 12-hour cache-write rate when explicitly requested. The default 30-minute option remains unchanged.
 Model Pricing (1M Tokens)
 GPT-Chat Latest 10142026 Global Input: $5
 Cached Input: $0.50
@@ -64,12 +63,12 @@ Output: $10 N/A
 GPT-6.1 Sol (short context) Data Zone Input: $2.20
 Cached Input: $0.11
 Cache writes: $2.75
-Cache writes (12hr): N/A
+Cache writes (12hr): $5.50
 Output: $11 N/A
 GPT-6.1 Sol (long context) Global Input: $4
 Cached Input: $0.20
 Cache writes: $5
-Cache writes (12hr): N/A
+Cache writes (12hr): $10
 Output: $15 N/A
 GPT-6.1 Sol (long context) Data Zone Input: $4.40
 Cached Input: $0.22
@@ -79,12 +78,12 @@ Output: $16.50 N/A
 GPT-6.1 Terra Short Context Global Input: $1
 Cached Input: $0.05
 Cache writes: $1.25
-Cache writes (12hr): N/A
+Cache writes (12hr): $2.50
 Output: $5 N/A
 GPT-6.1 Terra Short Context Data Zone Input: $1.10
 Cached Input: $0.06
 Cache writes: $1.38
-Cache writes (12hr): N/A
+Cache writes (12hr): $2.75
 Output: $5.50 N/A
 GPT-6.1 Terra Long Context Global Input: $2
 Cached Input: $0.10
@@ -94,7 +93,7 @@ Output: $7.50 N/A
 GPT-6.1 Terra Long Context Data Zone Input: $2.20
 Cached Input: $0.11
 Cache writes: $2.75
-Cache writes (12hr): N/A
+Cache writes (12hr): $5.50
 Output: $8.25 N/A
 GPT-6 Series
 GPT-6 Astra, OpenAI's newest frontier model, is built to decide for organization, it reasons before it acts, commits to a course of action, and executes across the applications customers already run. Computer use is the marquee capability of this release.
@@ -110,7 +109,7 @@ Output: $25 N/A
 GPT-6 Astra (short context) Data Zone Input: $11
 Cached Input: $1.10
 Cache writes: $13.75
-Cache writes (12hr): N/A
+Cache writes (12hr): $27.50
 Output: $55 N/A N/A
 GPT-6 Astra (long context) Global Input: $20
 Cached Input: $2
@@ -123,7 +122,7 @@ Output: $37.50 N/A
 GPT-6 Astra (long context) Data Zone Input: $22
 Cached Input: $2.20
 Cache writes: $27.50
-Cache writes (12hr): N/A
+Cache writes (12hr): $55
 Output: $82.50 N/A N/A
 GPT-6 Sol (short context) Global Input: $2
 Cached Input: $0.20
@@ -147,7 +146,7 @@ Output: $22
 GPT-6 Sol (long context) Global Input: $4
 Cached Input: $0.40
 Cache writes: $5
-Cache writes (12hr): N/A
+Cache writes (12hr): $10
 Output: $15 Input: $2
 Cached Input: $0.20
 Cache writes: $2.50
@@ -179,7 +178,7 @@ Output: $0.55 N/A N/A
 GPT-6 Luna (long context) Global Input: $0.20
 Cached Input: $0.02
 Cache writes: $0.25
-Cache writes (12hr): N/A
+Cache writes (12hr): $0.50
 Output: $0.75 Input: $0.10
 Cached Input: $0.01
 Cache writes: $0.13
@@ -869,69 +868,75 @@ Output: $0.66 Input: N/A
 GPT-4o-mini-0718 Regional Input: $0.165
 Cached Input: $0.083
 Output: $0.66 N/A
+GPT-6.2 Astra (short context) Global 15 $1 $260 $2,652
+GPT-6.2 Astra (short context) Data Zone 15 $1.10 $286 $2,916
+GPT-6.2 Sol (short context) Global 15 $1 $260 $2,652
+GPT-6.2 Sol (short context) Data Zone 15 $1.10 $286 $2,916
+GPT-6.1 Sol (short context) Global 15 $1 $260 $2,652
+GPT-6.1 Sol (short context) Data Zone 15 $1.10 $286 $2,916
 GPT-6 Sol (short context) Global 15 $1 $260 $2,652
 GPT-6 Sol (short context) Data Zone 15 $1.10 $286 $2,916
 GPT-6 Astra (short context) Global 15 $1 $260 $2,652
 GPT-6 Astra (short context) Data Zone 15 $1.10 $286 $2,916
 GPT-5.6-sol (short context) Global 15 $1 $260 $2,652
 GPT-5.6-sol (short context) Data Zone 15 $1.10 $286 $2,916
-GPT-5.6 Sol (Short Context) Regional 50 $2 $286 $2,916
+GPT-5.6 Sol (Short Context) Regional 15 $2 $286 $2,916
 GPT-5.6-terra (short context) Global 15 $1 $260 $2,652
 GPT-5.6-terra (short context) Data Zone 15 $1.10 $286 $2,916
-GPT-5.6 Terra (Short Context) Regional 50 $2 $286 $2,916
+GPT-5.6 Terra (Short Context) Regional 15 $2 $286 $2,916
 GPT-5.5 Global 15 $1 $260 $2,652
 GPT-5.5 Data Zone 15 $1.10 $286 $2,916
-GPT-5.5 Regional 50 $2 $286 $2,916
+GPT-5.5 Regional 15 $2 $286 $2,916
 GPT-5.4 (<272k context length) Global 15 $1 $260 $2,652
 GPT-5.4 (<272k context length) Data Zone 15 $1.10 $286 $2,916
-GPT-5.4 (<272k context length) Regional 50 $2 $286 $2,916
+GPT-5.4 (<272k context length) Regional 15 $2 $286 $2,916
 GPT-5.3 Codex Global 15 $1 $260 $2,652
 GPT-5.3 Codex Data Zone 15 $1.10 $286 $2,916
-GPT-5.3 Codex Regional 50 $2 $286 $2,916
+GPT-5.3 Codex Regional 15 $2 $286 $2,916
 GPT-5.2 Codex Global 15 $1 $260 $2,652
 GPT-5.2 Codex Data Zone 15 $1.10 $286 $2,916
-GPT-5.2 Codex Regional 50 $2 $286 $2,916
+GPT-5.2 Codex Regional 15 $2 $286 $2,916
 GPT-5.2 Global 15 $1 $260 $2,652
 GPT-5.2 Data Zones 15 $1.10 $286 $2,916
-GPT-5.2 Regional 50 $2 $286 $2,916
+GPT-5.2 Regional 15 $2 $286 $2,916
 GPT-5.1 Codex Global 15 $1 $260 $2,652
 GPT-5.1 Codex Data Zones 15 $1.10 $286 $2,916
-GPT-5.1 Codex Regional 50 $2 $286 $2,916
+GPT-5.1 Codex Regional 15 $2 $286 $2,916
 GPT-5.1 Global 15 $1 $260 $2,652
 GPT-5.1 Data Zones 15 $1.10 $286 $2,916
-GPT-5.1 Regional 50 $2 $286 $2,916
+GPT-5.1 Regional 15 $2 $286 $2,916
 GPT-5-mini Global 15 $1 $260 $2,652
 GPT-5-mini Data Zones 15 $1.10 $286 $2,916
-GPT-5-mini Regional 50 $2 $286 $2,916
+GPT-5-mini Regional 15 $2 $286 $2,916
 GPT-5 Global 15 $1 $260 $2,652
 GPT-5 Data Zones 15 $1.10 $286 $2,916
-GPT-5 Regional 50 $2 $286 $2,916
+GPT-5 Regional 15 $2 $286 $2,916
 GPT-4.1 Global 15 $1 $260 $2,652
 GPT-4.1 Data Zones 15 $1.10 $286 $2,916
-GPT-4.1 Regional 50 $2 $286 $2,916
+GPT-4.1 Regional 15 $2 $286 $2,916
 GPT-4.1-mini Global 15 $1 $260 $2,652
 GPT-4.1-mini US/EU Data Zones 15 $1.10 $286 $2,916
-GPT-4.1-mini Regional 25 $2 $286 $2,916
+GPT-4.1-mini Regional 15 $2 $286 $2,916
 GPT-4.1-nano Global 15 $1 $260 $2,652
 GPT-4.1-nano US/EU Data Zones 15 $1.10 $286 $2,916
-GPT-4.1-nano Regional 25 $2 $286 $2,916
+GPT-4.1-nano Regional 15 $2 $286 $2,916
 o3-mini Global 15 $1 $260 $2,652
 o3-mini US/EU Data Zones 15 $1.10 $286 $2,916
-o3-mini Regional 25 $2 $286 $2,916
+o3-mini Regional 15 $2 $286 $2,916
 o3 Global 15 $1 $260 $2,652
 o3 US/EU Data Zones 15 $1.10 $286 $2,916
-o3 Regional 50 $2 $286 $2,916
+o3 Regional 15 $2 $286 $2,916
 o4-mini Global 15 $1 $260 $2,652
 o4-mini US/EU Data Zones 15 $1.10 $286 $2,916
-o4-mini Regional 25 $2 $286 $2,916
+o4-mini Regional 15 $2 $286 $2,916
 GPT-4o Global 15 $1 $260 $2,652
 GPT-4o US/EU Data Zones 15 $1.10 $286 $2,916
-GPT-4o Regional 50 $2 $286 $2,916
-Fine-Tuned GPT-4o-Regional 50 $2 $286 $2,916
+GPT-4o Regional 15 $2 $286 $2,916
+Fine-Tuned GPT-4o-Regional 15 $2 $286 $2,916
 GPT-4o Mini Global 15 $1 $260 $2,652
 GPT-4o Mini US/EU Data Zones 15 $1.10 $286 $2,916
-GPT-4o Mini Regional 25 $2 $286 $2,916
-Fine-Tuned GPT-4o-Mini Regional 25 $2 $286 $2,916
+GPT-4o Mini Regional 15 $2 $286 $2,916
+Fine-Tuned GPT-4o-Mini Regional 15 $2 $286 $2,916
 o4-mini (Reinforcement fine-tuning) Regional Input: $1.21/1M tokens
 Output: $4.84/1M tokens
 Training: $110/hour

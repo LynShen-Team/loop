@@ -2,6 +2,7 @@
 | DeepSeek | DeepSeek V4.1 Flash | deepseek-ai/DeepSeek-V4.1-Flash | 1000000 | \$0.30 | \$0.006 | \$1.20 | FP8 | Yes | Yes |
 | DeepSeek | DeepSeek V4.1 Flash 1017 | deepseek-ai/DeepSeek-V4.1-Flash-1017 | 1000000 | \$0.30 | \$0.006 | \$1.20 | FP8 | Yes | Yes |
 | DeepSeek | DeepSeek V4.1 Flash 1017 Fast | deepseek-ai/DeepSeek-V4.1-Flash-1017-fast | 1000000 | \$0.60 | \$0.012 | \$2.40 | FP8 | Yes | Yes |
+| DeepSeek | DeepSeek V4.1 Flash 1017 Spot | deepseek-ai/DeepSeek-V4.1-Flash-1017-spot | 1000000 | \$0.20 | \$0.004 | \$0.80 | NVFP4 | Yes | Yes |
 | Elorian Labs | Glimpse 1.0 | elorian-labs/glimpse-1.0 | 262144 | \$0.60 | \$0.06 | \$3.00 | FP8 | Yes | Yes |
 | Meta | Muse Glimmer 30B | meta-models/Muse-Glimmer-30B | 131072 | \$0.35 | \$0.04 | \$1.50 | FP8 | Yes | Yes |
 | Meta | Muse Spark Open 816B A42B | meta-models/Muse-Spark-Open-816B-A42B | 1048576 | \$1.25 | \$0.15 | \$4.25 | NVFP4 | Yes | Yes |
@@ -21,12 +22,12 @@
 | Tencent | Hy4 | tencent/Hy4 | 1048576 | \$0.834 | \$0.042 | \$2.501 | NVFP4 | Yes | Yes |
 | Thinking Machines | Inkling 2 Small | thinkingmachines/Inkling-2-Small | 1048576 | \$0.30 | \$0.03 | \$1.00 | NVFP4 | Yes | Yes |
 | Z.ai | GLM-5.2 | zai-org/GLM-5.2 | 1048575 | \$1.40 | \$0.26 | \$4.40 | FP4 | Yes | Yes |
-| Z.ai | GLM-5.3 | zai-org/GLM-5.3 | 1048575 | \$1.40 | \$0.26 | \$4.40 | FP4 | Yes | Yes |
+| Z.ai | GLM-5.3 | zai-org/GLM-5.3 | 1048575 | \$1.26 | \$0.234 | \$3.96 | FP4 | Yes | Yes |
 | Z.ai | GLM-5.3 Flash | zai-org/GLM-5.3-Flash | 1048575 | \$0.15 | \$0.03 | \$0.50 | FP4 | Yes | Yes |
 [Geo-specific inference](https://docs.together.ai/docs/serverless/geo-specific-inference.md) keeps inference processing in the United States for requests sent to `us-api.together.ai`. These requests cost 25% more than the standard rates in the [chat models](#chat-models) table. All prices are in USD per 1M tokens.
 | Kimi K3 (US-only) | \$3.75 | \$0.375 | \$18.75 |
 | Kimi K3.1 Pro (US-only) | \$2.50 | \$0.25 | \$12.50 |
-| GLM-5.3 (US-only) | \$1.75 | \$0.325 | \$5.50 |
+| GLM-5.3 (US-only) | \$1.575 | \$0.2925 | \$4.95 |
 | GLM-5.3 Flash (US-only) | \$0.1875 | \$0.0375 | \$0.625 |
 | DeepSeek V4.1 Flash (US-only) | \$0.375 | \$0.0075 | \$1.50 |
 | DeepSeek V4.1 Flash 1017 (US-only) | \$0.375 | \$0.0075 | \$1.50 |

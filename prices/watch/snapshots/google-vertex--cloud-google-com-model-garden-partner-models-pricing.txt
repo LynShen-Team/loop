@@ -327,6 +327,71 @@ GLM-5.2
 $1.40
 $4.40
 $0.14
+Price (/1M tokens) <= 272K input tokens
+Price (/1M tokens) > 272K input tokens
+GPT 6.3 Astra
+$8.00
+$16.00
+$0.40
+$0.80
+$10.00
+$20.00
+$40.00
+$60.00
+GPT 6.2 Astra
+$8.00
+$16.00
+$0.40
+$0.80
+$10.00
+$20.00
+$40.00
+$60.00
+GPT 6.0 Astra
+$10.00
+$20.00
+$1.00
+$2.00
+$12.50
+$25.00
+$50.00
+$75.00
+GPT 6.1 Sol
+$2.00
+$4.00
+$0.10
+$0.20
+$2.50
+$5.00
+$10.00
+$15.00
+GPT 6.2 Sol
+$2.00
+$4.00
+$0.10
+$0.20
+$2.50
+$5.00
+$10.00
+$15.00
+GPT 6.1 Terra
+$1.00
+$2.00
+$0.05
+$0.10
+$1.25
+$2.50
+$5.00
+$7.50
+GPT 6.0 Luna
+$0.10
+$0.20
+$0.01
+$0.02
+$0.125
+$0.25
+$0.50
+$0.75
 Price /1M (USD)
 gpt-oss-120b
 $0.09
@@ -345,6 +410,10 @@ Muse Spark 1.3
 $1.25
 $4.25
 $0.15
+Muse Ember 1.1 **
+$0.07
+$0.35
+$0.002
 Muse Ember 1.0
 $0.10
 $0.30
@@ -357,6 +426,7 @@ $4.00
 $20.00
 $0.20
 * Queries exceeding 200K input tokens on tiered-pricing models are charged at long-context rates. All other models have a fixed price regardless of length.
+** From December 8th until 11:59pm PT December 15th, Muse Ember 1.1 has introductory pricing of $0 for input, output, and cached input tokens on Google Cloud (subject to capacity). Standard pricing ($0.07 input, $0.35 output, and $0.002 cache hit per 1M tokens) applies thereafter.
 Price /1M (USD)
 Llama 3.3 70B
 $0.72

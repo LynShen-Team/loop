@@ -1,4 +1,4 @@
-- [GPT-6.2 Astra](/api/docs/models/gpt-6.2-astra.md): Our most capable model for your hardest projects, from start to finish.
+- [GPT-6.3 Astra](/api/docs/models/gpt-6.3-astra.md): Our flagship model for your hardest projects
 - [GPT-6.2 Sol](/api/docs/models/gpt-6.2-sol.md): Our go-to model for everyday work, from coding to powering agents at scale.
 - [GPT-6.1 Terra](/api/docs/models/gpt-6.1-terra.md): A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.
 - [GPT-6 Luna](/api/docs/models/gpt-6-luna.md): Our most efficient model for focused, high-volume tasks.
@@ -19,6 +19,7 @@ Open-weight models under a permissive Apache 2.0 license.
 - [text-embedding-3-large](/api/docs/models/text-embedding-3-large.md): Most capable embedding model
 - [text-embedding-3-small](/api/docs/models/text-embedding-3-small.md): Small embedding model
 - [text-embedding-ada-002](/api/docs/models/text-embedding-ada-002.md): Older embedding model
+- [GPT-6.2 Astra](/api/docs/models/gpt-6.2-astra.md): A reasoning model for coding, computer use, and document editing.
 - [GPT-6 Astra](/api/docs/models/gpt-6-astra.md): A reasoning model for complex coding and professional work.
 - [GPT-6.1 Sol](/api/docs/models/gpt-6.1-sol.md): Near-Astra performance for complex work at a lower cost.
 - [GPT-6 Sol](/api/docs/models/gpt-6-sol.md): Built to power complex coding and agentic workflows.
@@ -52,12 +53,12 @@ Open-weight models under a permissive Apache 2.0 license.
 - [GPT-5.4 nano](/api/docs/models/gpt-5.4-nano.md): Deprecated. Our cheapest GPT-5.4-class model for simple high-volume tasks
 - [GPT-5.3-Codex](/api/docs/models/gpt-5.3-codex.md): Deprecated. The most capable agentic coding model to date.
 - [GPT-5.1](/api/docs/models/gpt-5.1.md): Deprecated. The best model for coding and agentic tasks with configurable reasoning effort
-- [GPT-5](/api/docs/models/gpt-5.md): Deprecated. Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort
-- [GPT-5 mini](/api/docs/models/gpt-5-mini.md): Deprecated. Strong intelligence for cost sensitive, low latency, high volume workloads
-- [GPT-5 nano](/api/docs/models/gpt-5-nano.md): Deprecated. Fastest, most cost-efficient version of GPT-5
-- [GPT-5 pro](/api/docs/models/gpt-5-pro.md): Deprecated. Version of GPT-5 that produces smarter and more precise responses
-- [o3-pro](/api/docs/models/o3-pro.md): Deprecated. Version of o3 with more compute for better responses
-- [o3](/api/docs/models/o3.md): Deprecated. Reasoning model for complex tasks, succeeded by GPT-5
+- [GPT-5](/api/docs/models/gpt-5.md): Shut down. Previous intelligent reasoning model for coding and agentic tasks with configurable reasoning effort
+- [GPT-5 mini](/api/docs/models/gpt-5-mini.md): Shut down. Strong intelligence for cost sensitive, low latency, high volume workloads
+- [GPT-5 nano](/api/docs/models/gpt-5-nano.md): Shut down. Fastest, most cost-efficient version of GPT-5
+- [GPT-5 pro](/api/docs/models/gpt-5-pro.md): Shut down. Version of GPT-5 that produces smarter and more precise responses
+- [o3-pro](/api/docs/models/o3-pro.md): Shut down. Version of o3 with more compute for better responses
+- [o3](/api/docs/models/o3.md): Shut down. Reasoning model for complex tasks, succeeded by GPT-5
 - [GPT-4.1](/api/docs/models/gpt-4.1.md): Deprecated. Smartest non-reasoning model
 - [GPT-4.1 mini](/api/docs/models/gpt-4.1-mini.md): Deprecated. Smaller, faster version of GPT-4.1
 - [GPT-4o mini](/api/docs/models/gpt-4o-mini.md): Deprecated. Fast, affordable small model for focused tasks

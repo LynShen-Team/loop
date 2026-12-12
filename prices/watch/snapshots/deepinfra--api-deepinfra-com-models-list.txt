@@ -41,7 +41,7 @@ ClarityAI/creative | cents_per_image_unit=5 default_height=0 default_iterations=
 ClarityAI/crystal | cents_per_image_unit=5 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 ClarityAI/flux | cents_per_image_unit=20 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 Cloudflare/clef | cents_per_input_token=0.000024 cents_per_output_token=0 discount=0.2 short=$0.24 / 1M tokens type=tokens
-Cloudflare/clef-flash | cents_per_input_token=0.0000038 cents_per_output_token=0 discount=0.5 short=$0.038 / 1M tokens type=tokens
+Cloudflare/clef-flash | cents_per_input_token=0.0000038 cents_per_output_token=0 discount=0.1 short=$0.038 / 1M tokens type=tokens
 CompVis/stable-diffusion-v1-4 | cents_per_sec=0.05 type=time
 FastVideo/FastWan-QAD-FP8-1.3B | cents_per_output_sec=0.25 short=$0.0025 / second (480p) type=output_length
 FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers | cents_per_frame_unit=0.01859504 short=$0.0225 per 5s video (720p); 480p half price type=frame_units
@@ -137,6 +137,7 @@ Qwen/Qwen3.8-2.4T-A95B | cents_per_input_token=0.0002 cents_per_output_token=0.0
 Qwen/Qwen3.8-27B | cents_per_input_token=0.00002 cents_per_output_token=0.00025 discount=0.25 rate_per_input_token_cached=0.25 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 Qwen/Qwen3.8-Flash | cents_per_input_token=0.0000113 cents_per_output_token=0.0000382 rate_per_input_token_cached=0.12477876 type=tokens
 Qwen/Qwen3.8-Max | cents_per_input_token=0.000165 cents_per_output_token=0.0004951 rate_per_input_token_cached=0.12484848 type=tokens
+Qwen/Qwen4-35B-A3B | cents_per_input_token=0.000006 cents_per_output_token=0.000036 rate_per_input_token_cached=0.05 type=tokens
 Qwen/Qwen4-Max | cents_per_input_token=0.0001413 cents_per_output_token=0.000424 rate_per_input_token_cached=0.0502477 type=tokens
 RadixArk/DaisyRose-27B | cents_per_input_token=0.00002 cents_per_output_token=0.00025 discount=0.25 rate_per_input_token_cached=0.25 type=tokens
 ResembleAI/chatterbox | cents_per_input_chars=0.001 type=input_character_length
@@ -327,6 +328,7 @@ moonshotai/Kimi-K3 | cents_per_input_token=0.000285 cents_per_output_token=0.001
 moonshotai/Kimi-K3.1-Pro | cents_per_input_token=0.0002 cents_per_output_token=0.001 discount=0.05 rate_per_input_token_cached=0.1 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 nace-ai/drex-max | cents_per_input_token=0.000012 cents_per_output_token=0 discount=0.5 rate_per_input_token_cached=1 short=$0.12 / 1M tokens type=tokens
 nace-ai/drex-max-finance | cents_per_input_token=0.000012 cents_per_output_token=0 discount=0.5 rate_per_input_token_cached=1 short=$0.12 / 1M tokens type=tokens
+nace-ai/drex-max-v2 | cents_per_input_token=0.000006 cents_per_output_token=0 rate_per_input_token_cached=1 short=$0.06 / 1M tokens type=tokens
 nace-ai/drex-v1.5 | cents_per_input_token=0.000004 cents_per_output_token=0 short=$0.04 / 1M tokens type=tokens
 nace-ai/drex-v2.0 | cents_per_input_token=0.000006 cents_per_output_token=0 short=$0.06 / 1M tokens type=tokens
 nvidia/Cosmos3-Nano | cents_per_frame_unit=0.14583333 short=$0.0350 / second (720p) type=frame_units

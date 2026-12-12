@@ -27,8 +27,8 @@ Gemini 4 Carbon gemini-4-carbon
 Gemini 4 Neon gemini-4-neon
 Gemini 4 Hydrogen gemini-4-hydrogen
 Gemini 4 Argon (Deprecated) gemini-4-argon
-Gemini 4 Live gemini-4-live
-Gemini 4 Live Translate gemini-4-live-translate
+Gemini 4 Live (Live API / WebSocket only) gemini-4-live
+Gemini 4 Live Translate (Live API / WebSocket only; audio input) gemini-4-live-translate
 Gemini 3
 spark Gemini 3.8 Flash
 settings_voice Gemini 3.8 Live
@@ -39,10 +39,17 @@ spark Gemini 3.6 Flash
 bolt Gemini 3.5 Flash-Lite
 Our fastest, most cost-effective 3.5 model for high-throughput execution.
 bolt Gemini 3.1 Flash-Lite
+banana_spark Nano Banana 3
+Image generation and editing model with native alpha transparency, layer decomposition, and object segmentation across 1K, 2K, 4K, and 8K resolutions.
 banana_spark Nano Banana 2.1
 banana_spark Nano Banana 2
 banana_spark Nano Banana 2 Lite
+speech_to_text Gemini Transcribe 1
+Speech-to-text model for pre-recorded audio up to 8 hours with word-level timestamps, speaker diarization, 1,000-term custom vocabulary, and Smart transcription.
+settings_voice Gemini Transcribe Live 1
+Low-latency real-time streaming speech-to-text model on the Live API with 8 kHz telephony support, custom vocabulary, and Smart transcription.
 speech_to_text Gemini 3.5 Transcribe
+Previous-generation speech-to-text model. We recommend updating to Gemini Transcribe 1 or Gemini Transcribe Live 1.
 Generate and edit up to 15 seconds of video with native audio, keyframe interpolation, video extension, and character consistency.
 movie_filter Genie 4
 Stream real-time, steerable 24 fps interactive worlds with synchronized 48 kHz stereo audio over WebRTC and WebSockets.
@@ -62,6 +69,7 @@ Gemini 3.8 Flash-Lite TTS gemini-3.8-flash-lite-tts
 Gemini 3.6 Flash gemini-3.6-flash
 Gemini 3.5 Flash-Lite gemini-3.5-flash-lite
 Gemini 3.1 Flash-Lite gemini-3.1-flash-lite
+Nano Banana 3 gemini-nano-banana-3
 Nano Banana 2.1 gemini-nano-banana-2.1
 Nano Banana 2 gemini-3.1-flash-image
 Nano Banana 2 Lite gemini-3.1-flash-lite-image
@@ -69,7 +77,6 @@ Nano Banana Pro gemini-3-pro-image
 Gemini 3.5 Transcribe gemini-3.5-transcribe
 gemini-3.5-transcribe-live
 Gemini Omni Flash gemini-omni-1.2-flash
-gemini-omni-1.1-flash
 Gemini 3.1 Pro gemini-3.1-pro-preview
 Gemini 3 Flash gemini-3-flash-preview
 Gemini 3.5 Live Translate gemini-3.5-live-translate-preview
@@ -86,8 +93,10 @@ Gemini 2.5 Flash-Lite The fastest and most budget-friendly multimodal model in t
 Gemini 2.5 Pro
 gemini-2.5-pro is deprecated and no longer available to select in Google AI Studio. API requests to gemini-2.5-pro automatically route to its replacement, gemini-3.8-flash. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide.
 Gemini 2.5 Pro TTS High-fidelity speech synthesis optimized for quality in structured workflows like podcasts and audiobooks. gemini-2.5-pro-preview-tts
-Gemini 4 Live Unified real-time multimodal audio model with fast default responses, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. gemini-4-live
-Gemini 4 Live Translate Real-time speech-to-speech translation across 70+ languages, starting in under two seconds with instant voice replication or over 2,000 preset voices. gemini-4-live-translate
+Gemini 4 Live Unified real-time multimodal audio model with fast default responses, configurable thinking levels, over 2,000 expressive voices, and Proactive Video. Live API (WebSocket) only (BidiGenerateContent; does not support generateContent or the Interactions API). gemini-4-live
+Gemini 4 Live Translate Real-time speech-to-speech translation across 70+ languages, starting in under two seconds with instant voice replication or over 2,000 preset voices. Live API (WebSocket) only (BidiGenerateContent) with audio-only input; does not support generateContent or the Interactions API. gemini-4-live-translate
+Gemini Transcribe 1 Speech-to-text model for pre-recorded audio up to 8 hours with word-level timestamps, 8-speaker diarization, 1,000-term custom vocabulary, and Smart transcription across up to 93 languages. gemini-transcribe-1
+Gemini Transcribe Live 1 Low-latency streaming speech-to-text model on the Live API supporting 8 kHz and 16 kHz PCM audio, 1,000-term custom vocabulary, and Smart transcription across 88 languages. gemini-transcribe-live-1
 Gemini 3.8 Live Previous-generation Live API model for low-latency voice agent experiences. We recommend updating to Gemini 4 Live. gemini-3.8-live
 Gemini 3.8 Live Extended Thinking Previous-generation Live API model with background reasoning for voice interactions. We recommend updating to Gemini 4 Live. gemini-3.8-live-extended-thinking
 Gemini 3.8 Flash TTS Flagship creative text-to-speech model for studio-grade voice fidelity, expressive acting, and regional dialects across 130 languages. gemini-3.8-flash-tts
@@ -97,18 +106,21 @@ Gemini 3.1 Flash TTS Legacy text-to-speech preview model. We recommend updating 
 Gemini 2.5 Flash Live Our flagship Live API model for low-latency, bidirectional voice and video agents with native audio reasoning. gemini-2.5-flash-native-audio-preview-12-2025
 Gemini 2.5 Flash TTS Fast and controllable text-to-speech for low-latency, cost-efficient applications and real-time assistants. gemini-2.5-flash-preview-tts
 Gemini 2.5 Pro TTS High-fidelity speech synthesis optimized for quality in structured workflows like podcasts and audiobooks. gemini-2.5-pro-preview-tts
+Nano Banana 3 Image generation and editing model with native alpha transparency, layer decomposition, and object segmentation across 1K, 2K, 4K, and 8K resolutions. gemini-nano-banana-3
 Nano Banana 2.1 High-efficiency image generation and editing model with improved visual quality, typography, and multi-turn consistency. gemini-nano-banana-2.1
 Nano Banana 2 High-efficiency production-scale visual creation, combining the intelligence of the Gemini 3 series with lightning-fast generation speeds. gemini-3.1-flash-image
 Nano Banana 2 Lite Our fastest and cheapest Gemini image model, engineered for velocity and scale where speed and cost are the primary operational constraints. Not optimized for multiple reference inputs or multi-turn sequential editing. gemini-3.1-flash-lite-image
 Nano Banana Pro A professional design engine with a reasoning core for studio-quality 4K visuals, complex layouts, and precise text rendering. gemini-3-pro-image
 Genie 4 Real-time interactive world generation streaming 24 fps 16:9 video with synchronized 48 kHz stereo audio over WebRTC and WebSockets. genie-4
 Gemini Omni Flash Fast video generation and editing up to 15 seconds with native audio, keyframe interpolation, and video extension. gemini-omni-1.2-flash
-gemini-omni-1.1-flash
 Nano Banana State-of-the-art native image generation and editing designed for fast, creative workflows. gemini-2.5-flash-image
 Imagen 4 (Shut down) Text-to-image model featuring fast and ultra-fast generation (shut down). imagen-4.0-generate
+lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) are deprecated and will shut down on December 15, 2026. Starting on that date, lyria-realtime-exp will no longer be available in the Gemini API or Google AI Studio. API requests to lyria-realtime-exp will fail and won't reroute automatically.
+Remove or disable calls to lyria-realtime-exp and the Live Music API before December 15, 2026. For non-real-time music generation, use the lyria-3.5 or lyria-3-clip-preview models. See Generate music with Lyria 3.5.
 Lyria 3.5 Our flagship music generation model, optimized for full-length songs with complex structural coherence. lyria-3.5
 Lyria 3 Clip Optimized for generating short musical clips, loops, and previews up to 30 seconds. lyria-3-clip-preview
 Lyria 3 Pro Previous generation music generation model for full-length songs. lyria-3-pro-preview
+Lyria RealTime (Deprecated) Deprecated experimental real-time streaming music generation model. This model will shut down on December 15, 2026, with no automatic rerouting. lyria-realtime-exp
 Gemini Deep Research An agentic model that autonomously plans and executes multi-step research across hundreds of sources to produce cited, interactive reports. deep-research-preview-04-2026
 Gemini Deep Research Max Maximum comprehensiveness for automated context gathering and synthesis across hundreds of sources. deep-research-max-preview-04-2026
 Antigravity Agent A general-purpose managed agent that autonomously plans, reasons, runs code, manages files, and browses the web inside a secure, isolated Linux sandbox. antigravity-preview-09-2026

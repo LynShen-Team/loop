@@ -13,7 +13,7 @@ $15.00 $15.00
 $15.00
 $16.50 $16.50
 $16.50
-Gemini 4 Neon Cyber
+Gemini 4 Neon Cyber Permissive
 $3.00 $0.15
 $3.75 ***
 $3.30 $0.165
@@ -287,6 +287,12 @@ $25.00
 * Gemini 2.0 Flash Live API: 25 tokens per second of audio (input/output), 258 tokens per second of video (input). Grounding with Google Search remains free of charge while Gemini 2.0 Flash Live API is in Preview.
 Price (/1M tokens)
 Price (/1M tokens) cached input tokens
+Gemini Nano Banana 3
+Input (text, image, video) [5]
+$1.50 $0.15
+$7.50
+Image Output [5]
+$30.00
 Gemini Nano Banana 2.1
 Input (text, image, video) [4]
 $1.50 $0.15
@@ -317,6 +323,7 @@ $120.00
 [2] Gemini 3.1 Flash Image charges 1120 tokens per input image, with approximate output image costs scaling by resolution: 747 tokens ($0.045) for 512 (roughly 0.25MP), 1120 tokens ($0.067) for 1K (roughly 1MP), 1680 tokens ($0.101) for 2K (roughly 4MP), and 2,520 tokens ($0.15) for 4K (roughly 16MP).
 [3] Gemini 3.1 Flash-Lite Image charges 1120 tokens per input image, and 1120 tokens ($0.034) for 1K (roughly 1MP) output images
 [4] Gemini Nano Banana 2.1 charges 1120 tokens per input image, with approximate output image costs scaling by resolution: 1120 tokens ($0.034) for 1K (roughly 1MP), 1680 tokens ($0.05) for 2K (roughly 4MP), and 3780 tokens ($0.113) for 4K (roughly 16MP). Gemini Nano Banana 2.1 does not support Flex
+[5] Gemini Nano Banana 3 charges 1120 tokens per input image, with approximate output image costs scaling by resolution: 1120 tokens ($0.034) for 1K (roughly 1MP), 1680 tokens ($0.05) for 2K (roughly 4MP), 3780 tokens ($0.113) for 4K (roughly 16MP), 11340 tokens ($0.34) for 8K (roughly 67MP). Each layer in Layer decomposition and SVG Layering features count as separate images. Gemini Nano Banana 3 …
 Includes 5,000 Grounding Queries per month at no charge, aggregated across all Gemini 3 models.
 Grounding Queries exceeding those limits are billed at $14 per 1,000 Grounding Queries. Please contact your account team if you require more than 1 million Grounding Prompts per day.
 A “Grounding Prompt” is an End User prompt that Customer submits to Gemini for which Gemini makes one or more queries to a Google web index (each a “Grounding Query”) . You will be charged for each individual Grounding Query performed. Billing will start January 5, 2026.
@@ -330,6 +337,7 @@ Text input is charged by every 1,000 characters of input (prompt) and every 1,00
 Characters are counted by UTF-8 code points and white space is excluded from the count, resulting in approximately 4 characters per token.
 At the end of each billing cycle, fractions of one cent ($0.01) are rounded to one cent. Media input is charged per image or per second (video).
 If your request fails with a 400 or 500 error, you won't be charged for the tokens used.
+Gemini 3.8 TTS
 Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS
 Gemini 3.8 Flash TTS (Preview)*
 Through December 31, 2026
@@ -488,12 +496,20 @@ Gemini Embedding models are billed per 1,000 tokens.
 Non-Gemini text embedding models are billed per 1,000 characters.
 Price (/1M tokens)
 Gemini ER 2.0*
-through December 31, 2026
+(through December 31, 2026)
 $1.00 $0.10
 $5.00
 Gemini ER 2.0
 (Starting January 1, 2027)
 $2.00 $0.20
+$10.00
+Gemini Robotics-ER 2 Streaming (Live API) – Preview
+(through December 31, 2026*)
+$1.00
+$5.00
+Gemini Robotics-ER 2 Streaming (Live API) – Preview
+(starting January 1, 2027)
+$2.00
 $10.00
 * Promotional pricing provided through 50% credits back on net spend on select models within a given period.
 Token Price /1M (USD)
@@ -638,7 +654,7 @@ AlphaGenome 2 (Managed MaaS)
 $0.10 / 1,000 count
 Machine types can have multiple GPUs, and the self-deployed model access price applies per GPU and per hour: a machine type with 4 GPUs running AlphaFold 3 for one hour incurs a model access price of $8.
 For AlphaGenome 2 (Managed MaaS), 1 Science Token equals 1,000 input base pairs, rounded up per request (for example, 16,384 bp = 17 Science Tokens; 1,048,576 bp = 1,049 Science Tokens).
-Generative AI on Agent Platform charges by every 1,000 characters of input (prompt) and every 1,000 characters of output (response). Characters are counted by UTF-8 code points and white space is excluded from the count. During the Preview stage, charges are 100% discounted. Prediction requests that lead to filtered responses are charged for the input only. At the end of each billing cycle, fracti …
+Generative AI on Gemini Platform charges by every 1,000 characters of input (prompt) and every 1,000 characters of output (response). Characters are counted by UTF-8 code points and white space is excluded from the count. During the Preview stage, charges are 100% discounted. Prediction requests that lead to filtered responses are charged for the input only. At the end of each billing cycle, fract …
 Price /1k tokens (USD)
 $0.00025
 $0.0005

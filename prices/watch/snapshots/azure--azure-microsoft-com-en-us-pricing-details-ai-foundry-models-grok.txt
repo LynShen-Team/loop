@@ -4,11 +4,10 @@ West US 2
 West US 3
 Australia Central 2
 Managed Compute in Microsoft Foundry Models gives you dedicated GPU infrastructure to deploy and run open-source and custom AI models on enterprise-grade GPUs, without managing the underlying hardware. Choose from A100, H100, H200, and MI300 GPU families, scale automatically with your traffic, and pay only for what you use.
-GPU Price/1 Compute Hour
-Managed A100 80G Global $3.95
-Managed H100 Global $7.91
-Managed H200 Global $9.10
-Managed MI300 Global $7.91
+Managed A100 80G $3.95/1 Compute Hour $4.345/1 Compute Hour
+Managed H100 $7.91/1 Compute Hour $8.701/1 Compute Hour
+Managed H200 $9.10/1 Compute Hour $10.01/1 Compute Hour
+Managed MI300 $7.91/1 Compute Hour $8.701/1 Compute Hour
 Models Input (Per 1M tokens) Output (Per 1M tokens)
 Grok-3 Global $3 $15
 Grok-3 DataZone $3.30 $16.50

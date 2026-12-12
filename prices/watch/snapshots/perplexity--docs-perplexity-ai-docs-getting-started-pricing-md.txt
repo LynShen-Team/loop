@@ -14,7 +14,7 @@ The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` app
 | API | Price per 1K requests | Description |
 | **Search API** | \$5.00 | Ranked web results as JSON, with page text extracted into each result's `snippet`. No model, no generated answer, no token billing. Filter by domain, language, and date, and bias results by country. |
 | **Search API with [Fast Search](https://docs.perplexity.ai/docs/search/fast-search.md)** | \$1.00 | Lower-latency results in the same response format. Set `search_type: "fast"` |
-Search API cost = successful requests ÷ 1,000 × the price per 1K requests.
+Search API cost = successful requests ÷ 1,000 × the price per 1K requests. The amount of page text set by `max_tokens_per_page` does not change the price.
 | One `POST /search` with one query, up to 20 results | 1 | \$5.00 ÷ 1,000 = \$0.005 |
 | One `POST /search` with one query and `search_type: "fast"` | 1 | \$1.00 ÷ 1,000 = \$0.001 |
 | One `POST /search` with a `query` array of five queries | 1 | \$0.005 (standard) or \$0.001 (Fast Search) |

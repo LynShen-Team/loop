@@ -15,10 +15,7 @@ $2 / input MTok
 $10 / output MTok
 From $0.10 / input MTok
 From $0.50 / output MTok
-claude-fable-5-2
-claude-opus-5-5
-claude-sonnet-5-5
-claude-haiku-5-5
+Claude API ID claude-fable-5-2 claude-opus-5-5 claude-sonnet-5-5 claude-haiku-5-5
 Context window 1M tokens 1M tokens 1M tokens 1M tokens
 Max output 128K tokens 128K tokens 128K tokens 128K tokens
 Reliable knowledge cutoff Jun 2026 Jun 2026 Jun 2026 Jun 2026
@@ -131,5 +128,6 @@ field, which names the model line it belongs to. Claude Opus 4.5 and Claude Opus
 , which reports whether the model accepts thinking: {type: "disabled"}, the setting that turns thinking off. supported is false when the model rejects "disabled" with a 400 error, and true on a model that doesn’t support thinking. Even when supported is true, the API can still reject a "disabled" request for another reason. One such reason is an effort level that the model doesn’t allow with think …
 , which reports whether the model accepts thinking: {type: "between_tools"}, the setting that turns off up-front thinking. supported is false when the model rejects "between_tools" with a 400 error. Even when supported is true, the API can still reject a "between_tools" request for another reason, such as an effort level that the model doesn’t allow with "between_tools". For Claude Sonnet 5.5, for …
 capability is a different check. It reports whether code that Claude runs in the code execution tool can call the request’s other tools, as in programmatic tool calling. For Claude Haiku 4.5, for example, the Models API reports server_tools.code_execution.supported as true and code_execution.supported as false.
+Each model’s capabilities object also includes async_tools, which reports whether the model supports async tools. With async tools, you answer a slow tool call right away and send its result later. When async_tools.supported is false, a request returns a 400 error if it has the wait_20261101 tool or a tool_result block with status: "running". Even when supported is true, the API can still reject s …
 /v1/models
 Output quality: When migrating from a previous model generation, you might notice larger improvements in overall performance. If you’re on Claude Opus 5 or earlier, see the Claude Opus 5.5 migration guide.

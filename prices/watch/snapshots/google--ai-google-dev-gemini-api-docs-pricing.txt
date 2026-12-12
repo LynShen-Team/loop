@@ -1,4 +1,5 @@
 check_circle Batch API (50% cost reduction)
+Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See Upcoming Gemini 4 caching and pricing changes.
 Gemini 4 Carbon
 gemini-4-carbon
 Our most capable reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long-decode generation up to 1M tokens.
@@ -45,6 +46,20 @@ Feature Free Tier Paid Tier, per 1M tokens in USD
 Input price Free of charge $3.50 or $0.0053/min* (audio)
 Output price Free of charge $21.00 or $0.0315/min* (audio)
 * Billing is based on total input and output audio token consumption, calculated at a rate of 25 tokens per second of audio, equating to an effective price of approximately $0.0368 per minute.
+Gemini Transcribe 1
+gemini-transcribe-1
+Speech-to-text model for pre-recorded audio up to 8 hours with word-level timestamps, 8-speaker diarization, 1,000-term custom vocabulary, and Smart transcription across up to 93 languages.
+Feature Free Tier Paid Tier, per 1M tokens in USD
+Input price Free of charge $1.25 or $0.0019/min* (audio)
+Output price Free of charge $7.50 or $0.0013/min* (text)
+* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of approximately $0.0032 per min ($0.19 per hour) for Gemini Transcribe 1.
+Gemini Transcribe Live 1
+gemini-transcribe-live-1
+Low-latency streaming speech-to-text model on the Live API supporting 8 kHz and 16 kHz PCM audio, 1,000-term custom vocabulary, and Smart transcription across 88 languages.
+Feature Free Tier Paid Tier, per 1M tokens in USD
+Input price Free of charge $2.50 or $0.0038/min* (audio)
+Output price Free of charge $15.00 or $0.0026/min* (text)
+* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of approximately $0.0064 per min ($0.38 per hour) for Gemini Transcribe Live 1.
 Gemini 4 Argon
 gemini-4-argon
 Gemini 4 Argon (gemini-4-argon) is deprecated. Effective December 15, 2026, it will no longer be available to select in Google AI Studio. API requests to gemini-4-argon will automatically route to Gemini 4 Carbon (gemini-4-carbon) at Gemini 4 Carbon rates. For faster responses and lower per-turn token spend, consider Gemini 4 Neon (gemini-4-neon).
@@ -82,18 +97,20 @@ $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
 $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
 Grounding with Google Search* Not available** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).
 Grounding with Google Maps Not available** 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.
-Gemini 3.5 Transcribe Live
-gemini-3.5-transcribe-live
-Feature Free Tier Paid Tier, per 1M tokens in USD
-Input price Free of charge $3.50 or $0.005/min* (audio)
-Output price (including thinking tokens) Free of charge $21.00 or $0.004/min* (text)
-* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of ~$0.009 per min for Live Transcribe.
 Gemini 3.5 Transcribe
 gemini-3.5-transcribe
+Previous-generation speech-to-text model. We recommend upgrading to Gemini Transcribe 1.
 Feature Free Tier Paid Tier, per 1M tokens in USD
 Input price Free of charge $2.00 or $0.003/min* (audio)
 Output price (including thinking tokens) Free of charge $12.00 or $0.002/min* (text)
 * Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of ~$0.005 per min for Transcribe.
+Gemini 3.5 Transcribe Live
+gemini-3.5-transcribe-live
+Previous-generation streaming speech-to-text model. We recommend upgrading to Gemini Transcribe Live 1.
+Feature Free Tier Paid Tier, per 1M tokens in USD
+Input price Free of charge $3.50 or $0.005/min* (audio)
+Output price (including thinking tokens) Free of charge $21.00 or $0.004/min* (text)
+* Estimated pricing is based on 25 audio tokens per second for input and 175 text tokens per minute for output, for an effective blended rate of ~$0.009 per min for Live Transcribe.
 Gemini 3.5 Flash-Lite
 gemini-3.5-flash-lite
 Feature Free Tier Paid Tier, per 1M tokens in USD
@@ -119,14 +136,6 @@ Input price Not available $1.50 (text / image / video)
 Output price (including thinking tokens) Not available $9.00 (text)
 $12.00 (video)*
 * Billing is based on total output token consumption, calculated at a rate of 5,792 tokens per second of 720p video. Under Standard pricing ($12.00 per 1M tokens), this equates to an effective price of approximately $0.07 per second (~$0.70 for a 10s clip, ~$1.04 for a 15s clip; $0.023/s for 360p at 1,931 tokens/s; $0.104/s for 1080p with upsampling at 8,688 tokens/s; and $0.209/s for 4K with upsa …
-Gemini Omni 1.1 Flash
-gemini-omni-1.1-flash
-Effective December 3, 2026, all API requests to gemini-omni-1.1-flash automatically route to gemini-omni-1.2-flash and are billed at gemini-omni-1.2-flash rates.
-Feature Free Tier Paid Tier, per 1M tokens in USD
-Input price Not available $1.50 (text / image / video)
-Output price (including thinking tokens) Not available $9.00 (text)
-$17.50 (video)*
-* Billing is based on total output token consumption, calculated at a rate of 5,792 tokens per second of 720p video. Under Standard pricing, this equates to an effective price of approximately $0.10 per second.
 Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking, and Gemini 3.1 Flash Live Preview
 gemini-3.8-live, gemini-3.8-live-extended-thinking, gemini-3.1-flash-live-preview
 Feature Free Tier Paid Tier, per 1M tokens in USD
@@ -167,6 +176,19 @@ $0.40, prompts > 200k
 $4.50 / 1,000,000 tokens per hour (storage price)
 Grounding with Google Search* Not available** 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per day).
 Grounding with Google Maps Not available** 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.
+Gemini Nano Banana 3 🍌
+gemini-nano-banana-3
+An image generation and conversational editing model featuring native alpha transparency, layer decomposition, object segmentation, search-grounded generation, and configurable thinking across 1K, 2K, 4K, and 8K resolutions.
+Feature Free Tier Paid Tier, per 1M tokens in USD
+Input price Not available $1.50 (text/image/video)
+Output price Not available $7.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K image,
+$0.0504 per 2K image,
+$0.113 per 4K image,
+and $0.3402 per 8K image.
+Grounding with Google Web and Image Search** Not available 5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a daily cap of 1,500 requests per day).
+* Image output is priced at $30 per 1,000,000 tokens (Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K (1024x1024px) consume 1,120 tokens ($0.0336 per image for Standard, $0.0168 for Batch). Output images at 2K (2048x2048px) consume 1,680 tokens ($0.0504 per image for Standard, $0.0252 for Batch). Output images at 4K (4096x4096px) consume 3,780 tokens ($0.113 per image for Stand …
 Gemini Nano Banana 2.1 🍌
 gemini-nano-banana-2.1
 An update to Nano Banana 2 (Gemini 3.1 Flash Image), built for high-efficiency image generation and conversational editing with improved visual quality, multi-turn character consistency, accurate text rendering, and search-grounded generation across 1K, 2K, and 4K resolutions.
@@ -353,19 +375,21 @@ Gemini 4 Neon
 Gemini 4 Hydrogen
 Gemini 4 Live
 Gemini 4 Live Translate
+Gemini Transcribe 1
+Gemini Transcribe Live 1
 Gemini 4 Argon
 Gemini 3.8 Flash
 Gemini 3.6 Flash
-Gemini 3.5 Transcribe Live
 Gemini 3.5 Transcribe
+Gemini 3.5 Transcribe Live
 Gemini 3.5 Flash-Lite
 Genie 4
 Gemini Omni 1.2 Flash
-Gemini Omni 1.1 Flash
 Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking, and Gemini 3.1 Flash Live Preview
 Gemini 3.5 Live Translate
 Gemini 3.1 Flash-Lite
 Gemini 3.1 Pro Preview
+Gemini Nano Banana 3 🍌
 Gemini Nano Banana 2.1 🍌
 Gemini 3.1 Flash Image (Nano Banana 2) 🍌
 Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌

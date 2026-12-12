@@ -431,9 +431,9 @@ FLUX.1-Kontext-pro Image generation
 FLUX-1.1-pro Image generation
 - BFL service provider API: <resource-name>/providers/blackforestlabs/v1/flux-pro-1.1?api-version=preview - Input: text (5,000 tokens and 1 image)
 i,ii Support for multiple reference images is available for FLUX.2 [pro] (Preview) and FLUX.2 [flex] (Preview) by using the API, but not in the playground.
-Cohere-parse-v5
-Cohere-rerank-v5-pro
-Cohere-rerank-v5-fast
+Cohere-parse-v5 image-to-text - Input: images, tables, and forms
+Cohere-rerank-v5-pro text classification (rerank) - Input: text
+Cohere-rerank-v5-fast text classification (rerank) - Input: text
 Cohere-rerank-v4.0-pro text classification (rerank) - Input: text
 Cohere-rerank-v4.0-fast text classification (rerank) - Input: text
 Cohere-command-a-plus-05-2026
@@ -441,9 +441,9 @@ Cohere-command-a-plus-05-2026
 - Output: text (64,000 tokens)
 Cohere-command-a chat-completion - Input: text (131,072 tokens)
 - Output: text (8,182 tokens)
-Cohere-Embed-V5-Fast
+Cohere-Embed-V5-Fast embeddings - Input: text, images, fused text + image
 - Output: Vector (2048, 1536, 1024, 768, 512, 256 dim.)
-Cohere-Embed-V5-Pro
+Cohere-Embed-V5-Pro embeddings - Input: text, images, fused text + image
 - Output: Vector (2048, 1536, 1024, 768, 512, 256 dim.)
 embed-v-4-0 embeddings - Input: text (512 tokens) and images (2MM pixels)
 - Output: Vector (256, 512, 1024, 1536 dim.)

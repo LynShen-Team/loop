@@ -1,6 +1,5 @@
-Grok 4.7
-Image Quality Model Retirement (Nov 2, 2026)
-Model Retirement (May 15, 2026)
+Grok 4.7Latest
+Grok 4.7 Fast pricing (Grok Build only)
 Meet grok-4.7
 Prices per 1M tokens
 grok-4.7
@@ -13,15 +12,6 @@ grok-4.5
 Long context ≥ 200k tokens
 500k $2.00 $0.30 $6.00 $4.00 $0.60 $12.00
 grok-4.3
-Long context ≥ 200k tokens
-1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00
-grok-4.20-multi-agent-0309
-Long context ≥ 200k tokens
-1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00
-grok-4.20-0309-reasoning
-Long context ≥ 200k tokens
-1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00
-grok-4.20-0309-non-reasoning
 Long context ≥ 200k tokens
 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00
 Requests sent to the US regional endpoint run inference in the United States; their token usage is billed at 1.1x the global token rates, a 10% premium.
@@ -56,7 +46,7 @@ $0.08 / min ($4.80 / hr)
 $0.004 / text input
 Speech to Text $0.10 / hr (REST), $0.20 / hr (Streaming)
 Text to Speech $15.00 / 1M chars
-Tool Tool Name Description Cost / 1k Calls
+Tool Tool name Description Cost / 1k calls
 Search the internet and browse web pages $5
 $5 / 1k posts
 $10 / 1k profiles
@@ -69,18 +59,18 @@ grok-4.7
 grok-4.6
 grok-4.5
 grok-4.3
+grok-4.20-multi-agent-0309
 grok-4.20-0309-reasoning
 grok-4.20-0309-non-reasoning
-grok-4.20-multi-agent-0309
 20%
 Priority Processing gives text requests higher scheduling priority for lower latency. Priority requests are billed at a 2x premium over standard rates.
 Token pricing Standard rates 2x standard rates
 The 2x multiplier applies to all token types — input, output, cached, and reasoning. Prompt caching discounts are applied before the multiplier.
-Grok 4.7 Fast pricing (Cursor and Grok Build only)
-Grok 4.7 Fast is the same Grok 4.7 model served on faster infrastructure. It costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Cursor and Grok Build, and is billed through your plan there. It is not available on the public Grok API, and Grok Build's free tier does not include it.
+Grok 4.7 Fast pricing (Grok Build only)
+Grok 4.7 Fast is the same Grok 4.7 model served on faster infrastructure. It costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, and is billed through your plan there. It is not available on the public Grok API, and Grok Build's free tier does not include it.
 < 200k $4.00 / 1M $1.00 / 1M $12.00 / 1M
 ≥ 200k $6.00 / 1M $1.50 / 1M $18.00 / 1M
-Long-context rates apply once a request's prompt reaches 200k tokens. Cursor bills its own fast variant through your Cursor plan.
+Long-context rates apply once a request's prompt reaches 200k tokens. Grok Build bills its own fast variant through your plan.
 Requests sent to the US regional endpoint, https://us.api.x.ai/v1, run inference in the United States; their token usage is billed at 1.1x the global token rates, a 10% premium.
 Base URL https://api.x.ai/v1 https://us.api.x.ai/v1
 Token pricing Standard rates 1.1x standard rates
@@ -91,5 +81,3 @@ Collection storage $0.10 / GiB / day
 File downloads $0.20 / GiB downloaded
 Collection downloads $0.20 / GiB downloaded
 For violations that are caught before generation in the Responses API, we will charge a $0.05 usage guideline violation fee per request.
-Last updated: November 25, 2026
-Grok 4.7 Fast pricing (Cursor and Grok Build only)

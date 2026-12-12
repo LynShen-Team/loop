@@ -3,7 +3,8 @@ Meta ships seven model lines. [Muse Wonder](https://dev.meta.ai/docs/models#muse
 | `muse-wonder-1.0` | Text, image, video, audio, PDF | Text | 1,048,576 tokens |
 Muse Spark is Meta's model for agentic and coding work at scale, such as multi-step tool loops, software engineering assistants, and long-context reasoning. It comes in three versions, and Muse Spark 1.3 is recommended for new work.
 | `muse-spark-1.3`, `muse-spark-1.2`, `muse-spark-1.1` | Text, image, video, audio, PDF | Text | 1,048,576 tokens |
-| `muse-ember-1.0` | Text, image, video, audio, PDF | Text |
+Muse Ember is the efficient execution model in the Muse family, built for high-volume, repeated work: sub-agent tasks, tool calls, routing, and processing large collections of images, files, and records. It takes the same requests as Muse Spark at a lower price per token. Pair it with Muse Spark or Muse Wonder: the larger model plans, and Muse Ember handles the volume. It comes in two versions, an …
+| `muse-ember-1.1`, `muse-ember-1.0` | Text, image, video, audio, PDF | Text |
 | `muse-image-1.0` | Text, image | Image |
 Reach Muse Image two ways: the [Responses API](https://dev.meta.ai/docs/protocols/responses) for conversational, multi-turn editing, or the single-shot [`/v1/images/generations`](https://dev.meta.ai/docs/api-reference/images/create-image) and [`/v1/images/edits`](https://dev.meta.ai/docs/api-reference/images/edit-image) endpoints for one-off calls. See the [Image generation](https://dev.meta.ai/do …
 | `muse-voice-transcribe-1.0` | Audio | Text transcript |
