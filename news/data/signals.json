@@ -2032,6 +2032,18 @@
    "date_only": true
   },
   {
+   "id": "news:sdk-release:a8ce2ef9cc",
+   "type": "sdk-release",
+   "title": "v0.40.22",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T15:53:01Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-12T01:04:33Z"
+  },
+  {
    "id": "news:sdk-release:c955943d1d",
    "type": "sdk-release",
    "title": "Patch release v5.27.1",
@@ -9966,5 +9978,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T00:49:34Z"
+ "updated_at": "2026-12-12T01:04:38Z"
 }
