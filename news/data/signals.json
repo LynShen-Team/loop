@@ -1827,6 +1827,22 @@
    "seen_at": "2026-12-12T07:49:36Z"
   },
   {
+   "id": "news:discussion:25c64ac61d",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-12T06:31:16Z",
+   "source_url": "https://www.v2ex.com/t/1264108",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-12T10:04:23Z",
+   "metrics": {
+    "replies": 22,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:sdk-release:6ba382ffcf",
    "type": "sdk-release",
    "title": "b13209",
@@ -10132,5 +10148,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T09:49:43Z"
+ "updated_at": "2026-12-12T10:04:40Z"
 }
