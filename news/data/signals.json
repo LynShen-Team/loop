@@ -1863,6 +1863,22 @@
    "seen_at": "2026-12-12T03:04:31Z"
   },
   {
+   "id": "news:discussion:9ddd66700a",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra 到底咋样啊",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-12T01:57:52Z",
+   "source_url": "https://www.v2ex.com/t/1264062",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-12T09:19:19Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:f0dc001c4e",
    "type": "discussion",
    "title": "[友提] 这次 6.3 发布还附带送一次重置",
@@ -10116,5 +10132,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T09:04:39Z"
+ "updated_at": "2026-12-12T09:19:35Z"
 }
