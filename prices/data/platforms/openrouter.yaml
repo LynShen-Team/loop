@@ -724,8 +724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.31955
-        output: 1.5086
+        input: 0.30941
+        output: 1.5368
         cache_read: 0.24
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -3290,15 +3290,15 @@ models:
     canonical: alibaba/qwen3.8-27b
     status: active
     context_window: 1024000
-    max_output: 65536
+    max_output: 235929
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 1.35
-        cache_read: 0.018
+        input: 0.06
+        output: 1.96
+        cache_read: 0.059
       - tier: batch
         currency: USD
         input: 0.16
