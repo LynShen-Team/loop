@@ -6,8 +6,8 @@
     "page": "https://developers.openai.com/api/docs/deprecations"
   },
   "http": {
-    "etag": "W/\"05015ad3bd0f822739b9e527c53ab816\"",
-    "last_modified": "Fri, 11 Dec 2026 23:30:37 GMT"
+    "etag": "W/\"97d1cac83ad1303383b8b39c542afa6b\"",
+    "last_modified": "Sat, 12 Dec 2026 22:03:49 GMT"
   },
   "checked_at": "2026-12-12",
   "records": [
@@ -191,13 +191,14 @@
       "first_seen": "2026-12-01"
     },
     {
-      "key": "gpt-4o-2024-08-06",
+      "key": "gpt-4o",
       "kind": "model",
       "models": [
+        "gpt-4o",
         "gpt-4o-2024-08-06",
         "gpt-4o-2024-11-20"
       ],
-      "label": "GPT-4o",
+      "label": null,
       "state": "deprecated",
       "announced": "2026-10-14",
       "shutdown": "2027-01-14",
@@ -208,15 +209,16 @@
       "replacement_text": null,
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-12"
     },
     {
-      "key": "gpt-4o-mini-2024-07-18",
+      "key": "gpt-4o-mini",
       "kind": "model",
       "models": [
+        "gpt-4o-mini",
         "gpt-4o-mini-2024-07-18"
       ],
-      "label": "GPT-4o mini",
+      "label": null,
       "state": "deprecated",
       "announced": "2026-10-14",
       "shutdown": "2027-01-14",
@@ -227,15 +229,16 @@
       "replacement_text": null,
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-12"
     },
     {
-      "key": "gpt-4.1-2025-04-14",
+      "key": "gpt-4.1",
       "kind": "model",
       "models": [
+        "gpt-4.1",
         "gpt-4.1-2025-04-14"
       ],
-      "label": "GPT-4.1",
+      "label": null,
       "state": "deprecated",
       "announced": "2026-10-14",
       "shutdown": "2027-01-14",
@@ -246,15 +249,16 @@
       "replacement_text": null,
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-12"
     },
     {
-      "key": "gpt-4.1-mini-2025-04-14",
+      "key": "gpt-4.1-mini",
       "kind": "model",
       "models": [
+        "gpt-4.1-mini",
         "gpt-4.1-mini-2025-04-14"
       ],
-      "label": "GPT-4.1 mini",
+      "label": null,
       "state": "deprecated",
       "announced": "2026-10-14",
       "shutdown": "2027-01-14",
@@ -265,7 +269,7 @@
       "replacement_text": null,
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-12"
     },
     {
       "key": "gpt-realtime",
