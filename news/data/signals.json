@@ -2075,6 +2075,23 @@
    "seen_at": "2026-12-11T22:49:27Z"
   },
   {
+   "id": "news:discussion:10a694f1ba",
+   "type": "discussion",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-11T22:04:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=50859956",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-12T21:34:29Z",
+   "metrics": {
+    "points": 66,
+    "comments": 72,
+    "link": "https://news.ycombinator.com/item?id=50859956"
+   }
+  },
+  {
    "id": "news:discussion:bf51244c08",
    "type": "discussion",
    "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
@@ -10288,5 +10305,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T21:19:39Z"
+ "updated_at": "2026-12-12T21:34:54Z"
 }
