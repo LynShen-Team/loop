@@ -65,8 +65,8 @@ Allow your usage period to reset before continuing to use Claude Code.
 Monitor your remaining allocation using the /status command.
 Opting out of API credits for Claude Code
 If you prefer to prevent the API credit option from appearing entirely:
-Run claude logout in your terminal.
-Run claude login and authenticate using only your Pro, Max, or Ultra plan credentials.
+Run claude auth logout in your terminal.
+Run claude auth login and authenticate using only your Pro, Max, or Ultra plan credentials.
 Avoid adding any Claude Console credentials during the login process.
 This ensures Claude Code will only use your plan allocation and you won't be prompted to use API credits when you reach your limits.
 Managing auto-reload settings
