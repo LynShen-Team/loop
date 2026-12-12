@@ -1809,6 +1809,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:6ba382ffcf",
+   "type": "sdk-release",
+   "title": "b13209",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T03:57:21Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-12T04:34:44Z"
+  },
+  {
    "id": "news:sdk-release:6c67026435",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.69",
@@ -10002,5 +10014,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T04:19:37Z"
+ "updated_at": "2026-12-12T04:34:52Z"
 }
