@@ -2,6 +2,57 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:openai/gpt63astrahealthcare",
+   "canon": "gpt63astrahealthcare",
+   "name": "gpt-6.3-astra-healthcare",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-12T14:34:17Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-12T14:34:17Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:openai/gpt6lunahealthcare",
+   "canon": "gpt6lunahealthcare",
+   "name": "gpt-6-luna-healthcare",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-12T14:34:17Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-12T14:34:17Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:openai/gpt61terrahealthcare",
+   "canon": "gpt61terrahealthcare",
+   "name": "gpt-6.1-terra-healthcare",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-12T14:34:17Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-12T14:34:17Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:openai/gpt63",
    "canon": "gpt63",
    "name": "GPT-6.3",
@@ -10172,5 +10223,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T14:19:37Z"
+ "updated_at": "2026-12-12T14:34:36Z"
 }
