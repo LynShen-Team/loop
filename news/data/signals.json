@@ -21,6 +21,12 @@
      "class": "official",
      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
      "seen_at": "2026-12-11T19:46:27Z"
+    },
+    {
+     "source": "v2ex",
+     "class": "forum",
+     "url": "https://www.v2ex.com/t/1264041",
+     "seen_at": "2026-12-11T19:54:03Z"
     }
    ]
   },
@@ -1941,6 +1947,22 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-11T20:34:35Z"
+  },
+  {
+   "id": "news:discussion:82e00d63ce",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra 发布，全面升级",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T19:54:03Z",
+   "source_url": "https://www.v2ex.com/t/1264041",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-12T08:04:19Z",
+   "metrics": {
+    "replies": 21,
+    "node": "openai"
+   }
   },
   {
    "id": "news:sdk-release:c4029cbff4",
@@ -10094,5 +10116,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T07:53:36Z"
+ "updated_at": "2026-12-12T08:04:36Z"
 }
