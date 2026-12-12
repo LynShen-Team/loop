@@ -1986,6 +1986,18 @@
    }
   },
   {
+   "id": "news:sdk-release:29f784a865",
+   "type": "sdk-release",
+   "title": "0.177.3",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-11T23:28:18Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-12T16:04:21Z"
+  },
+  {
    "id": "news:sdk-release:79372ca504",
    "type": "sdk-release",
    "title": "langchain-fireworks==1.8.1",
@@ -10223,5 +10235,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T15:49:40Z"
+ "updated_at": "2026-12-12T16:04:34Z"
 }
