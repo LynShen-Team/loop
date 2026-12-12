@@ -1845,6 +1845,22 @@
    "seen_at": "2026-12-12T03:04:31Z"
   },
   {
+   "id": "news:discussion:f0dc001c4e",
+   "type": "discussion",
+   "title": "[友提] 这次 6.3 发布还附带送一次重置",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T01:29:53Z",
+   "source_url": "https://www.v2ex.com/t/1264056",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-12T05:19:31Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:sdk-release:79372ca504",
    "type": "sdk-release",
    "title": "langchain-fireworks==1.8.1",
@@ -10014,5 +10030,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-12T05:04:39Z"
+ "updated_at": "2026-12-12T05:19:48Z"
 }
