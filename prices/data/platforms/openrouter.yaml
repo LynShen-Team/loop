@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.36011
+        input: 0.33983
         output: 1.5086
         cache_read: 0.24
     sources:
@@ -781,15 +781,23 @@ models:
     canonical: deepseek/deepseek-flash
     status: active
     context_window: 1048576
-    max_output: 943718
+    max_output: 393216
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.045
-        output: 0.25
-        cache_read: 0.0025
+        input: 0.15
+        output: 0.6
+        cache_read: 0.003
+        when:
+          time: UTC Sat-Sun all day; Mon-Fri 00:00-01:00; Mon-Fri 04:00-06:00; Mon-Fri 10:00-24:00
+      - currency: USD
+        input: 0.3
+        output: 1.2
+        cache_read: 0.006
+        when:
+          time: UTC Mon-Fri 01:00-04:00; Mon-Fri 06:00-10:00
       - tier: batch
         currency: USD
         input: 0.035
@@ -799,7 +807,7 @@ models:
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017
     verified: 2026-12-12
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
 
   - id: google/gemini-2.5-flash-lite
     name: Gemini 2.5 Flash Lite
@@ -3282,15 +3290,15 @@ models:
     canonical: alibaba/qwen3.8-27b
     status: active
     context_window: 1024000
-    max_output: 65536
+    max_output: 235929
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 1.35
-        cache_read: 0.018
+        input: 0.06
+        output: 1.96
+        cache_read: 0.059
       - tier: batch
         currency: USD
         input: 0.16
