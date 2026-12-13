@@ -1898,6 +1898,22 @@
    }
   },
   {
+   "id": "news:discussion:2fd0fc8e25",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra 太好用了，13 号的重置卡都忘记用了。",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-13T05:15:38Z",
+   "source_url": "https://www.v2ex.com/t/1264266",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-13T16:34:30Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:875892275a",
    "type": "discussion",
    "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
@@ -10534,5 +10550,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T16:19:37Z"
+ "updated_at": "2026-12-13T16:34:44Z"
 }
