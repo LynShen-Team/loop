@@ -1882,6 +1882,22 @@
    }
   },
   {
+   "id": "news:discussion:21161f496f",
+   "type": "discussion",
+   "title": "为什么全是讨论 gpt 没有 Claude",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-13T06:44:28Z",
+   "source_url": "https://www.v2ex.com/t/1264283",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-13T16:19:21Z",
+   "metrics": {
+    "replies": 23,
+    "node": "programmer"
+   }
+  },
+  {
    "id": "news:discussion:875892275a",
    "type": "discussion",
    "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
@@ -10518,5 +10534,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T16:04:33Z"
+ "updated_at": "2026-12-13T16:19:37Z"
 }
