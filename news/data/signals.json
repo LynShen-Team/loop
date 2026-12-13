@@ -1866,6 +1866,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:ffcfa66953",
+   "type": "discussion",
+   "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-13T14:02:59Z",
+   "source_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+   "source": "devto",
+   "class": "forum",
+   "seen_at": "2026-12-13T15:04:23Z",
+   "metrics": {
+    "reactions": 30,
+    "comments": 0
+   }
+  },
+  {
    "id": "news:discussion:875892275a",
    "type": "discussion",
    "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
@@ -1879,6 +1895,22 @@
    "metrics": {
     "replies": 20,
     "node": "promotions"
+   }
+  },
+  {
+   "id": "news:discussion:3c3cf4cc68",
+   "type": "discussion",
+   "title": "用 6.3 跑了 2 个游戏，pro 开 fast 蹬，额度差不多 30%左右，来看看效果吧",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-13T02:33:48Z",
+   "source_url": "https://www.v2ex.com/t/1264236",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-13T15:04:21Z",
+   "metrics": {
+    "replies": 21,
+    "node": "openai"
    }
   },
   {
@@ -10486,5 +10518,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T14:50:07Z"
+ "updated_at": "2026-12-13T15:04:39Z"
 }
