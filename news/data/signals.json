@@ -1866,6 +1866,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:875892275a",
+   "type": "discussion",
+   "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-13T03:37:53Z",
+   "source_url": "https://www.v2ex.com/t/1264250",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-13T06:04:21Z",
+   "metrics": {
+    "replies": 20,
+    "node": "promotions"
+   }
+  },
+  {
    "id": "news:discussion:3d2f5655d0",
    "type": "discussion",
    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
@@ -10418,5 +10434,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T05:49:40Z"
+ "updated_at": "2026-12-13T06:04:39Z"
 }
