@@ -10109,6 +10109,58 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:44b798c609",
+   "type": "release-note",
+   "title": "We’ve released new versions of the client SDKs and the ant CLI that send API version 2026-10-21 by default: Python SDK 2.0.0, TypeScrip…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-13T07:19:24Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:3df1b393a1",
+   "type": "release-note",
+   "title": "The new SDK and CLI versions also have breaking changes that don’t depend on the API version, and they are licensed under Apache 2.0 instea…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-13T07:19:24Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:350768fb28",
+   "type": "release-note",
+   "title": "Inference hooks are out of beta for Claude Enterprise organizations.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-20T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-13T07:19:24Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:4542d675c5",
+   "type": "release-note",
+   "title": "We’ve launched user profiles, so you can tell Anthropic which of your end customers each API request is for.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-20T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-13T07:19:24Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:d6fa79b2e3",
    "type": "release-note",
    "title": "MiniMax M3.1 Flash",
@@ -10434,5 +10486,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T07:04:42Z"
+ "updated_at": "2026-12-13T07:19:50Z"
 }
