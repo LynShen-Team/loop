@@ -1765,9 +1765,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.05
-        output: 0.16
-        cache_read: 0.01
+        input: 0.02
+        output: 0.09
+        cache_read: 0.005
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3.5-lightning
     verified: 2026-12-13
