@@ -1866,6 +1866,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:565cbd0235",
+   "type": "article",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent…",
+   "provider": null,
+   "published_at": "2026-12-13T22:16:51Z",
+   "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-13T22:19:30Z"
+  },
+  {
    "id": "news:article:0af1dc4a77",
    "type": "article",
    "title": "Claude users’ biggest request is AI safety",
@@ -10586,5 +10598,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T22:04:35Z"
+ "updated_at": "2026-12-13T22:19:37Z"
 }
