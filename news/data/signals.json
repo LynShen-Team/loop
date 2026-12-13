@@ -1866,6 +1866,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:0af1dc4a77",
+   "type": "article",
+   "title": "Claude users’ biggest request is AI safety",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "provider": null,
+   "published_at": "2026-12-13T19:33:17Z",
+   "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-13T19:34:29Z"
+  },
+  {
+   "id": "news:sdk-release:104fe77692",
+   "type": "sdk-release",
+   "title": "b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-13T19:17:19Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-13T19:34:31Z"
+  },
+  {
    "id": "news:discussion:ffcfa66953",
    "type": "discussion",
    "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
@@ -10562,5 +10586,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T19:19:41Z"
+ "updated_at": "2026-12-13T19:34:37Z"
 }
