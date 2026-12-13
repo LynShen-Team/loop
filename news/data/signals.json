@@ -1866,6 +1866,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:3d2f5655d0",
+   "type": "discussion",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T22:48:46Z",
+   "source_url": "https://news.ycombinator.com/item?id=50870672",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-13T00:34:19Z",
+   "metrics": {
+    "points": 80,
+    "comments": 25,
+    "link": "https://math.mit.edu/~drew/erh/"
+   }
+  },
+  {
    "id": "news:discussion:06292a4575",
    "type": "discussion",
    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -10368,5 +10385,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T00:19:48Z"
+ "updated_at": "2026-12-13T00:34:34Z"
 }
