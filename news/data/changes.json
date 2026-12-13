@@ -1,10 +1,45 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-13T00:12:43Z",
+ "generated_at": "2026-12-13T02:42:48Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/moonshotai/kimi-k2.7-code:2026-12-13T02:42:48Z",
+   "type": "price-change",
+   "title": "OpenRouter: Kimi K2.7 Code price changed",
+   "title_zh": "OpenRouter：Kimi K2.7 Code 调价",
+   "summary": "input $0.63 → $0.8892, output $3.5 → $4.3, cache read $0.15 → $0.2099 (per 1M tokens).",
+   "summary_zh": "输入 $0.63 → $0.8892，输出 $3.5 → $4.3，缓存读取 $0.15 → $0.2099（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-13T02:42:48Z",
+   "source_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/moonshotai/kimi-k2.7-code",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.63,
+     "output": 3.5,
+     "cache_read": 0.15,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.8892,
+     "output": 4.3,
+     "cache_read": 0.2099,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4.1-flash:2026-12-13T00:12:43Z",
    "type": "price-change",
