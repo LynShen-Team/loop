@@ -1987,6 +1987,22 @@
    "seen_at": "2026-12-12T17:34:26Z"
   },
   {
+   "id": "news:discussion:3c75b061f9",
+   "type": "discussion",
+   "title": "突发！Gemini 更新支持地区名单，中国大陆赫然在列！",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T10:28:12Z",
+   "source_url": "https://www.v2ex.com/t/1264143",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-13T03:34:21Z",
+   "metrics": {
+    "replies": 20,
+    "node": "google"
+   }
+  },
+  {
    "id": "news:article:d95bfd4999",
    "type": "article",
    "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -10385,5 +10401,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T03:19:36Z"
+ "updated_at": "2026-12-13T03:34:35Z"
 }
