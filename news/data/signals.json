@@ -1900,6 +1900,23 @@
    }
   },
   {
+   "id": "news:discussion:248f91f31b",
+   "type": "discussion",
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T21:12:15Z",
+   "source_url": "https://news.ycombinator.com/item?id=50869666",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-13T05:04:20Z",
+   "metrics": {
+    "points": 60,
+    "comments": 62,
+    "link": "https://claude.com/pricing"
+   }
+  },
+  {
    "id": "news:discussion:b139771da9",
    "type": "discussion",
    "title": "OpenAI reportedly sees major revenue slowdown",
@@ -10401,5 +10418,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-13T04:49:39Z"
+ "updated_at": "2026-12-13T05:04:37Z"
 }
