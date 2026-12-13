@@ -1,10 +1,45 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-13T14:12:40Z",
+ "generated_at": "2026-12-13T16:12:38Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-4.7:2026-12-13T16:12:38Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 4.7 price changed",
+   "title_zh": "OpenRouter：GLM 4.7 调价",
+   "summary": "input $0.4 → $0.6, output $1.75 → $2.2, cache read $0.08 → $0.11 (per 1M tokens).",
+   "summary_zh": "输入 $0.4 → $0.6，输出 $1.75 → $2.2，缓存读取 $0.08 → $0.11（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-13T16:12:38Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-4.7",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-4.7",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.4,
+     "output": 1.75,
+     "cache_read": 0.08,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.6,
+     "output": 2.2,
+     "cache_read": 0.11,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4.1-flash:2026-12-13T14:12:40Z",
    "type": "price-change",
