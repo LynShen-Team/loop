@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:b850862439",
+   "type": "sdk-release",
+   "title": "v7.74.1",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-14T22:07:57Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T22:19:23Z"
+  },
+  {
    "id": "news:release-note:77dc384fc9",
    "type": "release-note",
    "title": "Decisions API: pplx-decider-flash-v1.2 sunset",
@@ -2558,6 +2570,18 @@
     "replies": 22,
     "node": "openai"
    }
+  },
+  {
+   "id": "news:sdk-release:ccd1d3f053",
+   "type": "sdk-release",
+   "title": "v7.74.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-12T04:27:41Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.74.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T22:19:23Z"
   },
   {
    "id": "news:article:c1b8a3c773",
@@ -11257,5 +11281,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T22:04:51Z"
+ "updated_at": "2026-12-14T22:19:42Z"
 }
