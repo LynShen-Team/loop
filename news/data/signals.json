@@ -1872,6 +1872,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:c1f8fdd120",
+   "type": "release-note",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT.",
+   "provider": "openai",
+   "published_at": "2026-12-14T17:19:18Z",
+   "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-14T17:19:18Z"
+  },
+  {
    "id": "news:article:08cb9a5706",
    "type": "article",
    "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -7423,6 +7435,18 @@
    "seen_at": "2026-12-02T05:53:45Z"
   },
   {
+   "id": "news:article:2a14063769",
+   "type": "article",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ acces…",
+   "provider": null,
+   "published_at": "2026-12-01T18:00:22Z",
+   "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-14T17:19:34Z"
+  },
+  {
    "id": "news:sdk-release:f809cfbe25",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.61",
@@ -7842,6 +7866,18 @@
    "source": "qbitai",
    "class": "media",
    "seen_at": "2026-12-02T05:53:46Z"
+  },
+  {
+   "id": "news:article:ae1699f31f",
+   "type": "article",
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.",
+   "provider": null,
+   "published_at": "2026-12-01T10:00:52Z",
+   "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "source": "nvidia-blog",
+   "class": "media",
+   "seen_at": "2026-12-14T17:19:34Z"
   },
   {
    "id": "news:article:09edaa2bf8",
@@ -10967,5 +11003,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T17:04:38Z"
+ "updated_at": "2026-12-14T17:19:40Z"
 }
