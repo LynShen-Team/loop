@@ -2163,6 +2163,18 @@
    }
   },
   {
+   "id": "news:release-note:e4baf24941",
+   "type": "release-note",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "provider": "openai",
+   "published_at": "2026-12-14T12:00:00Z",
+   "source_url": "https://openai.com/index/preserving-human-understanding",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-14T23:19:32Z"
+  },
+  {
    "id": "news:release-note:d9ad59a70d",
    "type": "release-note",
    "title": "DeepSeek-V4.1-Flash-1214 Update",
@@ -11293,5 +11305,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T23:04:38Z"
+ "updated_at": "2026-12-14T23:19:52Z"
 }
