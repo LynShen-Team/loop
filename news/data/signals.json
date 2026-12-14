@@ -1889,6 +1889,23 @@
    }
   },
   {
+   "id": "news:discussion:c7ab4f01f9",
+   "type": "discussion",
+   "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T12:06:02Z",
+   "source_url": "https://news.ycombinator.com/item?id=50888693",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-14T15:04:20Z",
+   "metrics": {
+    "points": 61,
+    "comments": 13,
+    "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   }
+  },
+  {
    "id": "news:release-note:d9ad59a70d",
    "type": "release-note",
    "title": "DeepSeek-V4.1-Flash-1214 Update",
@@ -10866,5 +10883,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T14:49:45Z"
+ "updated_at": "2026-12-14T15:04:49Z"
 }
