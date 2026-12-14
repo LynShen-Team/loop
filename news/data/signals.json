@@ -1901,6 +1901,18 @@
    "seen_at": "2026-12-14T19:04:33Z"
   },
   {
+   "id": "news:release-note:673be83948",
+   "type": "release-note",
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time.",
+   "provider": "openai",
+   "published_at": "2026-12-14T18:00:00Z",
+   "source_url": "https://openai.com/index/meet-skydive",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-14T19:19:33Z"
+  },
+  {
    "id": "news:release-note:c1f8fdd120",
    "type": "release-note",
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -11079,5 +11091,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T19:04:39Z"
+ "updated_at": "2026-12-14T19:19:53Z"
 }
