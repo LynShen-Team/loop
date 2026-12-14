@@ -1872,6 +1872,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:082941d04c",
+   "type": "sdk-release",
+   "title": "langchain-openai==1.8.10",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T16:37:36Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T16:49:28Z"
+  },
+  {
    "id": "news:discussion:2791442d8e",
    "type": "discussion",
    "title": "DeepSeek-v4.1-Flash-1214",
@@ -2381,6 +2393,18 @@
     "replies": 20,
     "node": "openai"
    }
+  },
+  {
+   "id": "news:sdk-release:612b7d98ab",
+   "type": "sdk-release",
+   "title": "langchain-openai==1.8.9",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-12T00:52:06Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T16:49:28Z"
   },
   {
    "id": "news:sdk-release:29f784a865",
@@ -10895,5 +10919,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T16:34:47Z"
+ "updated_at": "2026-12-14T16:49:35Z"
 }
