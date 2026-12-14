@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.865394
+        input: 0.85528
         output: 1.5228
         cache_read: 0.2
     sources:
@@ -3986,7 +3986,7 @@ models:
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.3
     verified: 2026-12-14
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). A free variant z-ai/glm-5.3:free is also listed.
 
   - id: z-ai/glm-5.3-flash
     name: GLM 5.3 Flash
