@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-14T15:42:34Z",
+ "generated_at": "2026-12-14T16:12:55Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-14T16:12:55Z",
+   "type": "price-change",
+   "title": "OpenRouter: DeepSeek V4 Pro 0423 price changed",
+   "title_zh": "OpenRouter：DeepSeek V4 Pro 0423 调价",
+   "summary": "input $0.774044 → $0.76402, output $1.5863 → $1.5028, cache read $0.2 → $0.21 (per 1M tokens).",
+   "summary_zh": "输入 $0.774044 → $0.76402，输出 $1.5863 → $1.5028，缓存读取 $0.2 → $0.21（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-14T16:12:55Z",
+   "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.774044,
+     "output": 1.5863,
+     "cache_read": 0.2,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.76402,
+     "output": 1.5028,
+     "cache_read": 0.21,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/nvidia/nemotron-3.5-lightning:2026-12-14T16:12:55Z",
+   "type": "price-change",
+   "title": "OpenRouter: Nemotron 3.5 Lightning price changed",
+   "title_zh": "OpenRouter：Nemotron 3.5 Lightning 调价",
+   "summary": "input $0.02 → $0.03, output $0.09 → $0.15, cache read $0.005 → $0.006 (per 1M tokens).",
+   "summary_zh": "输入 $0.02 → $0.03，输出 $0.09 → $0.15，缓存读取 $0.005 → $0.006（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-14T16:12:55Z",
+   "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/nvidia/nemotron-3.5-lightning",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.02,
+     "output": 0.09,
+     "cache_read": 0.005,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.03,
+     "output": 0.15,
+     "cache_read": 0.006,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-14T15:42:34Z",
    "type": "price-change",
