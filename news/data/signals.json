@@ -1901,6 +1901,23 @@
    "seen_at": "2026-12-14T17:19:18Z"
   },
   {
+   "id": "news:discussion:de5f1139a6",
+   "type": "discussion",
+   "title": "Gemini Agent",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T17:12:31Z",
+   "source_url": "https://news.ycombinator.com/item?id=50893169",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-14T18:49:22Z",
+   "metrics": {
+    "points": 75,
+    "comments": 46,
+    "link": "https://gemini.google/overview/agent/"
+   }
+  },
+  {
    "id": "news:article:08cb9a5706",
    "type": "article",
    "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -11050,5 +11067,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T18:34:41Z"
+ "updated_at": "2026-12-14T18:49:40Z"
 }
