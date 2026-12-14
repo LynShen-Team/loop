@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:8b694ad4b4",
+   "type": "sdk-release",
+   "title": "v0.40.23",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T20:48:44Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T20:49:38Z"
+  },
+  {
    "id": "news:sdk-release:bccb085b73",
    "type": "sdk-release",
    "title": "vertex-sdk-v1.2.1",
@@ -2898,6 +2910,58 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-12T07:19:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0314692108",
+   "type": "release-note",
+   "title": "Organization billing usage API now generally available",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-14T20:49:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:ffe127061e",
+   "type": "release-note",
+   "title": "Usage and fixed line items",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-14T20:49:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:eae7c7815e",
+   "type": "release-note",
+   "title": "Prorated fixed spend",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-14T20:49:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a8dd96784b",
+   "type": "release-note",
+   "title": "SDK support",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-14T20:49:33Z",
    "date_only": true
   },
   {
@@ -11144,5 +11208,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T20:34:41Z"
+ "updated_at": "2026-12-14T20:49:50Z"
 }
