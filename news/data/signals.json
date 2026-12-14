@@ -78,6 +78,12 @@
      "class": "forum",
      "url": "https://www.v2ex.com/t/1264041",
      "seen_at": "2026-12-11T19:54:03Z"
+    },
+    {
+     "source": "juejin",
+     "class": "forum",
+     "url": "https://juejin.cn/post/7717966830875017266",
+     "seen_at": "2026-12-12T04:08:49Z"
     }
    ]
   },
@@ -2198,6 +2204,23 @@
    "source": "qbitai",
    "class": "media",
    "seen_at": "2026-12-12T10:19:33Z"
+  },
+  {
+   "id": "news:discussion:0d90acb583",
+   "type": "discussion",
+   "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-12T04:08:49Z",
+   "source_url": "https://juejin.cn/post/7717966830875017266",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-14T02:04:31Z",
+   "metrics": {
+    "likes": 3,
+    "comments": 2,
+    "views": 803
+   }
   },
   {
    "id": "news:sdk-release:6ba382ffcf",
@@ -10598,5 +10621,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T01:49:39Z"
+ "updated_at": "2026-12-14T02:04:57Z"
 }
