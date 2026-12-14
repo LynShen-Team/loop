@@ -6,6 +6,17 @@
   },
   "incidents": [
     {
+      "id": "75c1fa86-4ae2-41f6-9f69-8b4e3a5520fd",
+      "title": "Vibe Work & Vibe Code Experiencing Service Degradation",
+      "url": "https://status.mistral.ai/incidents/75c1fa86-4ae2-41f6-9f69-8b4e3a5520fd",
+      "started_at": "2026-12-14T19:56:30Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "major",
+      "components": [],
+      "updated_at": "2026-12-14T20:20:26Z"
+    },
+    {
       "id": "1b9de1a8-6911-4d0c-87ec-f4793b04ce9a",
       "title": "Vibe web is degraded",
       "url": "https://status.mistral.ai/incidents/1b9de1a8-6911-4d0c-87ec-f4793b04ce9a",
