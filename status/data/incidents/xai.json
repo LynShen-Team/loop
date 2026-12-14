@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "ps_4ef1c61bf31169f0",
+      "title": "Elevated errors on GPT models",
+      "url": "https://status.x.ai/third-party-models/ps_4ef1c61bf31169f0",
+      "started_at": "2026-12-14T17:31:57Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "disruption",
+      "components": [
+        "Third-party Model Providers"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "ps_3e32036412245933",
       "title": "Grok Bot computer tool errors and delays",
       "url": "https://status.x.ai/grok-bot-computer/ps_3e32036412245933",
