@@ -2080,6 +2080,18 @@
    }
   },
   {
+   "id": "news:sdk-release:2d84f7f446",
+   "type": "sdk-release",
+   "title": "0.177.4",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-12T22:01:05Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T16:04:26Z"
+  },
+  {
    "id": "news:discussion:06292a4575",
    "type": "discussion",
    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -10883,5 +10895,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T15:49:39Z"
+ "updated_at": "2026-12-14T16:04:37Z"
 }
