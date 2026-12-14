@@ -1872,6 +1872,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:a1de4c02e1",
+   "type": "discussion",
+   "title": "claude 最近降智问题，有没有人遇到",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T01:57:42Z",
+   "source_url": "https://www.v2ex.com/t/1264420",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-14T05:49:31Z",
+   "metrics": {
+    "replies": 21,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:article:565cbd0235",
    "type": "article",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -10621,5 +10637,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T05:34:49Z"
+ "updated_at": "2026-12-14T05:49:43Z"
 }
