@@ -6,6 +6,17 @@
   },
   "incidents": [
     {
+      "id": "1b9de1a8-6911-4d0c-87ec-f4793b04ce9a",
+      "title": "Vibe web is degraded",
+      "url": "https://status.mistral.ai/incidents/1b9de1a8-6911-4d0c-87ec-f4793b04ce9a",
+      "started_at": "2026-12-14T14:01:55Z",
+      "resolved_at": null,
+      "severity": "critical",
+      "severity_raw": "critical",
+      "components": [],
+      "updated_at": "2026-12-14T14:07:05Z"
+    },
+    {
       "id": "c98f0978-bea6-4f0a-8916-d98c859c0d77",
       "title": "Latency regression resolved",
       "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77",
