@@ -1889,6 +1889,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:bccb085b73",
+   "type": "sdk-release",
+   "title": "vertex-sdk-v1.2.1",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-14T20:12:54Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T20:19:23Z"
+  },
+  {
+   "id": "news:sdk-release:169a34d80f",
+   "type": "sdk-release",
+   "title": "sdk-v1.21.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-14T20:12:50Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-14T20:19:23Z"
+  },
+  {
    "id": "news:article:352cdcb379",
    "type": "article",
    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -11120,5 +11144,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T20:04:37Z"
+ "updated_at": "2026-12-14T20:19:37Z"
 }
