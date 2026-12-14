@@ -2188,6 +2188,18 @@
    "seen_at": "2026-12-14T21:49:38Z"
   },
   {
+   "id": "news:release-note:d4fb3b75dd",
+   "type": "release-note",
+   "title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-14T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-14T23:04:27Z"
+  },
+  {
    "id": "news:discussion:a1de4c02e1",
    "type": "discussion",
    "title": "claude 最近降智问题，有没有人遇到",
@@ -11281,5 +11293,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T22:49:38Z"
+ "updated_at": "2026-12-14T23:04:38Z"
 }
