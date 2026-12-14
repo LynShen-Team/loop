@@ -1872,6 +1872,54 @@
  ],
  "posts": [
   {
+   "id": "news:article:08cb9a5706",
+   "type": "article",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "provider": null,
+   "published_at": "2026-12-14T17:00:04Z",
+   "source_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-14T17:04:32Z"
+  },
+  {
+   "id": "news:release-note:bded64d898",
+   "type": "release-note",
+   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+   "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+   "provider": "nvidia",
+   "published_at": "2026-12-14T17:00:00Z",
+   "source_url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "source": "nvidia-dev-blog",
+   "class": "official",
+   "seen_at": "2026-12-14T17:04:29Z"
+  },
+  {
+   "id": "news:article:d98f94693f",
+   "type": "article",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.",
+   "provider": null,
+   "published_at": "2026-12-14T17:00:00Z",
+   "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-14T17:04:31Z"
+  },
+  {
+   "id": "news:article:7742b7b7f1",
+   "type": "article",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "provider": null,
+   "published_at": "2026-12-14T17:00:00Z",
+   "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-14T17:04:31Z"
+  },
+  {
    "id": "news:sdk-release:082941d04c",
    "type": "sdk-release",
    "title": "langchain-openai==1.8.10",
@@ -10919,5 +10967,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T16:49:35Z"
+ "updated_at": "2026-12-14T17:04:38Z"
 }
