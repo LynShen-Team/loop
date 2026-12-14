@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:352cdcb379",
+   "type": "article",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+   "provider": null,
+   "published_at": "2026-12-14T19:38:11Z",
+   "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-14T19:49:37Z"
+  },
+  {
    "id": "news:article:c72744374c",
    "type": "article",
    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -2144,6 +2156,23 @@
    "metrics": {
     "reactions": 30,
     "comments": 0
+   }
+  },
+  {
+   "id": "news:discussion:d5cbf0c4ec",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-13T13:55:19Z",
+   "source_url": "https://juejin.cn/post/7718358221707460635",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-14T19:49:29Z",
+   "metrics": {
+    "likes": 3,
+    "comments": 1,
+    "views": 800
    }
   },
   {
@@ -11091,5 +11120,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T19:34:39Z"
+ "updated_at": "2026-12-14T19:49:52Z"
 }
