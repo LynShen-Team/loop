@@ -1872,6 +1872,19 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:d9ad59a70d",
+   "type": "release-note",
+   "title": "DeepSeek-V4.1-Flash-1214 Update",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-12-14T11:49:21Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:a1de4c02e1",
    "type": "discussion",
    "title": "claude 最近降智问题，有没有人遇到",
@@ -9606,6 +9619,84 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:5afb21e0b0",
+   "type": "release-note",
+   "title": "Releasing the full suite of application APIs",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:66057a5e3a",
+   "type": "release-note",
+   "title": "Web search",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a9a1a11d26",
+   "type": "release-note",
+   "title": "Deep thinking search",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:e4618c1975",
+   "type": "release-note",
+   "title": "File input",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:5dedd51451",
+   "type": "release-note",
+   "title": "URL reading",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0192edf31c",
+   "type": "release-note",
+   "title": "Model safety",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-11-13T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:d9e47ac0ae",
    "type": "release-note",
    "title": "Introducing ChatGPT Wallet",
@@ -10355,6 +10446,32 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:0b6d2ba386",
+   "type": "release-note",
+   "title": "Opening up the in-house search API",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-10-17T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:9a5ce7f484",
+   "type": "release-note",
+   "title": "DeepSeek-V4.1-Flash-1017 Update",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-10-17T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:2daa5d0252",
    "type": "release-note",
    "title": "We’ve added capabilities.thinking.types.between_tools to the Models API.",
@@ -10537,6 +10654,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:f26558925e",
+   "type": "release-note",
+   "title": "DeepSeek-V4.1-Flash Release",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-09-10T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:61b6cfd2b9",
    "type": "release-note",
    "title": "Lyria 3.5 generally available (GA)",
@@ -10680,6 +10810,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:908ff7ecb7",
+   "type": "release-note",
+   "title": "DeepSeek-V4-Flash-Vision-Exp Release",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-08-21T15:59:59Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:a74ed55e0f",
    "type": "release-note",
    "title": "GLM-5.3 新一代旗舰模型上线",
@@ -10706,5 +10849,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T11:34:40Z"
+ "updated_at": "2026-12-14T11:49:41Z"
 }
