@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-14T16:12:55Z",
+ "generated_at": "2026-12-14T16:42:38Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/moonshotai/kimi-k3.1-pro:2026-12-14T16:42:38Z",
+   "type": "price-change",
+   "title": "OpenRouter: Kimi K3.1 Pro price changed",
+   "title_zh": "OpenRouter：Kimi K3.1 Pro 调价",
+   "summary": "input $0.21 → $0.199 (per 1M tokens).",
+   "summary_zh": "输入 $0.21 → $0.199（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-14T16:42:38Z",
+   "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/moonshotai/kimi-k3.1-pro",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.21,
+     "output": 8.1,
+     "cache_read": 0.18,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.199,
+     "output": 8.1,
+     "cache_read": 0.18,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.8-27b:2026-12-14T16:42:38Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.8 27B price changed",
+   "title_zh": "OpenRouter：Qwen3.8 27B 调价",
+   "summary": "input $0.45 → $0.035, output $3 → $1.5, cache read $0.1 → $0.0175 (per 1M tokens).",
+   "summary_zh": "输入 $0.45 → $0.035，输出 $3 → $1.5，缓存读取 $0.1 → $0.0175（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-14T16:42:38Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.8-27b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.45,
+     "output": 3,
+     "cache_read": 0.1,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.035,
+     "output": 1.5,
+     "cache_read": 0.0175,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/deepseek/deepseek-v4-pro:2026-12-14T16:12:55Z",
    "type": "price-change",
