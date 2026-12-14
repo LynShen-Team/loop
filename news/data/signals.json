@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:77dc384fc9",
+   "type": "release-note",
+   "title": "Decisions API: pplx-decider-flash-v1.2 sunset",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-14T21:34:24Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-14T21:34:26Z"
+  },
+  {
    "id": "news:sdk-release:8b694ad4b4",
    "type": "sdk-release",
    "title": "v0.40.23",
@@ -11208,5 +11220,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T21:19:52Z"
+ "updated_at": "2026-12-14T21:34:38Z"
 }
