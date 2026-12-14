@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:minimax/minimaxm4highspeed",
+   "canon": "minimaxm4highspeed",
+   "name": "MiniMax-M4-Highspeed",
+   "provider": "minimax",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-14T17:34:17Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-14T17:34:17Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:openai/gpt63astrahealthcare",
    "canon": "gpt63astrahealthcare",
    "name": "gpt-6.3-astra-healthcare",
@@ -1942,6 +1959,23 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-14T16:49:28Z"
+  },
+  {
+   "id": "news:discussion:f038a8d03c",
+   "type": "discussion",
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T13:59:18Z",
+   "source_url": "https://news.ycombinator.com/item?id=50890044",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-14T17:34:19Z",
+   "metrics": {
+    "points": 60,
+    "comments": 17,
+    "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+   }
   },
   {
    "id": "news:discussion:2791442d8e",
@@ -11003,5 +11037,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T17:19:40Z"
+ "updated_at": "2026-12-14T17:34:38Z"
 }
