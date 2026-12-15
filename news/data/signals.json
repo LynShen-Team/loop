@@ -2137,6 +2137,23 @@
    "date_only": true
   },
   {
+   "id": "news:discussion:aef793ecda",
+   "type": "discussion",
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T15:15:41Z",
+   "source_url": "https://news.ycombinator.com/item?id=50905945",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T20:34:20Z",
+   "metrics": {
+    "points": 62,
+    "comments": 22,
+    "link": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+   }
+  },
+  {
    "id": "news:release-note:81bf948c23",
    "type": "release-note",
    "title": "How scientists really use AI, according to new data",
@@ -11859,5 +11876,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T20:19:55Z"
+ "updated_at": "2026-12-15T20:34:37Z"
 }
