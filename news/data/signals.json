@@ -1906,6 +1906,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:536b77c0af",
+   "type": "article",
+   "title": "Gemini’s computer use is now free on Mac",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+   "provider": null,
+   "published_at": "2026-12-15T21:45:14Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-15T21:49:36Z"
+  },
+  {
    "id": "news:sdk-release:3e63b0d336",
    "type": "sdk-release",
    "title": "Release v0.74.0",
@@ -2149,6 +2161,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:4f27700554",
+   "type": "release-note",
+   "title": "Gemini Decision 2 (gemini-decision-2)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-15T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-15T21:49:21Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:aef793ecda",
    "type": "discussion",
    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
@@ -2229,6 +2254,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-15T12:34:33Z"
+  },
+  {
+   "id": "news:release-note:c7edb7426a",
+   "type": "release-note",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-15T09:55:26Z",
+   "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-15T21:49:29Z"
   },
   {
    "id": "news:release-note:031425d49e",
@@ -2865,6 +2902,18 @@
     "comments": 1,
     "views": 800
    }
+  },
+  {
+   "id": "news:article:ff0d8e8c1c",
+   "type": "article",
+   "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+   "summary": "/* Figures of this post.",
+   "provider": null,
+   "published_at": "2026-12-13T09:00:00Z",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "source": "bair-blog",
+   "class": "media",
+   "seen_at": "2026-12-15T21:49:38Z"
   },
   {
    "id": "news:discussion:21161f496f",
@@ -11927,5 +11976,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T21:34:51Z"
+ "updated_at": "2026-12-15T21:49:43Z"
 }
