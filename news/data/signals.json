@@ -1930,6 +1930,23 @@
    }
   },
   {
+   "id": "news:discussion:83a53f20a3",
+   "type": "discussion",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T00:05:28Z",
+   "source_url": "https://news.ycombinator.com/item?id=50899093",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T05:04:20Z",
+   "metrics": {
+    "points": 62,
+    "comments": 54,
+    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+   }
+  },
+  {
    "id": "news:sdk-release:b850862439",
    "type": "sdk-release",
    "title": "v7.74.1",
@@ -11417,5 +11434,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T04:49:41Z"
+ "updated_at": "2026-12-15T05:04:37Z"
 }
