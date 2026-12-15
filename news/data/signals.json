@@ -2280,6 +2280,18 @@
    "seen_at": "2026-12-15T17:34:20Z"
   },
   {
+   "id": "news:release-note:0d00bfee74",
+   "type": "release-note",
+   "title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+   "summary": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-15T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-15T22:04:24Z"
+  },
+  {
    "id": "news:release-note:69bda0c71a",
    "type": "release-note",
    "title": "AI use is accelerating. So is the gap between companies.",
@@ -11976,5 +11988,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T21:49:43Z"
+ "updated_at": "2026-12-15T22:04:35Z"
 }
