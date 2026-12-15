@@ -1973,6 +1973,18 @@
    "seen_at": "2026-12-14T19:04:33Z"
   },
   {
+   "id": "news:sdk-release:54b2aefdb1",
+   "type": "sdk-release",
+   "title": "b13299: ggml-hrx : add elementwise ops, CONCAT and PAD (#34243)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T18:20:01Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-15T00:04:33Z"
+  },
+  {
    "id": "news:release-note:673be83948",
    "type": "release-note",
    "title": "Meet Skydive",
@@ -2109,6 +2121,19 @@
    "source": "bair-blog",
    "class": "media",
    "seen_at": "2026-12-14T21:49:38Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:1a3942d3c6",
+   "type": "release-note",
+   "title": "How teams across MIXI build software with Codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams.",
+   "provider": "openai",
+   "published_at": "2026-12-14T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-15T00:04:19Z",
    "date_only": true
   },
   {
@@ -11305,5 +11330,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-14T23:49:33Z"
+ "updated_at": "2026-12-15T00:04:39Z"
 }
