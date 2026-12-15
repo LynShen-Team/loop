@@ -1906,6 +1906,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:364d11569d",
+   "type": "release-note",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "provider": "google",
+   "published_at": "2026-12-15T17:30:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-15T17:34:21Z"
+  },
+  {
    "id": "news:release-note:ebfa66b7cf",
    "type": "release-note",
    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
@@ -1964,6 +1976,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-15T12:34:33Z"
+  },
+  {
+   "id": "news:release-note:031425d49e",
+   "type": "release-note",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "provider": "openai",
+   "published_at": "2026-12-15T08:00:00Z",
+   "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-15T17:34:20Z"
   },
   {
    "id": "news:release-note:69bda0c71a",
@@ -11594,5 +11618,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T17:19:51Z"
+ "updated_at": "2026-12-15T17:34:41Z"
 }
