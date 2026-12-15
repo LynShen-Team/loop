@@ -1930,6 +1930,22 @@
    "seen_at": "2026-12-15T02:19:26Z"
   },
   {
+   "id": "news:discussion:4af52c6339",
+   "type": "discussion",
+   "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T01:55:41Z",
+   "source_url": "https://www.v2ex.com/t/1264742",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-15T06:49:20Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:de4dbd19a6",
    "type": "discussion",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -11451,5 +11467,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T06:34:39Z"
+ "updated_at": "2026-12-15T06:49:39Z"
 }
