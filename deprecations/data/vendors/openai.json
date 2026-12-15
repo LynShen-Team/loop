@@ -6,131 +6,11 @@
     "page": "https://developers.openai.com/api/docs/deprecations"
   },
   "http": {
-    "etag": "W/\"a7ad1cfbfebf884b52a90658c904cac8\"",
-    "last_modified": "Mon, 14 Dec 2026 05:14:37 GMT"
+    "etag": "W/\"d78dcbf5d10050617f91a5173f15a43f\"",
+    "last_modified": "Tue, 15 Dec 2026 16:56:28 GMT"
   },
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "records": [
-    {
-      "key": "gpt-5",
-      "kind": "model",
-      "models": [
-        "gpt-5",
-        "gpt-5-2025-08-07"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6.2-sol"
-      ],
-      "replacement_text": null,
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "key": "gpt-5-mini",
-      "kind": "model",
-      "models": [
-        "gpt-5-mini",
-        "gpt-5-mini-2025-08-07"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6.1-terra"
-      ],
-      "replacement_text": null,
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "key": "gpt-5-nano",
-      "kind": "model",
-      "models": [
-        "gpt-5-nano",
-        "gpt-5-nano-2025-08-07"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6-luna"
-      ],
-      "replacement_text": null,
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "key": "gpt-5-pro",
-      "kind": "model",
-      "models": [
-        "gpt-5-pro",
-        "gpt-5-pro-2025-10-06"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6.2-sol"
-      ],
-      "replacement_text": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "key": "o3",
-      "kind": "model",
-      "models": [
-        "o3",
-        "o3-2025-04-16"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6.2-sol"
-      ],
-      "replacement_text": null,
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "key": "o3-pro",
-      "kind": "model",
-      "models": [
-        "o3-pro",
-        "o3-pro-2025-06-10"
-      ],
-      "label": null,
-      "state": "deprecated",
-      "announced": "2026-06-11",
-      "shutdown": "2026-12-11",
-      "precision": "exact",
-      "replacement": [
-        "gpt-6.2-sol"
-      ],
-      "replacement_text": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-01"
-    },
     {
       "key": "tts-1",
       "kind": "model",
@@ -703,6 +583,126 @@
       "precision": "exact",
       "replacement": [],
       "replacement_text": "/v1/realtime/translations",
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "gpt-5",
+      "kind": "model",
+      "models": [
+        "gpt-5",
+        "gpt-5-2025-08-07"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6.2-sol"
+      ],
+      "replacement_text": null,
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "gpt-5-mini",
+      "kind": "model",
+      "models": [
+        "gpt-5-mini",
+        "gpt-5-mini-2025-08-07"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6.1-terra"
+      ],
+      "replacement_text": null,
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "gpt-5-nano",
+      "kind": "model",
+      "models": [
+        "gpt-5-nano",
+        "gpt-5-nano-2025-08-07"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6-luna"
+      ],
+      "replacement_text": null,
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "gpt-5-pro",
+      "kind": "model",
+      "models": [
+        "gpt-5-pro",
+        "gpt-5-pro-2025-10-06"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6.2-sol"
+      ],
+      "replacement_text": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "o3",
+      "kind": "model",
+      "models": [
+        "o3",
+        "o3-2025-04-16"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6.2-sol"
+      ],
+      "replacement_text": null,
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "key": "o3-pro",
+      "kind": "model",
+      "models": [
+        "o3-pro",
+        "o3-pro-2025-06-10"
+      ],
+      "label": null,
+      "state": "retired",
+      "announced": "2026-06-11",
+      "shutdown": "2026-12-11",
+      "precision": "exact",
+      "replacement": [
+        "gpt-6.2-sol"
+      ],
+      "replacement_text": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
       "first_seen": "2026-12-01"
