@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:01b310f07b",
+   "type": "release-note",
+   "title": "Ramp limits",
+   "summary": null,
+   "provider": "xai",
+   "published_at": "2026-12-15T03:04:21Z",
+   "source_url": "https://docs.x.ai/docs/release-notes",
+   "source": "xai-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-15T03:04:22Z"
+  },
+  {
    "id": "news:release-note:6ee5350158",
    "type": "release-note",
    "title": "DeepSeek V4.1 Flash 1214 on the Orchestrator API",
@@ -11388,5 +11400,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T02:49:32Z"
+ "updated_at": "2026-12-15T03:04:43Z"
 }
