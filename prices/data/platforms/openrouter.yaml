@@ -1651,9 +1651,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 1.5
-        output: 7.5
-        cache_read: 0.15
+        input: 0.192
+        output: 15.9
+        cache_read: 0.182
       - tier: batch
         currency: USD
         input: 2.28
@@ -3104,9 +3104,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.12
+        output: 0.9
+        cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-15
