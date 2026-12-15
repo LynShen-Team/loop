@@ -6,6 +6,19 @@
   },
   "incidents": [
     {
+      "id": "7388215969500",
+      "title": "DeepSeek API 部分中断（DeepSeek API Partially Unavailable）",
+      "url": "https://status.deepseek.com/incidents/7388215969500",
+      "started_at": "2026-12-15T11:10:13Z",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_raw": "partial_outage",
+      "components": [
+        "DeepSeek V4 Pro API服务(API Service)"
+      ],
+      "updated_at": null
+    },
+    {
       "id": "7387201450716",
       "title": "DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）",
       "url": "https://status.deepseek.com/incidents/7387201450716",
@@ -104,10 +117,10 @@
       "severity": "major",
       "severity_raw": "partial_outage",
       "components": [
-        "对话服务(Chat Service) · 对话服务(Chatservice)",
         "对话服务(Chat Service) · 搜索服务(Search Service)",
         "DeepSeek V4 Pro API服务(API Service)",
-        "DeepSeek V4.1 Flash API服务(API Service)"
+        "DeepSeek V4.1 Flash API服务(API Service)",
+        "对话服务(Chat Service) · 对话服务(Chatservice)"
       ],
       "updated_at": null
     },
@@ -120,8 +133,8 @@
       "severity": "major",
       "severity_raw": "partial_outage",
       "components": [
-        "DeepSeek V4.1 Flash API服务(API Service)",
         "对话服务(Chat Service) · 对话服务(Chatservice)",
+        "DeepSeek V4.1 Flash API服务(API Service)",
         "DeepSeek V4 Pro API服务(API Service)"
       ],
       "updated_at": null
@@ -217,8 +230,8 @@
       "severity": "minor",
       "severity_raw": "degraded",
       "components": [
-        "对话服务(Chat Service) · 对话服务(Chatservice)",
         "DeepSeek V4.1 Flash API服务(API Service)",
+        "对话服务(Chat Service) · 对话服务(Chatservice)",
         "DeepSeek V4 Pro API服务(API Service)"
       ],
       "updated_at": null
@@ -232,8 +245,8 @@
       "severity": "major",
       "severity_raw": "partial_outage",
       "components": [
-        "DeepSeek V4.1 Flash API服务(API Service)",
         "对话服务(Chat Service) · 对话服务(Chatservice)",
+        "DeepSeek V4.1 Flash API服务(API Service)",
         "DeepSeek V4 Pro API服务(API Service)"
       ],
       "updated_at": null
