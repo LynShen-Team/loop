@@ -1889,6 +1889,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:6ee5350158",
+   "type": "release-note",
+   "title": "DeepSeek V4.1 Flash 1214 on the Orchestrator API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-15T02:19:24Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-15T02:19:26Z"
+  },
+  {
    "id": "news:discussion:de4dbd19a6",
    "type": "discussion",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -11360,5 +11372,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T02:04:40Z"
+ "updated_at": "2026-12-15T02:19:35Z"
 }
