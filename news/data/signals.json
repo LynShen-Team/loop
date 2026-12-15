@@ -1930,6 +1930,18 @@
    "seen_at": "2026-12-15T12:34:33Z"
   },
   {
+   "id": "news:release-note:69bda0c71a",
+   "type": "release-note",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+   "provider": "openai",
+   "published_at": "2026-12-15T06:00:00Z",
+   "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-15T14:34:15Z"
+  },
+  {
    "id": "news:release-note:01b310f07b",
    "type": "release-note",
    "title": "Ramp limits",
@@ -11559,5 +11571,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T14:19:42Z"
+ "updated_at": "2026-12-15T14:34:35Z"
 }
