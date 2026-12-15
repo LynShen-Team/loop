@@ -1906,6 +1906,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:ebfa66b7cf",
+   "type": "release-note",
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "summary": "Every step an AI agent takes comes with small judgment calls.",
+   "provider": "nvidia",
+   "published_at": "2026-12-15T16:00:00Z",
+   "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "source": "nvidia-dev-blog",
+   "class": "official",
+   "seen_at": "2026-12-15T16:04:30Z"
+  },
+  {
    "id": "news:release-note:81bf948c23",
    "type": "release-note",
    "title": "How scientists really use AI, according to new data",
@@ -11568,20 +11580,7 @@
    "class": "official",
    "seen_at": "2026-12-01T21:19:17Z",
    "date_only": true
-  },
-  {
-   "id": "news:release-note:a09707d2b5",
-   "type": "release-note",
-   "title": "Imagen 4 and Gemini 3 Image models",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-17T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
   }
  ],
- "updated_at": "2026-12-15T15:49:38Z"
+ "updated_at": "2026-12-15T16:04:40Z"
 }
