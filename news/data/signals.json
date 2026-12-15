@@ -1906,6 +1906,42 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:4919146e15",
+   "type": "release-note",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-15T18:01:30Z",
+   "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-15T18:04:27Z"
+  },
+  {
+   "id": "news:article:ffe3ee6bcb",
+   "type": "article",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T18:00:53Z",
+   "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "huggingface-blog",
+   "class": "media",
+   "seen_at": "2026-12-15T18:04:36Z"
+  },
+  {
+   "id": "news:release-note:418872be49",
+   "type": "release-note",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-15T17:53:30Z",
+   "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-15T18:04:27Z"
+  },
+  {
    "id": "news:release-note:364d11569d",
    "type": "release-note",
    "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -2007,6 +2043,23 @@
    "seen_at": "2026-12-15T15:04:17Z"
   },
   {
+   "id": "news:discussion:868ea5cf0b",
+   "type": "discussion",
+   "title": "Go Contributions in the LLM Era",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T14:53:47Z",
+   "source_url": "https://news.ycombinator.com/item?id=50905666",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T18:04:22Z",
+   "metrics": {
+    "points": 74,
+    "comments": 4,
+    "link": "https://go.dev/blog/llm-era"
+   }
+  },
+  {
    "id": "news:release-note:0dcd8772b3",
    "type": "release-note",
    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
@@ -2065,6 +2118,23 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-15T14:34:15Z"
+  },
+  {
+   "id": "news:discussion:4b42c9383f",
+   "type": "discussion",
+   "title": "DS1214顶风更新，勇气可嘉，实力...",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-15T04:23:52Z",
+   "source_url": "https://juejin.cn/post/7719074274628042787",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-15T18:04:25Z",
+   "metrics": {
+    "likes": 2,
+    "comments": 3,
+    "views": 801
+   }
   },
   {
    "id": "news:release-note:01b310f07b",
@@ -11683,5 +11753,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T17:49:41Z"
+ "updated_at": "2026-12-15T18:04:41Z"
 }
