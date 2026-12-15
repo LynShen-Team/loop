@@ -724,9 +724,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.77585
+        input: 0.75557
         output: 1.5863
-        cache_read: 0.2
+        cache_read: 0.21
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
     verified: 2026-12-15
@@ -1167,9 +1167,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.09
-        output: 0.27
-        cache_read: 0.045
+        input: 0.0765
+        output: 0.2295
+        cache_read: 0.03825
     sources:
       pricing: https://openrouter.ai/google/gemma-4-26b-a4b-it
     verified: 2026-12-15
@@ -3085,9 +3085,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.111
-        output: 0.835
-        cache_read: 0.1
+        input: 0.117
+        output: 0.878
+        cache_read: 0.105
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-15
@@ -3909,9 +3909,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 1.4
-        output: 4.4
-        cache_read: 0.26
+        input: 0.9394
+        output: 2.9524
+        cache_read: 0.17446
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.1
     verified: 2026-12-15
