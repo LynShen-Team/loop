@@ -260,7 +260,7 @@ models:
   - id: anthropic/claude-opus-4.1
     name: Claude Opus 4.1
     canonical: anthropic/claude-opus-4-1-20250805
-    status: active
+    status: deprecated
     context_window: 200000
     max_output: 32000
     modalities:
@@ -286,7 +286,7 @@ models:
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.1
     verified: 2026-12-15
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write.
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). cache_write_long = 1-hour cache write. OpenRouter lists expiration date 2027-01-08.
 
   - id: anthropic/claude-opus-4.5
     name: Claude Opus 4.5
@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.73022
+        input: 0.728456
         output: 1.5777
         cache_read: 0.29
     sources:
@@ -1811,7 +1811,7 @@ models:
   - id: openai/gpt-4.1-mini
     name: GPT-4.1 Mini
     canonical: openai/gpt-4.1-mini
-    status: active
+    status: deprecated
     context_window: 1047576
     max_output: 32768
     modalities:
@@ -1830,7 +1830,7 @@ models:
     sources:
       pricing: https://openrouter.ai/openai/gpt-4.1-mini
     verified: 2026-12-15
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2027-01-14.
 
   - id: openai/gpt-4o
     name: GPT-4o
@@ -3104,9 +3104,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.12
+        output: 0.9
+        cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-15
