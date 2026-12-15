@@ -1889,6 +1889,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:de4dbd19a6",
+   "type": "discussion",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-15T00:41:50Z",
+   "source_url": "https://news.ycombinator.com/item?id=50899404",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T01:49:23Z",
+   "metrics": {
+    "points": 62,
+    "comments": 20,
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+   }
+  },
+  {
    "id": "news:sdk-release:b850862439",
    "type": "sdk-release",
    "title": "v7.74.1",
@@ -11343,5 +11360,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T01:34:36Z"
+ "updated_at": "2026-12-15T01:49:58Z"
 }
