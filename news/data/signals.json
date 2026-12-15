@@ -2139,6 +2139,23 @@
    "seen_at": "2026-12-14T16:49:28Z"
   },
   {
+   "id": "news:discussion:3fb1521f25",
+   "type": "discussion",
+   "title": "LLM Memory Calculator",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T16:01:18Z",
+   "source_url": "https://news.ycombinator.com/item?id=50891904",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T03:19:29Z",
+   "metrics": {
+    "points": 60,
+    "comments": 8,
+    "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+   }
+  },
+  {
    "id": "news:release-note:d0407aa280",
    "type": "release-note",
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -11400,5 +11417,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T03:04:43Z"
+ "updated_at": "2026-12-15T03:19:47Z"
 }
