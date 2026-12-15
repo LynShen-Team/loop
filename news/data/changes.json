@@ -1,10 +1,62 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-15T12:42:38Z",
+ "generated_at": "2026-12-15T13:13:00Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-15T13:13:00Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.117 → $0.12, output $0.878 → $0.9, cache read $0.105 → $0.108 (per 1M tokens).",
+   "summary_zh": "输入 $0.117 → $0.12，输出 $0.878 → $0.9，缓存读取 $0.105 → $0.108（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-15T13:13:00Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.117,
+     "output": 0.878,
+     "cache_read": 0.105,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.9,
+     "cache_read": 0.108,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:removed:openrouter/inclusionai/ling-3.0-flash-vl:2026-12-15",
+   "type": "removed",
+   "title": "OpenRouter no longer lists Ling 3.0 Flash VL",
+   "title_zh": "OpenRouter 下架 Ling 3.0 Flash VL",
+   "summary": "No longer in the platform's price list.",
+   "summary_zh": "已不在该平台的价格表里。",
+   "provider": "openrouter",
+   "published_at": "2026-12-15T13:13:00Z",
+   "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/inclusionai/ling-3.0-flash-vl"
+   }
+  },
   {
    "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-15T12:42:38Z",
    "type": "price-change",
