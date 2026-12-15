@@ -1906,6 +1906,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:8b6ca56584",
+   "type": "discussion",
+   "title": "Gemini Decision 2",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T22:07:20Z",
+   "source_url": "https://news.ycombinator.com/item?id=50911482",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T23:34:21Z",
+   "metrics": {
+    "points": 61,
+    "comments": 19,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+   }
+  },
+  {
    "id": "news:article:536b77c0af",
    "type": "article",
    "title": "Gemini’s computer use is now free on Mac",
@@ -11988,5 +12005,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T23:19:37Z"
+ "updated_at": "2026-12-15T23:34:37Z"
 }
