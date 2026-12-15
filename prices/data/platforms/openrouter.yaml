@@ -1212,25 +1212,6 @@ models:
     verified: 2026-12-15
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
-  - id: inclusionai/ling-3.0-flash-vl
-    name: Ling 3.0 Flash VL
-    canonical: ant/Ling-3.0-flash-VL
-    status: deprecated
-    context_window: 131072
-    max_output: 32768
-    modalities:
-      input: [text, image, video]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.06
-        output: 0.18
-        cache_read: 0.012
-    sources:
-      pricing: https://openrouter.ai/inclusionai/ling-3.0-flash-vl
-    verified: 2026-12-15
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-15.
-
   - id: inclusionai/ling-3.1-flash
     name: Ling 3.1 Flash
     canonical: ant/Ling-3.1-flash
@@ -3104,9 +3085,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.12
+        output: 0.9
+        cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-15
