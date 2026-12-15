@@ -3104,9 +3104,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.12
+        output: 0.9
+        cache_read: 0.108
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-15
@@ -3845,7 +3845,7 @@ models:
   - id: z-ai/glm-4.7
     name: GLM 4.7
     canonical: zhipu/glm-4.7
-    status: deprecated
+    status: active
     context_window: 202752
     max_output: 131072
     modalities:
@@ -3853,13 +3853,13 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.6
-        output: 2.2
-        cache_read: 0.11
+        input: 0.4
+        output: 1.75
+        cache_read: 0.08
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.7
     verified: 2026-12-15
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.7-flash
     name: GLM 4.7 Flash
