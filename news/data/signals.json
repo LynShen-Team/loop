@@ -1946,6 +1946,22 @@
    }
   },
   {
+   "id": "news:discussion:6436b37c8f",
+   "type": "discussion",
+   "title": "24h 实测可用率全公开+刚上 gpt-6.3-astra/DeepSeek-1214，回帖送¥10 随便测",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T00:57:47Z",
+   "source_url": "https://www.v2ex.com/t/1264723",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-15T07:19:32Z",
+   "metrics": {
+    "replies": 42,
+    "node": "promotions"
+   }
+  },
+  {
    "id": "news:discussion:de4dbd19a6",
    "type": "discussion",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -2255,6 +2271,19 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-15T01:04:17Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:8c97c56be6",
+   "type": "release-note",
+   "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-14T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-15T07:19:33Z",
    "date_only": true
   },
   {
@@ -3744,6 +3773,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-11T07:04:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:e8e1e21da3",
+   "type": "release-note",
+   "title": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-15T07:19:33Z",
    "date_only": true
   },
   {
@@ -11129,6 +11171,32 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:46a9a40f60",
+   "type": "release-note",
+   "title": "We’ve launched OpenTelemetry export in beta, so you can trace Messages API requests and Claude Managed Agents sessions in your observabilit…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-14T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-15T07:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:82816589be",
+   "type": "release-note",
+   "title": "Claude Managed Agents scheduled deployments are now available on Claude Platform on AWS.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-14T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-15T07:19:33Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:1350fbfdf7",
    "type": "release-note",
    "title": "Gemini 4 Argon (gemini-4-argon) generally available (GA)",
@@ -11467,5 +11535,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T07:04:45Z"
+ "updated_at": "2026-12-15T07:20:06Z"
 }
