@@ -1906,6 +1906,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:069cecd60b",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.70: Version Packages (#26217)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T18:41:12Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.70",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-15T18:49:29Z"
+  },
+  {
+   "id": "news:sdk-release:b17ab57b32",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@5.0.63: Version Packages (#26217)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T18:41:12Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.63",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-15T18:49:29Z"
+  },
+  {
    "id": "news:release-note:4919146e15",
    "type": "release-note",
    "title": "Lyria 4: Evolving music generation into co-production",
@@ -2004,6 +2028,23 @@
     "points": 62,
     "comments": 41,
     "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   }
+  },
+  {
+   "id": "news:discussion:da328c5cc0",
+   "type": "discussion",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T16:19:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=50906767",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T18:49:19Z",
+   "metrics": {
+    "points": 67,
+    "comments": 17,
+    "link": "https://jo3-l.dev/posts/chonky-sdk/"
    }
   },
   {
@@ -11806,5 +11847,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T18:34:34Z"
+ "updated_at": "2026-12-15T18:49:38Z"
 }
