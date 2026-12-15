@@ -1930,6 +1930,18 @@
    "seen_at": "2026-12-15T15:04:17Z"
   },
   {
+   "id": "news:release-note:0dcd8772b3",
+   "type": "release-note",
+   "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+   "summary": "AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules, so you can assign Bedrock costs by model, model provider, inference type, and feature.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-15T14:37:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-15T17:04:27Z"
+  },
+  {
    "id": "news:release-note:3d0be498cf",
    "type": "release-note",
    "title": "3 things we learned from 60 million AI interactions",
@@ -11582,5 +11594,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T16:50:06Z"
+ "updated_at": "2026-12-15T17:05:02Z"
 }
