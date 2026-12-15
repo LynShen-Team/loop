@@ -1906,6 +1906,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:3e63b0d336",
+   "type": "sdk-release",
+   "title": "Release v0.74.0",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-15T21:16:30Z",
+   "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+   "source": "gemini-cli-releases",
+   "class": "official",
+   "seen_at": "2026-12-15T21:19:24Z"
+  },
+  {
    "id": "news:sdk-release:25dad9fc10",
    "type": "sdk-release",
    "title": "rust-v0.178.0",
@@ -2638,6 +2650,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-15T07:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:8e6c16d205",
+   "type": "release-note",
+   "title": "Post-training: prefixed model resource and session IDs",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-14T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-15T21:19:27Z",
    "date_only": true
   },
   {
@@ -3604,6 +3629,32 @@
    "source": "together-changelog",
    "class": "official",
    "seen_at": "2026-12-14T20:49:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:e941a8f9ee",
+   "type": "release-note",
+   "title": "New path",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-15T21:19:27Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0109df11e4",
+   "type": "release-note",
+   "title": "Organization keys only",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-11T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-15T21:19:27Z",
    "date_only": true
   },
   {
@@ -11876,5 +11927,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T21:04:37Z"
+ "updated_at": "2026-12-15T21:19:34Z"
 }
