@@ -1930,6 +1930,30 @@
    "seen_at": "2026-12-15T18:04:36Z"
   },
   {
+   "id": "news:release-note:3aa06c839e",
+   "type": "release-note",
+   "title": "The judgement bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "provider": "openai",
+   "published_at": "2026-12-15T18:00:00Z",
+   "source_url": "https://openai.com/index/the-judgement-bubble",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-15T18:19:15Z"
+  },
+  {
+   "id": "news:release-note:1ee962f758",
+   "type": "release-note",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "provider": "openai",
+   "published_at": "2026-12-15T18:00:00Z",
+   "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-15T18:19:15Z"
+  },
+  {
    "id": "news:release-note:418872be49",
    "type": "release-note",
    "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -1952,6 +1976,23 @@
    "source": "google-ai-blog",
    "class": "official",
    "seen_at": "2026-12-15T17:34:21Z"
+  },
+  {
+   "id": "news:discussion:b26786d514",
+   "type": "discussion",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T16:30:49Z",
+   "source_url": "https://news.ycombinator.com/item?id=50906936",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-15T18:19:18Z",
+   "metrics": {
+    "points": 62,
+    "comments": 41,
+    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   }
   },
   {
    "id": "news:release-note:ebfa66b7cf",
@@ -11753,5 +11794,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T18:04:41Z"
+ "updated_at": "2026-12-15T18:19:34Z"
 }
