@@ -2279,6 +2279,22 @@
    "seen_at": "2026-12-14T23:04:27Z"
   },
   {
+   "id": "news:discussion:b16f6175d8",
+   "type": "discussion",
+   "title": "关于冯骥称 GPT-6.3 惨绝人寰的一些看法",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-14T04:00:51Z",
+   "source_url": "https://www.v2ex.com/t/1264496",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-15T02:49:18Z",
+   "metrics": {
+    "replies": 50,
+    "node": "programmer"
+   }
+  },
+  {
    "id": "news:discussion:a1de4c02e1",
    "type": "discussion",
    "title": "claude 最近降智问题，有没有人遇到",
@@ -11372,5 +11388,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-15T02:34:44Z"
+ "updated_at": "2026-12-15T02:49:32Z"
 }
