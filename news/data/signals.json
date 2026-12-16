@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:f37b232973",
+   "type": "sdk-release",
+   "title": "v0.40.23",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T20:49:12Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T20:49:35Z"
+  },
+  {
    "id": "news:release-note:a2b35c4c33",
    "type": "release-note",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -12656,5 +12668,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T20:34:39Z"
+ "updated_at": "2026-12-16T20:49:40Z"
 }
