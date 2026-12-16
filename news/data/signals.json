@@ -1923,6 +1923,35 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:bdf793df04",
+   "type": "release-note",
+   "title": "Guardian 1 Decider on the Decisions API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-16T16:34:25Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T16:34:26Z"
+  },
+  {
+   "id": "news:discussion:613eaa73ee",
+   "type": "discussion",
+   "title": "Gemini Titanium",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T16:03:28Z",
+   "source_url": "https://news.ycombinator.com/item?id=50921547",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T16:34:20Z",
+   "metrics": {
+    "points": 100,
+    "comments": 33,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   }
+  },
+  {
    "id": "news:release-note:01e5f774a0",
    "type": "release-note",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -2011,6 +2040,22 @@
    "class": "official",
    "seen_at": "2026-12-16T10:19:19Z",
    "date_only": true
+  },
+  {
+   "id": "news:discussion:fee3cd3cf2",
+   "type": "discussion",
+   "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T09:19:47Z",
+   "source_url": "https://www.v2ex.com/t/1265240",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-16T16:34:21Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
   },
   {
    "id": "news:discussion:69eed71068",
@@ -12346,5 +12391,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T16:19:52Z"
+ "updated_at": "2026-12-16T16:38:31Z"
 }
