@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:00a6193f96",
+   "type": "sdk-release",
+   "title": "v0.40.23",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T06:47:07Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T06:49:28Z"
+  },
+  {
    "id": "news:sdk-release:a02b83d21e",
    "type": "sdk-release",
    "title": "b13359",
@@ -12086,5 +12098,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T06:34:37Z"
+ "updated_at": "2026-12-16T06:49:55Z"
 }
