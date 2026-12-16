@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:fff8621f76",
+   "type": "release-note",
+   "title": "Perplexity Hydra 1 Flash on the Agent API and Orchestrator API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-16T18:19:32Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T18:19:34Z"
+  },
+  {
    "id": "news:release-note:b3f463474f",
    "type": "release-note",
    "title": "Decisions requests in the Batch API",
@@ -1933,6 +1945,40 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-16T17:49:26Z"
+  },
+  {
+   "id": "news:discussion:efaac3cf4c",
+   "type": "discussion",
+   "title": "Why I believe Anthropic is not trustworthy",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T17:29:10Z",
+   "source_url": "https://news.ycombinator.com/item?id=50922761",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T18:19:28Z",
+   "metrics": {
+    "points": 93,
+    "comments": 22,
+    "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+   }
+  },
+  {
+   "id": "news:discussion:c830f663be",
+   "type": "discussion",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-16T16:53:55Z",
+   "source_url": "https://news.ycombinator.com/item?id=50922254",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T18:19:28Z",
+   "metrics": {
+    "points": 62,
+    "comments": 21,
+    "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+   }
   },
   {
    "id": "news:sdk-release:89f707bb78",
@@ -1986,6 +2032,18 @@
     "comments": 33,
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
    }
+  },
+  {
+   "id": "news:release-note:99899c0717",
+   "type": "release-note",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-16T16:00:35Z",
+   "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-16T18:19:32Z"
   },
   {
    "id": "news:release-note:01e5f774a0",
@@ -12523,5 +12581,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T18:05:07Z"
+ "updated_at": "2026-12-16T18:19:48Z"
 }
