@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:51fc4c82d4",
+   "type": "release-note",
+   "title": "Decisions API image limits by model",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-16T21:34:24Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T21:34:25Z"
+  },
+  {
    "id": "news:sdk-release:f37b232973",
    "type": "sdk-release",
    "title": "v0.40.23",
@@ -12702,5 +12714,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T21:19:40Z"
+ "updated_at": "2026-12-16T21:34:35Z"
 }
