@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:openai/gpt63astralaw",
+   "canon": "gpt63astralaw",
+   "name": "gpt-6.3-astra-law",
+   "provider": "openai",
+   "status": "confirmed",
+   "first_seen": "2026-12-16T01:52:35Z",
+   "confirmed_at": "2026-12-16T01:52:35Z",
+   "sources": [
+    {
+     "source": "openai-python-releases",
+     "class": "official",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+     "seen_at": "2026-12-16T01:52:35Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:minimax/minimaxm4highspeed",
    "canon": "minimaxm4highspeed",
    "name": "MiniMax-M4-Highspeed",
@@ -1905,6 +1922,18 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:sdk-release:94ae63ffdd",
+   "type": "sdk-release",
+   "title": "v7.75.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-16T01:54:13Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T02:04:22Z"
+  },
   {
    "id": "news:article:78048fc4f4",
    "type": "article",
@@ -12033,5 +12062,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T01:49:39Z"
+ "updated_at": "2026-12-16T02:04:34Z"
 }
