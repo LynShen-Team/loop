@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:b3f463474f",
+   "type": "release-note",
+   "title": "Decisions requests in the Batch API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-16T17:49:24Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T17:49:26Z"
+  },
+  {
    "id": "news:sdk-release:89f707bb78",
    "type": "sdk-release",
    "title": "vertex-sdk-v1.2.2",
@@ -1998,6 +2010,19 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-16T17:04:17Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:8821e24e4d",
+   "type": "release-note",
+   "title": "Announcing Cohere Parse 5.1",
+   "summary": "Announcement for Parse 5.1, an upgrade to Cohere's document parsing model with higher accuracy, 80 languages, and higher throughput.",
+   "provider": "cohere",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://docs.cohere.com/changelog/parse-v5-1",
+   "source": "cohere-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T17:49:25Z",
    "date_only": true
   },
   {
@@ -2297,6 +2322,18 @@
    "seen_at": "2026-12-16T02:04:22Z"
   },
   {
+   "id": "news:article:88637d8189",
+   "type": "article",
+   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+   "summary": "怎么开的？没准你也能自己搓一个",
+   "provider": null,
+   "published_at": "2026-12-16T01:45:06Z",
+   "source_url": "https://www.qbitai.com/2026/12/517519.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-16T17:49:34Z"
+  },
+  {
    "id": "news:article:69ccdd8642",
    "type": "article",
    "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
@@ -2307,6 +2344,18 @@
    "source": "sspai",
    "class": "media",
    "seen_at": "2026-12-16T02:34:31Z"
+  },
+  {
+   "id": "news:article:c690c929c9",
+   "type": "article",
+   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+   "summary": "重塑算力分配",
+   "provider": null,
+   "published_at": "2026-12-16T00:30:35Z",
+   "source_url": "https://www.qbitai.com/2026/12/517503.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-16T17:49:34Z"
   },
   {
    "id": "news:article:78048fc4f4",
@@ -12462,5 +12511,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T17:34:39Z"
+ "updated_at": "2026-12-16T17:49:38Z"
 }
