@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:6fad26e50a",
+   "type": "release-note",
+   "title": "Serverless Training deprecation: GLM 5.3",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-16T22:34:29Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T22:34:30Z"
+  },
+  {
    "id": "news:release-note:51fc4c82d4",
    "type": "release-note",
    "title": "Decisions API image limits by model",
@@ -12726,5 +12738,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T22:19:39Z"
+ "updated_at": "2026-12-16T22:34:40Z"
 }
