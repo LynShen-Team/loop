@@ -1997,6 +1997,23 @@
    "seen_at": "2026-12-16T03:19:29Z"
   },
   {
+   "id": "news:discussion:decc84d25c",
+   "type": "discussion",
+   "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T03:11:01Z",
+   "source_url": "https://juejin.cn/post/7719435503519891471",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-16T08:19:25Z",
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "views": 801
+   }
+  },
+  {
    "id": "news:sdk-release:94ae63ffdd",
    "type": "sdk-release",
    "title": "v7.75.0",
@@ -12174,5 +12191,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T08:05:03Z"
+ "updated_at": "2026-12-16T08:19:41Z"
 }
