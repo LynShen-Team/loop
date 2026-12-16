@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:fd6924ce4d",
+   "type": "sdk-release",
+   "title": "v7.76.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-16T06:50:40Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T07:04:21Z"
+  },
+  {
    "id": "news:sdk-release:00a6193f96",
    "type": "sdk-release",
    "title": "v0.40.23",
@@ -12098,5 +12110,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T06:49:55Z"
+ "updated_at": "2026-12-16T07:04:46Z"
 }
