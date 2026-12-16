@@ -2423,6 +2423,18 @@
    "seen_at": "2026-12-15T20:04:26Z"
   },
   {
+   "id": "news:release-note:3595ff97cf",
+   "type": "release-note",
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-15T18:52:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-16T18:04:31Z"
+  },
+  {
    "id": "news:sdk-release:069cecd60b",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.70: Version Packages (#26217)",
@@ -12511,5 +12523,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T17:49:38Z"
+ "updated_at": "2026-12-16T18:05:07Z"
 }
