@@ -1935,6 +1935,23 @@
    "seen_at": "2026-12-16T20:49:35Z"
   },
   {
+   "id": "news:discussion:3d7b34675d",
+   "type": "discussion",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T20:07:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=50925298",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T21:04:22Z",
+   "metrics": {
+    "points": 70,
+    "comments": 13,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+   }
+  },
+  {
    "id": "news:release-note:a2b35c4c33",
    "type": "release-note",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -1945,6 +1962,23 @@
    "source": "deepmind-blog",
    "class": "official",
    "seen_at": "2026-12-16T20:04:26Z"
+  },
+  {
+   "id": "news:discussion:ebc089064d",
+   "type": "discussion",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T19:15:05Z",
+   "source_url": "https://news.ycombinator.com/item?id=50924467",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T21:04:22Z",
+   "metrics": {
+    "points": 65,
+    "comments": 16,
+    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+   }
   },
   {
    "id": "news:release-note:fff8621f76",
@@ -12668,5 +12702,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T20:49:40Z"
+ "updated_at": "2026-12-16T21:04:40Z"
 }
