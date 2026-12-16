@@ -1985,6 +1985,22 @@
    "seen_at": "2026-12-16T06:49:28Z"
   },
   {
+   "id": "news:discussion:0261d20b67",
+   "type": "discussion",
+   "title": "国内想付费 ChatGPT 怎么如此困难",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T06:38:24Z",
+   "source_url": "https://www.v2ex.com/t/1265164",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-16T09:19:25Z",
+   "metrics": {
+    "replies": 21,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:sdk-release:a02b83d21e",
    "type": "sdk-release",
    "title": "b13359",
@@ -12191,5 +12207,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T09:04:43Z"
+ "updated_at": "2026-12-16T09:19:43Z"
 }
