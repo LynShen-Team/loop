@@ -2014,6 +2014,38 @@
    }
   },
   {
+   "id": "news:discussion:3cc26e9755",
+   "type": "discussion",
+   "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-12-16T05:42:30Z",
+   "source_url": "https://www.v2ex.com/t/1265143",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-16T10:34:27Z",
+   "metrics": {
+    "replies": 20,
+    "node": "deepseek"
+   }
+  },
+  {
+   "id": "news:discussion:9d110e2bb3",
+   "type": "discussion",
+   "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T04:38:21Z",
+   "source_url": "https://www.v2ex.com/t/1265132",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-16T10:34:22Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:sdk-release:a02b83d21e",
    "type": "sdk-release",
    "title": "b13359",
@@ -12220,5 +12252,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T10:19:52Z"
+ "updated_at": "2026-12-16T10:34:37Z"
 }
