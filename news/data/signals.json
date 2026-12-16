@@ -1923,6 +1923,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:89f707bb78",
+   "type": "sdk-release",
+   "title": "vertex-sdk-v1.2.2",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T16:43:55Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T16:49:32Z"
+  },
+  {
+   "id": "news:sdk-release:4ff8d31f22",
+   "type": "sdk-release",
+   "title": "sdk-v1.22.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T16:43:51Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T16:49:32Z"
+  },
+  {
    "id": "news:release-note:bdf793df04",
    "type": "release-note",
    "title": "Guardian 1 Decider on the Decisions API",
@@ -12391,5 +12415,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T16:38:31Z"
+ "updated_at": "2026-12-16T16:49:55Z"
 }
