@@ -1988,6 +1988,19 @@
    "seen_at": "2026-12-16T16:19:21Z"
   },
   {
+   "id": "news:release-note:25ccf4e9a9",
+   "type": "release-note",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "summary": "Brex is testing Daybreak in application security.",
+   "provider": "openai",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-16T17:04:17Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:8ff4051671",
    "type": "discussion",
    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
@@ -2001,6 +2014,23 @@
    "metrics": {
     "points": 71,
     "comments": 24,
+    "link": "https://github.com/saadkamal/opensky"
+   }
+  },
+  {
+   "id": "news:discussion:e58cc919b6",
+   "type": "discussion",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T15:19:06Z",
+   "source_url": "https://news.ycombinator.com/item?id=50920909",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T17:04:21Z",
+   "metrics": {
+    "points": 118,
+    "comments": 39,
     "link": "https://github.com/saadkamal/opensky"
    }
   },
@@ -12415,5 +12445,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T16:49:55Z"
+ "updated_at": "2026-12-16T17:04:48Z"
 }
