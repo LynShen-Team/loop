@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:e03e3ed796",
+   "type": "sdk-release",
+   "title": "proto-v0.7.0: vllm-proto 0.7.0",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T07:44:31Z",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+   "source": "vllm-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T07:49:37Z"
+  },
+  {
    "id": "news:release-note:24b4216c34",
    "type": "release-note",
    "title": "API tracing now covers the advisor tool’s calls to its model.",
@@ -12162,5 +12174,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T07:34:47Z"
+ "updated_at": "2026-12-16T07:49:40Z"
 }
