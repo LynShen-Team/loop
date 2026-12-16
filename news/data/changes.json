@@ -1,10 +1,80 @@
 {
  "schema": "https://loop.firmiana.si/news/v1/news.schema.json",
  "version": 1,
- "generated_at": "2026-12-16T06:42:51Z",
+ "generated_at": "2026-12-16T07:12:49Z",
  "license": "CC-BY-4.0",
  "description": "Recorded change log (prices and plans), newest first. Seeded from git history after cc6bbb4.",
  "items": [
+  {
+   "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-16T07:12:49Z",
+   "type": "price-change",
+   "title": "OpenRouter: Qwen3.6 35B A3B price changed",
+   "title_zh": "OpenRouter：Qwen3.6 35B A3B 调价",
+   "summary": "input $0.117 → $0.12, output $0.878 → $0.9, cache read $0.105 → $0.108 (per 1M tokens).",
+   "summary_zh": "输入 $0.117 → $0.12，输出 $0.878 → $0.9，缓存读取 $0.105 → $0.108（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-16T07:12:49Z",
+   "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/qwen/qwen3.6-35b-a3b",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.117,
+     "output": 0.878,
+     "cache_read": 0.105,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.12,
+     "output": 0.9,
+     "cache_read": 0.108,
+     "cache_write": null
+    }
+   }
+  },
+  {
+   "id": "prices:price-change:openrouter/z-ai/glm-5.1:2026-12-16T07:12:49Z",
+   "type": "price-change",
+   "title": "OpenRouter: GLM 5.1 price changed",
+   "title_zh": "OpenRouter：GLM 5.1 调价",
+   "summary": "input $0.9394 → $1.4, output $2.9524 → $4.4, cache read $0.17446 → $0.26 (per 1M tokens).",
+   "summary_zh": "输入 $0.9394 → $1.4，输出 $2.9524 → $4.4，缓存读取 $0.17446 → $0.26（每百万 token）。",
+   "provider": "openrouter",
+   "published_at": "2026-12-16T07:12:49Z",
+   "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+   "links": [],
+   "status": "confirmed",
+   "metrics": {
+    "scope": "platform",
+    "model": "openrouter/z-ai/glm-5.1",
+    "old": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 0.9394,
+     "output": 2.9524,
+     "cache_read": 0.17446,
+     "cache_write": null
+    },
+    "new": {
+     "tier": "standard",
+     "region": null,
+     "currency": "USD",
+     "input": 1.4,
+     "output": 4.4,
+     "cache_read": 0.26,
+     "cache_write": null
+    }
+   }
+  },
   {
    "id": "prices:price-change:openrouter/qwen/qwen3.6-35b-a3b:2026-12-16T06:42:51Z",
    "type": "price-change",
