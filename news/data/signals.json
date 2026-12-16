@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:a02b83d21e",
+   "type": "sdk-release",
+   "title": "b13359",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T03:15:01Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-16T03:19:29Z"
+  },
+  {
    "id": "news:sdk-release:94ae63ffdd",
    "type": "sdk-release",
    "title": "v7.75.0",
@@ -12074,5 +12086,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T03:04:36Z"
+ "updated_at": "2026-12-16T03:19:35Z"
 }
