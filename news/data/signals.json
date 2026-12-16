@@ -2084,6 +2084,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:6a35f2eec2",
+   "type": "release-note",
+   "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T19:49:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:5c0afb2ee4",
+   "type": "release-note",
+   "title": "Gemini Live Duplex 1 (gemini-live-duplex-1)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T19:49:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:2347001989",
+   "type": "release-note",
+   "title": "Live Interactions API (WebRTC and WebSocket)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-16T19:49:19Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:8ff4051671",
    "type": "discussion",
    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
@@ -12581,5 +12620,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T19:34:58Z"
+ "updated_at": "2026-12-16T19:49:41Z"
 }
