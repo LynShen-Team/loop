@@ -2087,6 +2087,18 @@
    "seen_at": "2026-12-16T16:34:26Z"
   },
   {
+   "id": "news:article:ac625fa42e",
+   "type": "article",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimenta…",
+   "provider": null,
+   "published_at": "2026-12-16T16:33:19Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-16T22:04:28Z"
+  },
+  {
    "id": "news:sdk-release:53c5e183a2",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.71",
@@ -12714,5 +12726,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T21:49:42Z"
+ "updated_at": "2026-12-16T22:04:34Z"
 }
