@@ -1923,6 +1923,32 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:24b4216c34",
+   "type": "release-note",
+   "title": "API tracing now covers the advisor tool’s calls to its model.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T07:34:32Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-16T07:34:32Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:2559cdc9c6",
+   "type": "release-note",
+   "title": "API tracing now covers compactions in Managed Agents sessions.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T07:34:32Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-16T07:34:32Z",
+   "date_only": true
+  },
+  {
    "id": "news:sdk-release:fd6924ce4d",
    "type": "sdk-release",
    "title": "v7.76.0",
@@ -2277,6 +2303,32 @@
    "source": "google-gemini-changelog",
    "class": "official",
    "seen_at": "2026-12-15T21:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:32f6521a60",
+   "type": "release-note",
+   "title": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls wit…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-15T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-16T07:34:32Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:dfd08643e3",
+   "type": "release-note",
+   "title": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed).",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-15T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-16T07:34:32Z",
    "date_only": true
   },
   {
@@ -12110,5 +12162,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T07:19:44Z"
+ "updated_at": "2026-12-16T07:34:47Z"
 }
