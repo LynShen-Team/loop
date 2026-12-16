@@ -1923,6 +1923,35 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:01e5f774a0",
+   "type": "release-note",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "provider": "google",
+   "published_at": "2026-12-16T16:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-16T16:19:21Z"
+  },
+  {
+   "id": "news:discussion:8ff4051671",
+   "type": "discussion",
+   "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T15:19:06Z",
+   "source_url": "https://news.ycombinator.com/item?id=50920909",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-16T16:19:23Z",
+   "metrics": {
+    "points": 71,
+    "comments": 24,
+    "link": "https://github.com/saadkamal/opensky"
+   }
+  },
+  {
    "id": "news:article:ee16f3349e",
    "type": "article",
    "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
@@ -12317,5 +12346,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T16:04:39Z"
+ "updated_at": "2026-12-16T16:19:52Z"
 }
