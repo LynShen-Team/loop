@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:mistral/mistral5",
+   "canon": "mistral5",
+   "name": "Mistral 5",
+   "provider": "mistral",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-17T16:05:10Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=50937919",
+     "seen_at": "2026-12-17T16:05:10Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:mistral/mistral5flash",
    "canon": "mistral5flash",
    "name": "mistral-5-flash",
@@ -1973,6 +1990,23 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:discussion:5283b4ff24",
+   "type": "discussion",
+   "title": "Mistral 5 Flash and Nano",
+   "summary": null,
+   "provider": "mistral",
+   "published_at": "2026-12-17T16:05:10Z",
+   "source_url": "https://news.ycombinator.com/item?id=50937919",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T16:49:31Z",
+   "metrics": {
+    "points": 77,
+    "comments": 23,
+    "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+   }
+  },
   {
    "id": "news:discussion:542b56fc33",
    "type": "discussion",
@@ -13072,5 +13106,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T16:34:46Z"
+ "updated_at": "2026-12-17T16:49:51Z"
 }
