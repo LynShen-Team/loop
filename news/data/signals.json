@@ -1997,6 +1997,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:78c11b91bf",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.73",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T23:03:27Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.73",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T23:04:33Z"
+  },
+  {
+   "id": "news:article:526bb0dcb7",
+   "type": "article",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T22:51:03Z",
+   "source_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "huggingface-blog",
+   "class": "media",
+   "seen_at": "2026-12-17T23:04:39Z"
+  },
+  {
    "id": "news:sdk-release:6d028f5b76",
    "type": "sdk-release",
    "title": "v0.40.24",
@@ -2166,6 +2190,18 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-17T17:49:21Z"
+  },
+  {
+   "id": "news:sdk-release:aee5a42dbb",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.72",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T16:53:17Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.72",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T23:04:33Z"
   },
   {
    "id": "news:discussion:1616ee6ce7",
@@ -13365,5 +13401,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T22:49:40Z"
+ "updated_at": "2026-12-17T23:04:49Z"
 }
