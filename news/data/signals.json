@@ -1997,6 +1997,35 @@
  ],
  "posts": [
   {
+   "id": "news:article:2ed22961da",
+   "type": "article",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an…",
+   "provider": null,
+   "published_at": "2026-12-17T18:53:08Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-17T19:04:36Z"
+  },
+  {
+   "id": "news:discussion:3f96d07c69",
+   "type": "discussion",
+   "title": "Mistral 5 Nano and Flash",
+   "summary": null,
+   "provider": "mistral",
+   "published_at": "2026-12-17T18:33:57Z",
+   "source_url": "https://news.ycombinator.com/item?id=50940325",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T19:04:28Z",
+   "metrics": {
+    "points": 88,
+    "comments": 98,
+    "link": "https://mistral.ai/news/mistral-5/"
+   }
+  },
+  {
    "id": "news:article:cb67e55bea",
    "type": "article",
    "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -2309,6 +2338,23 @@
    "metrics": {
     "points": 166,
     "comments": 40,
+    "link": "https://news.ycombinator.com/item?id=50927814"
+   }
+  },
+  {
+   "id": "news:discussion:fb60152953",
+   "type": "discussion",
+   "title": "I don't want your Claude output",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T23:28:40Z",
+   "source_url": "https://news.ycombinator.com/item?id=50927814",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T19:04:28Z",
+   "metrics": {
+    "points": 1753,
+    "comments": 785,
     "link": "https://news.ycombinator.com/item?id=50927814"
    }
   },
@@ -13271,5 +13317,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T18:49:38Z"
+ "updated_at": "2026-12-17T19:04:46Z"
 }
