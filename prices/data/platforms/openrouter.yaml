@@ -1667,7 +1667,7 @@ models:
       - currency: USD
         input: 0.207
         output: 8.1
-        cache_read: 0.178
+        cache_read: 0.155
       - tier: batch
         currency: USD
         input: 0.372
