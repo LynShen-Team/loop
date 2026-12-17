@@ -1991,6 +1991,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f5ba3d807b",
+   "type": "discussion",
+   "title": "Claude Conjectures",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T17:05:34Z",
+   "source_url": "https://news.ycombinator.com/item?id=50938868",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T17:49:25Z",
+   "metrics": {
+    "points": 63,
+    "comments": 21,
+    "link": "https://www.anthropic.com/conjectures"
+   }
+  },
+  {
    "id": "news:release-note:d074fb6b82",
    "type": "release-note",
    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -2001,6 +2018,18 @@
    "source": "google-ai-blog",
    "class": "official",
    "seen_at": "2026-12-17T17:19:47Z"
+  },
+  {
+   "id": "news:release-note:c1580fd0a9",
+   "type": "release-note",
+   "title": "Global post-election report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+   "provider": "openai",
+   "published_at": "2026-12-17T17:00:00Z",
+   "source_url": "https://openai.com/index/global-post-election-report",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-17T17:49:21Z"
   },
   {
    "id": "news:discussion:5283b4ff24",
@@ -13130,5 +13159,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T17:34:37Z"
+ "updated_at": "2026-12-17T17:49:42Z"
 }
