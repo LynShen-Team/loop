@@ -3270,15 +3270,15 @@ models:
     canonical: alibaba/qwen3.8-27b
     status: active
     context_window: 1024000
-    max_output: 65536
+    max_output: 900000
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 1.35
-        cache_read: 0.018
+        input: 0.45
+        output: 3
+        cache_read: 0.1
       - tier: batch
         currency: USD
         input: 0.16
