@@ -725,7 +725,7 @@ models:
     prices:
       - currency: USD
         input: 0.888188
-        output: 1.5239
+        output: 1.5082
         cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -1721,15 +1721,15 @@ models:
     canonical: nvidia/nemotron-3-ultra-550b-a55b
     status: active
     context_window: 262144
-    max_output: 16384
+    max_output: 235929
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.5
-        output: 2.2
-        cache_read: 0.1
+        input: 0.3
+        output: 1.2
+        cache_read: 0.06
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b
     verified: 2026-12-17
