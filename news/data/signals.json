@@ -1923,6 +1923,19 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:e5b4c6df88",
+   "type": "release-note",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "provider": "openai",
+   "published_at": "2026-12-17T09:31:03Z",
+   "source_url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-17T09:31:03Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:2cdc666d9c",
    "type": "discussion",
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
@@ -12951,5 +12964,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T09:19:37Z"
+ "updated_at": "2026-12-17T09:31:31Z"
 }
