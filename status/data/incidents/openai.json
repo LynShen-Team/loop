@@ -40,21 +40,21 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Agent",
-        "ChatGPT · Conversations",
-        "ChatGPT · Space",
-        "ChatGPT · Codex in ChatGPT Desktop",
-        "ChatGPT · Compliance API",
-        "ChatGPT · Plugins",
-        "ChatGPT · Dots",
+        "ChatGPT · File uploads",
         "ChatGPT · Voice mode",
+        "ChatGPT · Plugins",
+        "ChatGPT · Image Generation",
+        "ChatGPT · Deep Research",
+        "ChatGPT · Conversations",
         "ChatGPT · Search",
         "ChatGPT · ChatGPT Work",
-        "ChatGPT · Deep Research",
-        "ChatGPT · File uploads",
-        "ChatGPT · Sites",
+        "ChatGPT · Dots",
         "ChatGPT · Login",
-        "ChatGPT · Image Generation"
+        "ChatGPT · Compliance API",
+        "ChatGPT · Agent",
+        "ChatGPT · Codex in ChatGPT Desktop",
+        "ChatGPT · Space",
+        "ChatGPT · Sites"
       ],
       "updated_at": null
     },
@@ -67,8 +67,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · File uploads",
-        "ChatGPT · Conversations"
+        "ChatGPT · Conversations",
+        "ChatGPT · File uploads"
       ],
       "updated_at": null
     },
@@ -81,20 +81,20 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "APIs · Batch",
-        "APIs · Responses",
         "APIs · Embeddings",
+        "APIs · Login",
+        "APIs · Chat Completions",
+        "APIs · Responses",
+        "APIs · Images",
+        "APIs · Moderations",
+        "APIs · Batch",
         "APIs · Files",
         "APIs · Realtime",
+        "APIs · Fine-tuning",
+        "APIs · Decisions",
         "APIs · Audio",
         "APIs · Agents",
-        "APIs · Login",
-        "APIs · Decisions",
-        "APIs · Chat Completions",
-        "APIs · Fine-tuning",
-        "APIs · Moderations",
-        "APIs · Live",
-        "APIs · Images"
+        "APIs · Live"
       ],
       "updated_at": null
     },
@@ -107,26 +107,26 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "Codex · Codex on Web",
         "ChatGPT · ChatGPT Work",
+        "Codex · Codex on Web",
         "Codex · Codex API",
-        "ChatGPT · Dots",
         "Codex · VS Code extension",
         "Codex · CLI",
-        "APIs · Files",
-        "APIs · Login",
-        "APIs · Realtime",
-        "APIs · Images",
+        "ChatGPT · Dots",
         "APIs · Fine-tuning",
+        "APIs · Agents",
         "APIs · Live",
-        "APIs · Batch",
-        "APIs · Responses",
-        "APIs · Chat Completions",
-        "APIs · Moderations",
+        "APIs · Audio",
         "APIs · Decisions",
         "APIs · Embeddings",
-        "APIs · Audio",
-        "APIs · Agents"
+        "APIs · Login",
+        "APIs · Images",
+        "APIs · Realtime",
+        "APIs · Chat Completions",
+        "APIs · Responses",
+        "APIs · Moderations",
+        "APIs · Batch",
+        "APIs · Files"
       ],
       "updated_at": null
     },
@@ -153,12 +153,12 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Conversations",
         "ChatGPT · ChatGPT Work",
         "ChatGPT · Dots",
+        "ChatGPT · Conversations",
+        "ChatGPT · Sites",
         "Codex · Codex on Web",
-        "ChatGPT · Space",
-        "ChatGPT · Sites"
+        "ChatGPT · Space"
       ],
       "updated_at": null
     },
@@ -171,21 +171,21 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · ChatGPT Work",
-        "ChatGPT · Compliance API",
-        "ChatGPT · Image Generation",
-        "ChatGPT · Agent",
-        "ChatGPT · Deep Research",
-        "ChatGPT · Plugins",
-        "ChatGPT · Conversations",
-        "ChatGPT · Codex in ChatGPT Desktop",
-        "ChatGPT · Search",
-        "ChatGPT · Voice mode",
-        "ChatGPT · File uploads",
         "ChatGPT · Sites",
-        "ChatGPT · Login",
+        "ChatGPT · Dots",
+        "ChatGPT · Voice mode",
+        "ChatGPT · Plugins",
+        "ChatGPT · Codex in ChatGPT Desktop",
+        "ChatGPT · File uploads",
+        "ChatGPT · Conversations",
+        "ChatGPT · ChatGPT Work",
         "ChatGPT · Space",
-        "ChatGPT · Dots"
+        "ChatGPT · Image Generation",
+        "ChatGPT · Search",
+        "ChatGPT · Login",
+        "ChatGPT · Agent",
+        "ChatGPT · Compliance API",
+        "ChatGPT · Deep Research"
       ],
       "updated_at": null
     },
@@ -224,8 +224,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · ChatGPT Work",
-        "ChatGPT · Conversations"
+        "ChatGPT · Conversations",
+        "ChatGPT · ChatGPT Work"
       ],
       "updated_at": null
     },
@@ -264,9 +264,9 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Dots",
+        "ChatGPT · Conversations",
         "ChatGPT · Codex in ChatGPT Desktop",
-        "ChatGPT · Conversations"
+        "ChatGPT · Dots"
       ],
       "updated_at": null
     },
@@ -293,8 +293,8 @@
       "severity_raw": "partial_outage",
       "components": [
         "ChatGPT · Conversations",
-        "ChatGPT · Voice mode",
-        "ChatGPT · ChatGPT Work"
+        "ChatGPT · ChatGPT Work",
+        "ChatGPT · Voice mode"
       ],
       "updated_at": null
     },
@@ -307,8 +307,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Conversations",
         "Codex · Codex on Web",
+        "ChatGPT · Conversations",
         "ChatGPT · ChatGPT Work"
       ],
       "updated_at": null
@@ -468,10 +468,10 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Dots",
-        "ChatGPT · Sites",
         "ChatGPT · Login",
+        "ChatGPT · Sites",
         "ChatGPT · ChatGPT Work",
+        "ChatGPT · Dots",
         "ChatGPT · Space",
         "APIs · Live"
       ],
@@ -486,20 +486,20 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "APIs · Realtime",
-        "APIs · Batch",
-        "APIs · Agents",
-        "APIs · Embeddings",
-        "APIs · Images",
-        "APIs · Files",
         "APIs · Login",
-        "APIs · Live",
-        "APIs · Decisions",
         "APIs · Audio",
-        "APIs · Moderations",
-        "APIs · Responses",
+        "APIs · Fine-tuning",
         "APIs · Chat Completions",
-        "APIs · Fine-tuning"
+        "APIs · Realtime",
+        "APIs · Files",
+        "APIs · Embeddings",
+        "APIs · Batch",
+        "APIs · Moderations",
+        "APIs · Images",
+        "APIs · Responses",
+        "APIs · Decisions",
+        "APIs · Agents",
+        "APIs · Live"
       ],
       "updated_at": null
     },
@@ -538,8 +538,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Dots",
         "ChatGPT · ChatGPT Work",
+        "ChatGPT · Dots",
         "Codex · Codex on Web"
       ],
       "updated_at": null
@@ -579,8 +579,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Dots",
-        "ChatGPT · ChatGPT Work"
+        "ChatGPT · ChatGPT Work",
+        "ChatGPT · Dots"
       ],
       "updated_at": null
     },
@@ -607,8 +607,8 @@
       "severity_raw": "degraded_performance",
       "components": [
         "APIs · Chat Completions",
-        "APIs · Responses",
-        "APIs · Batch"
+        "APIs · Batch",
+        "APIs · Responses"
       ],
       "updated_at": null
     },
@@ -647,8 +647,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "Ads Platform · Ads Manager",
-        "Ads Platform · Ads API"
+        "Ads Platform · Ads API",
+        "Ads Platform · Ads Manager"
       ],
       "updated_at": null
     },
@@ -674,8 +674,8 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Conversations",
-        "APIs · Responses"
+        "APIs · Responses",
+        "ChatGPT · Conversations"
       ],
       "updated_at": null
     },
@@ -716,37 +716,37 @@
       "severity_raw": "degraded_performance",
       "components": [
         "ChatGPT · Deep Research",
-        "ChatGPT · Conversations",
+        "Codex · Codex on Web",
+        "ChatGPT · Plugins",
+        "APIs · Live",
+        "APIs · Realtime",
+        "APIs · Agents",
+        "ChatGPT · Dots",
+        "APIs · Chat Completions",
+        "APIs · Files",
+        "ChatGPT · Space",
+        "APIs · Embeddings",
+        "ChatGPT · Login",
+        "ChatGPT · Sites",
+        "APIs · Decisions",
+        "APIs · Moderations",
+        "APIs · Fine-tuning",
+        "APIs · Batch",
+        "ChatGPT · Compliance API",
+        "ChatGPT · ChatGPT Work",
+        "ChatGPT · File uploads",
+        "APIs · Audio",
+        "APIs · Responses",
         "ChatGPT · Voice mode",
         "ChatGPT · Search",
-        "APIs · Files",
-        "Codex · Codex API",
-        "APIs · Agents",
-        "APIs · Embeddings",
-        "APIs · Audio",
-        "APIs · Moderations",
-        "APIs · Decisions",
-        "ChatGPT · ChatGPT Work",
-        "APIs · Fine-tuning",
-        "ChatGPT · Codex in ChatGPT Desktop",
-        "ChatGPT · Compliance API",
-        "Codex · CLI",
-        "APIs · Responses",
-        "APIs · Live",
-        "ChatGPT · Plugins",
-        "ChatGPT · Dots",
-        "ChatGPT · Login",
-        "APIs · Chat Completions",
-        "ChatGPT · Image Generation",
-        "Codex · Codex on Web",
-        "APIs · Realtime",
-        "APIs · Batch",
-        "ChatGPT · Agent",
         "APIs · Images",
-        "ChatGPT · Space",
-        "ChatGPT · File uploads",
-        "ChatGPT · Sites",
-        "APIs · Login"
+        "ChatGPT · Image Generation",
+        "Codex · Codex API",
+        "ChatGPT · Agent",
+        "ChatGPT · Conversations",
+        "ChatGPT · Codex in ChatGPT Desktop",
+        "APIs · Login",
+        "Codex · CLI"
       ],
       "updated_at": null
     },
@@ -759,12 +759,12 @@
       "severity": "major",
       "severity_raw": "partial_outage",
       "components": [
+        "Codex · CLI",
+        "ChatGPT · Login",
+        "Codex · VS Code extension",
         "APIs · Login",
         "Codex · Codex on Web",
-        "ChatGPT · Login",
-        "Codex · Codex API",
-        "Codex · VS Code extension",
-        "Codex · CLI"
+        "Codex · Codex API"
       ],
       "updated_at": null
     },
@@ -777,11 +777,11 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · File uploads",
-        "APIs · Files",
         "APIs · Images",
+        "APIs · Files",
         "ChatGPT · Image Generation",
-        "APIs · Responses"
+        "APIs · Responses",
+        "ChatGPT · File uploads"
       ],
       "updated_at": null
     },
@@ -848,10 +848,10 @@
       "severity_raw": "degraded_performance",
       "components": [
         "Codex · Codex API",
-        "Codex · Codex on Web",
-        "Codex · CLI",
         "Codex · VS Code extension",
-        "ChatGPT · ChatGPT Work"
+        "ChatGPT · ChatGPT Work",
+        "Codex · Codex on Web",
+        "Codex · CLI"
       ],
       "updated_at": null
     },
@@ -1021,11 +1021,11 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Image Generation",
         "ChatGPT · Space",
         "ChatGPT · Dots",
-        "ChatGPT · Conversations",
-        "ChatGPT · ChatGPT Work"
+        "ChatGPT · ChatGPT Work",
+        "ChatGPT · Image Generation",
+        "ChatGPT · Conversations"
       ],
       "updated_at": null
     },
@@ -1160,35 +1160,35 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "APIs · Realtime",
-        "ChatGPT · Login",
+        "Codex · VS Code extension",
+        "ChatGPT · Search",
+        "ChatGPT · Codex in ChatGPT Desktop",
         "APIs · Agents",
+        "Codex · CLI",
+        "Codex · Codex API",
+        "APIs · Chat Completions",
+        "ChatGPT · Plugins",
+        "APIs · Realtime",
+        "Codex · Codex on Web",
+        "ChatGPT · Compliance API",
+        "ChatGPT · ChatGPT Work",
+        "ChatGPT · Voice mode",
+        "APIs · Files",
+        "ChatGPT · Login",
+        "ChatGPT · Conversations",
+        "APIs · Responses",
+        "ChatGPT · Deep Research",
+        "APIs · Embeddings",
+        "APIs · Moderations",
+        "APIs · Login",
+        "APIs · Audio",
+        "ChatGPT · Agent",
+        "APIs · Fine-tuning",
         "ChatGPT · File uploads",
         "ChatGPT · Sites",
-        "ChatGPT · Voice mode",
-        "ChatGPT · ChatGPT Work",
-        "ChatGPT · Search",
-        "ChatGPT · Conversations",
-        "Codex · Codex API",
-        "Codex · VS Code extension",
-        "ChatGPT · Codex in ChatGPT Desktop",
-        "Codex · CLI",
-        "ChatGPT · Plugins",
         "APIs · Images",
-        "Codex · Codex on Web",
-        "ChatGPT · Deep Research",
-        "APIs · Login",
         "APIs · Batch",
-        "ChatGPT · Agent",
-        "ChatGPT · Image Generation",
-        "APIs · Chat Completions",
-        "APIs · Responses",
-        "ChatGPT · Compliance API",
-        "APIs · Audio",
-        "APIs · Moderations",
-        "APIs · Embeddings",
-        "APIs · Fine-tuning",
-        "APIs · Files"
+        "ChatGPT · Image Generation"
       ],
       "updated_at": null
     },
@@ -1202,9 +1202,9 @@
       "severity_raw": "full_outage",
       "components": [
         "Codex · VS Code extension",
-        "Codex · Codex on Web",
+        "Codex · Codex API",
         "Codex · CLI",
-        "Codex · Codex API"
+        "Codex · Codex on Web"
       ],
       "updated_at": null
     },
@@ -1217,19 +1217,19 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "ChatGPT · Search",
-        "ChatGPT · Deep Research",
-        "ChatGPT · File uploads",
-        "ChatGPT · Compliance API",
         "ChatGPT · Conversations",
-        "ChatGPT · Plugins",
-        "ChatGPT · ChatGPT Work",
-        "ChatGPT · Image Generation",
+        "ChatGPT · File uploads",
         "ChatGPT · Sites",
-        "ChatGPT · Agent",
+        "ChatGPT · ChatGPT Work",
         "ChatGPT · Voice mode",
+        "ChatGPT · Search",
+        "ChatGPT · Login",
         "ChatGPT · Codex in ChatGPT Desktop",
-        "ChatGPT · Login"
+        "ChatGPT · Plugins",
+        "ChatGPT · Deep Research",
+        "ChatGPT · Agent",
+        "ChatGPT · Image Generation",
+        "ChatGPT · Compliance API"
       ],
       "updated_at": null
     },
@@ -1281,17 +1281,17 @@
       "severity": "minor",
       "severity_raw": "degraded_performance",
       "components": [
-        "APIs · Images",
-        "APIs · Files",
-        "APIs · Responses",
-        "APIs · Realtime",
-        "APIs · Chat Completions",
-        "APIs · Fine-tuning",
-        "APIs · Batch",
         "APIs · Embeddings",
+        "APIs · Responses",
+        "APIs · Images",
+        "APIs · Fine-tuning",
         "APIs · Moderations",
+        "APIs · Realtime",
+        "APIs · Login",
         "APIs · Audio",
-        "APIs · Login"
+        "APIs · Files",
+        "APIs · Chat Completions",
+        "APIs · Batch"
       ],
       "updated_at": null
     },
