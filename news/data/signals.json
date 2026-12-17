@@ -2045,6 +2045,23 @@
    "seen_at": "2026-12-17T18:04:41Z"
   },
   {
+   "id": "news:discussion:1d33d82b51",
+   "type": "discussion",
+   "title": "Mistral 5 Flash",
+   "summary": null,
+   "provider": "mistral",
+   "published_at": "2026-12-17T17:56:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=50939643",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T18:49:21Z",
+   "metrics": {
+    "points": 77,
+    "comments": 8,
+    "link": "https://docs.mistral.ai/models/mistral-5-flash"
+   }
+  },
+  {
    "id": "news:discussion:f5ba3d807b",
    "type": "discussion",
    "title": "Claude Conjectures",
@@ -13254,5 +13271,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T18:34:40Z"
+ "updated_at": "2026-12-17T18:49:38Z"
 }
