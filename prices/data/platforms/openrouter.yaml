@@ -1315,25 +1315,6 @@ models:
     verified: 2026-12-17
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
-  - id: meta/muse-spark-1.2-contributor
-    name: Muse Spark 1.2 Contributor
-    canonical: meta/muse-spark-1.2-contributor
-    status: active
-    context_window: 1048576
-    max_output: 943718
-    modalities:
-      input: [text, image, video, file]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.1
-        output: 0.2
-        cache_read: 0.002
-    sources:
-      pricing: https://openrouter.ai/meta/muse-spark-1.2-contributor
-    verified: 2026-12-17
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
-
   - id: meta/muse-spark-1.3
     name: Muse Spark 1.3
     canonical: meta/muse-spark-1.3
@@ -1350,25 +1331,6 @@ models:
         cache_read: 0.15
     sources:
       pricing: https://openrouter.ai/meta/muse-spark-1.3
-    verified: 2026-12-17
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
-
-  - id: meta/muse-spark-1.3-contributor
-    name: Muse Spark 1.3 Contributor
-    canonical: meta/muse-spark-1.3-contributor
-    status: active
-    context_window: 1048576
-    max_output: 943718
-    modalities:
-      input: [text, image, video, file]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.1
-        output: 0.2
-        cache_read: 0.002
-    sources:
-      pricing: https://openrouter.ai/meta/muse-spark-1.3-contributor
     verified: 2026-12-17
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
@@ -3973,15 +3935,15 @@ models:
     canonical: zhipu/glm-5.3-flash
     status: active
     context_window: 1048576
-    max_output: 131072
+    max_output: 943718
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.074
-        output: 0.24
-        cache_read: 0.02
+        input: 0.042
+        output: 0.184
+        cache_read: 0.041
       - tier: batch
         currency: USD
         input: 0.023
