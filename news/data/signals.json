@@ -1923,6 +1923,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:bf679b4ee8",
+   "type": "discussion",
+   "title": "I don't want your goddamn Claude output",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T23:28:40Z",
+   "source_url": "https://news.ycombinator.com/item?id=50927814",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T00:04:25Z",
+   "metrics": {
+    "points": 166,
+    "comments": 40,
+    "link": "https://news.ycombinator.com/item?id=50927814"
+   }
+  },
+  {
    "id": "news:release-note:6fad26e50a",
    "type": "release-note",
    "title": "Serverless Training deprecation: GLM 5.3",
@@ -3036,6 +3053,23 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-15T14:34:15Z"
+  },
+  {
+   "id": "news:discussion:030c859dcb",
+   "type": "discussion",
+   "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-12-15T05:56:27Z",
+   "source_url": "https://juejin.cn/post/7719089686044246050",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-17T00:04:27Z",
+   "metrics": {
+    "likes": 2,
+    "comments": 1,
+    "views": 801
+   }
   },
   {
    "id": "news:discussion:de4877acda",
@@ -12738,5 +12772,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-16T23:49:36Z"
+ "updated_at": "2026-12-17T00:04:41Z"
 }
