@@ -795,9 +795,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.045
-        output: 0.25
-        cache_read: 0.0025
+        input: 0.1
+        output: 0.4
+        cache_read: 0.002
       - tier: batch
         currency: USD
         input: 0.035
@@ -1446,7 +1446,7 @@ models:
     name: MiniMax M4
     canonical: minimax/MiniMax-M4
     status: active
-    context_window: 1000000
+    context_window: 1048576
     max_output: 524288
     modalities:
       input: [text, image, video]
