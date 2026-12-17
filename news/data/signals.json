@@ -1991,6 +1991,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:d074fb6b82",
+   "type": "release-note",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "summary": "The new Google Finance app is now on iOS.",
+   "provider": "google",
+   "published_at": "2026-12-17T17:00:00Z",
+   "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-17T17:19:47Z"
+  },
+  {
    "id": "news:discussion:5283b4ff24",
    "type": "discussion",
    "title": "Mistral 5 Flash and Nano",
@@ -2281,6 +2293,18 @@
     "comments": 22,
     "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
    }
+  },
+  {
+   "id": "news:release-note:a44ae1e3be",
+   "type": "release-note",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "provider": "google",
+   "published_at": "2026-12-16T17:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-17T17:19:47Z"
   },
   {
    "id": "news:discussion:c830f663be",
@@ -13106,5 +13130,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T17:04:37Z"
+ "updated_at": "2026-12-17T17:20:06Z"
 }
