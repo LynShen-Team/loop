@@ -1997,6 +1997,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:6d028f5b76",
+   "type": "sdk-release",
+   "title": "v0.40.24",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T22:05:01Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T22:19:57Z"
+  },
+  {
    "id": "news:article:a374f7273c",
    "type": "article",
    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -13353,5 +13365,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T22:04:39Z"
+ "updated_at": "2026-12-17T22:20:02Z"
 }
