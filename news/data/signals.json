@@ -3227,6 +3227,23 @@
    "seen_at": "2026-12-15T03:04:22Z"
   },
   {
+   "id": "news:discussion:2912c5a4fa",
+   "type": "discussion",
+   "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-15T02:32:57Z",
+   "source_url": "https://juejin.cn/post/7719077815522181156",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-17T06:49:38Z",
+   "metrics": {
+    "likes": 4,
+    "comments": 2,
+    "views": 806
+   }
+  },
+  {
    "id": "news:release-note:6ee5350158",
    "type": "release-note",
    "title": "DeepSeek V4.1 Flash 1214 on the Orchestrator API",
@@ -12882,5 +12899,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T06:34:41Z"
+ "updated_at": "2026-12-17T06:49:55Z"
 }
