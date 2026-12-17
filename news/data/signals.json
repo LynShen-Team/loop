@@ -1935,6 +1935,18 @@
    "seen_at": "2026-12-17T01:49:32Z"
   },
   {
+   "id": "news:sdk-release:747ece21df",
+   "type": "sdk-release",
+   "title": "b13406: server : prefer localhost in the printed URL for 127.0.0.1 (#34847)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T00:33:08Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13406",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T03:19:32Z"
+  },
+  {
    "id": "news:article:26d02030c2",
    "type": "article",
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -12824,5 +12836,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T03:04:33Z"
+ "updated_at": "2026-12-17T03:19:38Z"
 }
