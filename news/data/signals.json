@@ -1991,6 +1991,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:7e2ac7705a",
+   "type": "article",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "summary": "Claude can also now live translate a conversation with another person",
+   "provider": null,
+   "published_at": "2026-12-17T18:00:08Z",
+   "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-17T18:04:43Z"
+  },
+  {
+   "id": "news:release-note:7f1d914be0",
+   "type": "release-note",
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+   "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria.",
+   "provider": "nvidia",
+   "published_at": "2026-12-17T18:00:00Z",
+   "source_url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "source": "nvidia-dev-blog",
+   "class": "official",
+   "seen_at": "2026-12-17T18:04:41Z"
+  },
+  {
    "id": "news:discussion:f5ba3d807b",
    "type": "discussion",
    "title": "Claude Conjectures",
@@ -2030,6 +2054,23 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-17T17:49:21Z"
+  },
+  {
+   "id": "news:discussion:1616ee6ce7",
+   "type": "discussion",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T16:45:43Z",
+   "source_url": "https://news.ycombinator.com/item?id=50938539",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T18:04:34Z",
+   "metrics": {
+    "points": 103,
+    "comments": 36,
+    "link": "https://canarics.com/blog/google-suspended-our-gcp-project"
+   }
   },
   {
    "id": "news:discussion:5283b4ff24",
@@ -13159,5 +13200,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T17:49:42Z"
+ "updated_at": "2026-12-17T18:04:51Z"
 }
