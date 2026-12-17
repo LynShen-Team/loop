@@ -6,15 +6,21 @@
    "canon": "mistral5",
    "name": "Mistral 5",
    "provider": "mistral",
-   "status": "unconfirmed",
+   "status": "confirmed",
    "first_seen": "2026-12-17T16:05:10Z",
-   "confirmed_at": null,
+   "confirmed_at": "2026-12-17T12:00:06Z",
    "sources": [
     {
      "source": "hacker-news",
      "class": "forum",
      "url": "https://news.ycombinator.com/item?id=50937919",
      "seen_at": "2026-12-17T16:05:10Z"
+    },
+    {
+     "source": "mistral-news",
+     "class": "official",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "seen_at": "2026-12-17T12:00:06Z"
     }
    ]
   },
@@ -1991,6 +1997,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:cb67e55bea",
+   "type": "article",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leadin…",
+   "provider": null,
+   "published_at": "2026-12-17T18:29:37Z",
+   "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-17T18:34:29Z"
+  },
+  {
    "id": "news:article:80d055c5ee",
    "type": "article",
    "title": "You can use Claude to dictate text in other apps and websites now",
@@ -2129,6 +2147,30 @@
    "source": "google-ai-blog",
    "class": "official",
    "seen_at": "2026-12-17T14:34:19Z"
+  },
+  {
+   "id": "news:release-note:28d74d6624",
+   "type": "release-note",
+   "title": "Mistral 5. Nano and Flash",
+   "summary": null,
+   "provider": "mistral",
+   "published_at": "2026-12-17T12:00:06Z",
+   "source_url": "https://mistral.ai/news/mistral-5/",
+   "source": "mistral-news",
+   "class": "official",
+   "seen_at": "2026-12-17T18:34:25Z"
+  },
+  {
+   "id": "news:article:5b02f7d797",
+   "type": "article",
+   "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+   "summary": "国产算力生态迎来新变量",
+   "provider": null,
+   "published_at": "2026-12-17T10:54:26Z",
+   "source_url": "https://www.qbitai.com/2026/12/517805.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-17T18:34:32Z"
   },
   {
    "id": "news:article:e70180ed54",
@@ -13212,5 +13254,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T18:19:46Z"
+ "updated_at": "2026-12-17T18:34:40Z"
 }
