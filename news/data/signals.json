@@ -1997,6 +1997,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:8ee9dfff60",
+   "type": "sdk-release",
+   "title": "Release v0.74.1",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-17T20:49:21Z",
+   "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+   "source": "gemini-cli-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T21:04:30Z"
+  },
+  {
    "id": "news:article:2ed22961da",
    "type": "article",
    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -2258,6 +2270,18 @@
     "replies": 20,
     "node": "openai"
    }
+  },
+  {
+   "id": "news:sdk-release:1c39368d56",
+   "type": "sdk-release",
+   "title": "v0.40.23",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T04:25:36Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-17T21:04:38Z"
   },
   {
    "id": "news:discussion:2cdc666d9c",
@@ -13317,5 +13341,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T20:49:42Z"
+ "updated_at": "2026-12-17T21:04:42Z"
 }
