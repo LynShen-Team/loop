@@ -2323,6 +2323,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:a98fa752a2",
+   "type": "release-note",
+   "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta hea…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-17T07:49:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:ca05731abd",
+   "type": "release-note",
+   "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now r…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-17T07:49:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:81dbf87c3b",
+   "type": "release-note",
+   "title": "We’ve launched support for signing in with Claude in beta.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-17T07:49:22Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:8ff4051671",
    "type": "discussion",
    "title": "Opensky – The best open-source alternative to OpenAI Skydive",
@@ -3032,6 +3071,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-16T07:34:32Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a9496d3573",
+   "type": "release-note",
+   "title": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-15T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-17T07:49:22Z",
    "date_only": true
   },
   {
@@ -12899,5 +12951,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T07:34:42Z"
+ "updated_at": "2026-12-17T07:49:46Z"
 }
