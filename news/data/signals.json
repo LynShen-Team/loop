@@ -1923,6 +1923,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:0e44f5f8f5",
+   "type": "release-note",
+   "title": "What artists taught us about creative tools in 2026",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
+   "provider": "google",
+   "published_at": "2026-12-17T14:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-17T14:34:19Z"
+  },
+  {
    "id": "news:article:e70180ed54",
    "type": "article",
    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
@@ -2400,6 +2412,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-17T07:49:22Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0bcbbdcbe9",
+   "type": "release-note",
+   "title": "Post-training: Qwen4 35B A3B",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-17T14:34:33Z",
    "date_only": true
   },
   {
@@ -12992,5 +13017,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T14:19:45Z"
+ "updated_at": "2026-12-17T14:34:41Z"
 }
