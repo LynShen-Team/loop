@@ -1974,6 +1974,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:542b56fc33",
+   "type": "discussion",
+   "title": "New Mistral Model",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T15:30:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=50937281",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-17T16:34:26Z",
+   "metrics": {
+    "points": 66,
+    "comments": 5,
+    "link": "https://twitter.com/MistralAI/status/2133584867233268201"
+   }
+  },
+  {
    "id": "news:release-note:0e44f5f8f5",
    "type": "release-note",
    "title": "What artists taught us about creative tools in 2026",
@@ -13055,5 +13072,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T16:19:38Z"
+ "updated_at": "2026-12-17T16:34:46Z"
 }
