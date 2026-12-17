@@ -724,8 +724,8 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.85697
-        output: 1.5228
+        input: 0.84514
+        output: 1.5381
         cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
@@ -795,9 +795,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.1
-        output: 0.4
-        cache_read: 0.002
+        input: 0.045
+        output: 0.25
+        cache_read: 0.0025
       - tier: batch
         currency: USD
         input: 0.035
@@ -1670,8 +1670,8 @@ models:
         cache_read: 0.155
       - tier: batch
         currency: USD
-        input: 0.7
-        output: 6
+        input: 0.372
+        output: 5.583
         cache_read: 0.1
         note: Batch variant moonshotai/kimi-k3.1-pro:batch.
     sources:
