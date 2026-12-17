@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+<id>https://loop.firmiana.si/api/v1/feeds/zh/provider/RLinf.atom</id><title>Loop — RLinf</title><updated>2026-12-14T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://loop.firmiana.si/api/v1/feeds/zh/provider/RLinf.atom"/><link rel="alternate" type="text/html" href="https://loop.firmiana.si/news/zh/"/>
+<rights>CC BY 4.0</rights><generator>Loop</generator>
+<entry><id>tag:loop.firmiana.si,2026:papers:hf:2612.18627</id><title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title><updated>2026-12-14T00:00:00Z</updated><published>2026-12-14T00:00:00Z</published><link rel="alternate" href="https://huggingface.co/papers/2612.18627"/><link rel="related" href="https://loop.firmiana.si/news/zh/#papers_hf_2612_18627"/><author><name>RLinf</name></author><category term="paper"/><category term="confirmed"/><summary type="text">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories.</summary></entry>
+</feed>

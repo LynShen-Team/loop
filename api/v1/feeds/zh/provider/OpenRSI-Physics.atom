@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+<id>https://loop.firmiana.si/api/v1/feeds/zh/provider/OpenRSI-Physics.atom</id><title>Loop — OpenRSI-Physics</title><updated>2026-12-15T00:00:00Z</updated>
+<link rel="self" type="application/atom+xml" href="https://loop.firmiana.si/api/v1/feeds/zh/provider/OpenRSI-Physics.atom"/><link rel="alternate" type="text/html" href="https://loop.firmiana.si/news/zh/"/>
+<rights>CC BY 4.0</rights><generator>Loop</generator>
+<entry><id>tag:loop.firmiana.si,2026:papers:hf:2612.18501</id><title>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</title><updated>2026-12-15T00:00:00Z</updated><published>2026-12-15T00:00:00Z</published><link rel="alternate" href="https://huggingface.co/papers/2612.18501"/><link rel="related" href="https://loop.firmiana.si/news/zh/#papers_hf_2612_18501"/><author><name>OpenRSI-Physics</name></author><category term="paper"/><category term="confirmed"/><summary type="text">Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown.</summary></entry>
+</feed>

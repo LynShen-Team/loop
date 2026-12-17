@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<id>https://loop.firmiana.si/api/v1/feeds/provider/Covex-Code.atom</id><title>Loop — Covex-Code</title><updated>2026-12-05T14:06:06Z</updated>
+<link rel="self" type="application/atom+xml" href="https://loop.firmiana.si/api/v1/feeds/provider/Covex-Code.atom"/><link rel="alternate" type="text/html" href="https://loop.firmiana.si/news/"/>
+<rights>CC BY 4.0</rights><generator>Loop</generator>
+<entry><id>tag:loop.firmiana.si,2026:opensource:github-new:Covex-Code/covex-neuron</id><title>Covex-Code/covex-neuron</title><updated>2026-12-05T14:06:06Z</updated><published>2026-12-05T14:06:06Z</published><link rel="alternate" href="https://github.com/Covex-Code/covex-neuron"/><link rel="related" href="https://loop.firmiana.si/news/#opensource_github-new_Covex-Code_covex-neuron"/><author><name>Covex-Code</name></author><category term="github-new"/><category term="confirmed"/><summary type="text">Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.</summary></entry>
+</feed>
