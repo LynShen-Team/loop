@@ -6,10 +6,10 @@
     "page": "https://developers.openai.com/api/docs/deprecations"
   },
   "http": {
-    "etag": "W/\"d78dcbf5d10050617f91a5173f15a43f\"",
-    "last_modified": "Tue, 15 Dec 2026 16:56:28 GMT"
+    "etag": "W/\"3141f74d7f6721b85661576a9897fa41\"",
+    "last_modified": "Thu, 17 Dec 2026 02:27:58 GMT"
   },
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-17",
   "records": [
     {
       "key": "tts-1",
@@ -543,21 +543,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "key": "self-serve-fine-tuning-api-and-dashboard",
-      "kind": "feature",
-      "models": [],
-      "label": "Self-serve fine-tuning API and dashboard",
-      "state": "restricted",
-      "announced": "2026-05-07",
-      "shutdown": "2026-12-15",
-      "precision": "exact",
-      "replacement": [],
-      "replacement_text": "See the fine-tuning timeline.",
-      "note": null,
-      "source": "https://developers.openai.com/api/docs/deprecations",
-      "first_seen": "2026-12-10"
-    },
-    {
       "key": "gpt-5-2-gpt-5-4-and-gpt-5-4-mini-with-eu-data-residency-and-",
       "kind": "feature",
       "models": [],
@@ -586,6 +571,21 @@
       "note": null,
       "source": "https://developers.openai.com/api/docs/deprecations",
       "first_seen": "2026-12-01"
+    },
+    {
+      "key": "self-serve-fine-tuning-api-and-dashboard",
+      "kind": "feature",
+      "models": [],
+      "label": "Self-serve fine-tuning API and dashboard",
+      "state": "retired",
+      "announced": "2026-05-07",
+      "shutdown": "2026-12-15",
+      "precision": "exact",
+      "replacement": [],
+      "replacement_text": "Use existing models and manage checkpoint access",
+      "note": null,
+      "source": "https://developers.openai.com/api/docs/deprecations",
+      "first_seen": "2026-12-10"
     },
     {
       "key": "gpt-5",
