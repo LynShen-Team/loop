@@ -2,6 +2,40 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:mistral/mistral5flash",
+   "canon": "mistral5flash",
+   "name": "mistral-5-flash",
+   "provider": "mistral",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-17T15:51:29Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+     "seen_at": "2026-12-17T15:51:29Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/mistral5nano",
+   "canon": "mistral5nano",
+   "name": "mistral-5-nano",
+   "provider": "mistral",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-17T15:51:29Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+     "seen_at": "2026-12-17T15:51:29Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:openai/gpt63astralaw",
    "canon": "gpt63astralaw",
    "name": "gpt-6.3-astra-law",
@@ -1831,6 +1865,23 @@
      "source": "openrouter-models",
      "class": "aggregator",
      "url": "https://openrouter.ai/z-ai/glm-5.2:tee",
+     "seen_at": "2026-06-16T17:45:30Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:zhipu/glm52batch",
+   "canon": "glm52batch",
+   "name": "glm-5.2:batch",
+   "provider": "zhipu",
+   "status": "unconfirmed",
+   "first_seen": "2026-06-16T17:45:30Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/z-ai/glm-5.2:batch",
      "seen_at": "2026-06-16T17:45:30Z"
     }
    ]
@@ -13004,5 +13055,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T16:00:10Z"
+ "updated_at": "2026-12-17T16:04:42Z"
 }
