@@ -3031,14 +3031,15 @@ models:
     canonical: alibaba/qwen3.6-27b
     status: active
     context_window: 262144
-    max_output: 81920
+    max_output: 32768
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.32
+        input: 0.45
         output: 3.2
+        cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-27b
     verified: 2026-12-18
