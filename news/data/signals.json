@@ -2230,6 +2230,18 @@
    "seen_at": "2026-12-18T13:04:31Z"
   },
   {
+   "id": "news:release-note:bb0b7a9e33",
+   "type": "release-note",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+   "provider": "openai",
+   "published_at": "2026-12-18T08:00:00Z",
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T16:19:23Z"
+  },
+  {
    "id": "news:discussion:f63012120d",
    "type": "discussion",
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -13912,5 +13924,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T16:04:47Z"
+ "updated_at": "2026-12-18T16:19:44Z"
 }
