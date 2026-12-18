@@ -2031,6 +2031,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f63012120d",
+   "type": "discussion",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T05:30:04Z",
+   "source_url": "https://news.ycombinator.com/item?id=50947359",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T08:04:19Z",
+   "metrics": {
+    "points": 61,
+    "comments": 25,
+    "link": "https://github.com/web-casa/divemakeup"
+   }
+  },
+  {
    "id": "news:sdk-release:7a1ee68b38",
    "type": "sdk-release",
    "title": "b13450",
@@ -13680,5 +13697,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T07:49:56Z"
+ "updated_at": "2026-12-18T08:04:33Z"
 }
