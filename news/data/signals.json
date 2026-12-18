@@ -2,6 +2,142 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:google/gemini4argondeveloperguidemd",
+   "canon": "gemini4argondeveloperguidemd",
+   "name": "gemini-4-argon-developer-guide.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini38flashttsdeveloperguidemd",
+   "canon": "gemini38flashttsdeveloperguidemd",
+   "name": "gemini-3-8-flash-tts-developer-guide.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini35transcribedeveloperguidemd",
+   "canon": "gemini35transcribedeveloperguidemd",
+   "name": "gemini-3-5-transcribe-developer-guide.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini37flashdeveloperguidemd",
+   "canon": "gemini37flashdeveloperguidemd",
+   "name": "gemini-3-7-flash-developer-guide.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini4md",
+   "canon": "gemini4md",
+   "name": "gemini-4.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini4argonshowcasemd",
+   "canon": "gemini4argonshowcasemd",
+   "name": "gemini-4-argon-showcase.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini4carbondeveloperguidemd",
+   "canon": "gemini4carbondeveloperguidemd",
+   "name": "gemini-4-carbon-developer-guide.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:google/gemini4carbonshowcasemd",
+   "canon": "gemini4carbonshowcasemd",
+   "name": "gemini-4-carbon-showcase.md",
+   "provider": "google",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T10:34:23Z",
+   "confirmed_at": "2026-12-18T10:34:23Z",
+   "sources": [
+    {
+     "source": "google-models-index",
+     "class": "official",
+     "url": "https://aistudio.google.com/llms.txt",
+     "seen_at": "2026-12-18T10:34:23Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:stepfun/step5previewretirementmd",
    "canon": "step5previewretirementmd",
    "name": "step-5-preview-retirement.md",
@@ -13697,5 +13833,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T10:19:45Z"
+ "updated_at": "2026-12-18T10:34:48Z"
 }
