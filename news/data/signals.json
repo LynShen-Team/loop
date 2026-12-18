@@ -2031,6 +2031,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:181b066f69",
+   "type": "sdk-release",
+   "title": "v7.78.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-18T03:39:36Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T03:49:24Z"
+  },
+  {
    "id": "news:discussion:f7494288f0",
    "type": "discussion",
    "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
@@ -2587,6 +2599,18 @@
    "source": "fireworks-changelog",
    "class": "official",
    "seen_at": "2026-12-16T22:34:30Z"
+  },
+  {
+   "id": "news:sdk-release:4660759550",
+   "type": "sdk-release",
+   "title": "v7.77.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-16T22:29:24Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T03:49:24Z"
   },
   {
    "id": "news:release-note:51fc4c82d4",
@@ -13547,5 +13571,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T03:34:42Z"
+ "updated_at": "2026-12-18T03:49:40Z"
 }
