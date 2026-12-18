@@ -2038,6 +2038,18 @@
    "seen_at": "2026-12-17T23:04:33Z"
   },
   {
+   "id": "news:sdk-release:1659ff9e3e",
+   "type": "sdk-release",
+   "title": "0.179.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-17T22:54:28Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T01:35:01Z"
+  },
+  {
    "id": "news:article:526bb0dcb7",
    "type": "article",
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -13454,5 +13466,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T01:19:46Z"
+ "updated_at": "2026-12-18T01:35:15Z"
 }
