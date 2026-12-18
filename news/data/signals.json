@@ -2409,6 +2409,19 @@
    }
   },
   {
+   "id": "news:release-note:3f0ab1d79f",
+   "type": "release-note",
+   "title": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-17T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-18T07:49:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:542b56fc33",
    "type": "discussion",
    "title": "New Mistral Model",
@@ -8984,6 +8997,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7171774762",
+   "type": "release-note",
+   "title": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-03T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-18T07:49:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:eb25c43a0f",
    "type": "discussion",
    "title": "Introducing MiniMax M4",
@@ -11383,6 +11409,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7efd9994d2",
+   "type": "release-note",
+   "title": "We’ve added the data controls API, in beta.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-11-24T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-18T07:49:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:a1ac49db04",
    "type": "release-note",
    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -13329,6 +13368,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:fe8dba4a1b",
+   "type": "release-note",
+   "title": "You can now let a Claude Managed Agents agent use dynamic workflows, in beta with the managed-agents-2026-04-01 beta header.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-18T07:49:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:3cfbf1b575",
    "type": "release-note",
    "title": "Gemini 3.7 Flash deprecation",
@@ -13628,5 +13680,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T07:34:47Z"
+ "updated_at": "2026-12-18T07:49:56Z"
 }
