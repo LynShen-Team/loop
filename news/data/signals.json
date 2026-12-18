@@ -110,6 +110,23 @@
    ]
   },
   {
+   "id": "news:new-model:deepseek/deepseekv41flash1214tee",
+   "canon": "deepseekv41flash1214tee",
+   "name": "deepseek-v4.1-flash-1214:tee",
+   "provider": "deepseek",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-14T12:23:00Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+     "seen_at": "2026-12-14T12:23:00Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:openai/gpt63astrahealthcare",
    "canon": "gpt63astrahealthcare",
    "name": "gpt-6.3-astra-healthcare",
@@ -13437,5 +13454,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T00:49:42Z"
+ "updated_at": "2026-12-18T01:04:53Z"
 }
