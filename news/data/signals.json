@@ -2167,6 +2167,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:2364d67a44",
+   "type": "sdk-release",
+   "title": "sdk-v1.23.0",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-18T18:43:18Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T18:49:28Z"
+  },
+  {
    "id": "news:release-note:6403d03ea9",
    "type": "release-note",
    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
@@ -2286,6 +2298,23 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-18T15:04:32Z"
+  },
+  {
+   "id": "news:discussion:cfef72e6d5",
+   "type": "discussion",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-18T14:57:47Z",
+   "source_url": "https://news.ycombinator.com/item?id=50952346",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T18:49:25Z",
+   "metrics": {
+    "points": 66,
+    "comments": 20,
+    "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+   }
   },
   {
    "id": "news:article:4dad8ccc14",
@@ -3173,6 +3202,18 @@
     "comments": 21,
     "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
    }
+  },
+  {
+   "id": "news:sdk-release:3928e9070d",
+   "type": "sdk-release",
+   "title": "google-cloud-sdk-v1.2.2",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-16T16:44:10Z",
+   "source_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+   "source": "anthropic-sdk-typescript-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T18:49:28Z"
   },
   {
    "id": "news:sdk-release:89f707bb78",
@@ -14044,5 +14085,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T18:34:48Z"
+ "updated_at": "2026-12-18T18:49:44Z"
 }
