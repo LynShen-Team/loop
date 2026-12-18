@@ -1997,6 +1997,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:bd246b616e",
+   "type": "sdk-release",
+   "title": "langchain-openai==1.8.11",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-17T23:52:10Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T00:04:43Z"
+  },
+  {
    "id": "news:sdk-release:78c11b91bf",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.73",
@@ -3859,6 +3871,18 @@
    "source": "perplexity-changelog",
    "class": "official",
    "seen_at": "2026-12-14T21:34:26Z"
+  },
+  {
+   "id": "news:sdk-release:dcc0f7ec92",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.5",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-14T21:09:53Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T00:04:43Z"
   },
   {
    "id": "news:sdk-release:8b694ad4b4",
@@ -13401,5 +13425,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-17T23:49:39Z"
+ "updated_at": "2026-12-18T00:04:53Z"
 }
