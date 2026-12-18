@@ -1090,13 +1090,11 @@ models:
       - currency: USD
         input: 3
         output: 15
-        cache_write: 0.0833333333
         cache_read: 0.15
       - tier: batch
         currency: USD
         input: 1.5
         output: 7.5
-        cache_write: 0.0833333333
         cache_read: 0.075
         note: Batch variant google/gemini-4-neon:batch.
     sources:
