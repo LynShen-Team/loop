@@ -2167,6 +2167,52 @@
  ],
  "posts": [
   {
+   "id": "news:article:9399afe013",
+   "type": "article",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "provider": null,
+   "published_at": "2026-12-18T16:33:45Z",
+   "source_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-18T16:49:37Z"
+  },
+  {
+   "id": "news:discussion:375b3945cd",
+   "type": "discussion",
+   "title": "Gemini Helium",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T16:33:12Z",
+   "source_url": "https://news.ycombinator.com/item?id=50953587",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T16:49:27Z",
+   "metrics": {
+    "points": 71,
+    "comments": 33,
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   }
+  },
+  {
+   "id": "news:discussion:f02c147dd1",
+   "type": "discussion",
+   "title": "Anthropic's Rattle Language",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T16:15:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=50953345",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T16:49:27Z",
+   "metrics": {
+    "points": 84,
+    "comments": 29,
+    "link": "https://github.com/anthropics/rattle"
+   }
+  },
+  {
    "id": "news:release-note:9d19190640",
    "type": "release-note",
    "title": "Gemini Helium (gemini-helium) generally available (GA)",
@@ -7252,6 +7298,18 @@
    "source": "deepmind-blog",
    "class": "official",
    "seen_at": "2026-12-08T17:04:28Z"
+  },
+  {
+   "id": "news:release-note:96a9161032",
+   "type": "release-note",
+   "title": "Introducing Gemini Helium",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-08T14:20:38Z",
+   "source_url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-18T16:49:31Z"
   },
   {
    "id": "news:discussion:4e4ad04dc7",
@@ -13924,5 +13982,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T16:34:44Z"
+ "updated_at": "2026-12-18T16:49:42Z"
 }
