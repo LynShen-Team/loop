@@ -2167,6 +2167,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:c246952b31",
+   "type": "release-note",
+   "title": "Monitor API: backfill on the first run and up to 100 results for each run",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-18T19:34:28Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T19:34:30Z"
+  },
+  {
    "id": "news:sdk-release:2364d67a44",
    "type": "sdk-release",
    "title": "sdk-v1.23.0",
@@ -2217,6 +2229,23 @@
     "points": 71,
     "comments": 33,
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   }
+  },
+  {
+   "id": "news:discussion:c40d43bec9",
+   "type": "discussion",
+   "title": "Gemini Helium",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T16:24:46Z",
+   "source_url": "https://news.ycombinator.com/item?id=50953462",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T19:34:24Z",
+   "metrics": {
+    "points": 65,
+    "comments": 11,
+    "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
    }
   },
   {
@@ -14085,5 +14114,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T19:19:41Z"
+ "updated_at": "2026-12-18T19:34:40Z"
 }
