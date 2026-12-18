@@ -2251,6 +2251,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7db8c5294f",
+   "type": "release-note",
+   "title": "Market beyond your means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "provider": "openai",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://openai.com/index/market-beyond-your-means",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T17:34:19Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -2298,6 +2311,18 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-18T16:19:23Z"
+  },
+  {
+   "id": "news:release-note:f8b78f9bdf",
+   "type": "release-note",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "provider": "openai",
+   "published_at": "2026-12-18T08:00:00Z",
+   "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T17:34:19Z"
   },
   {
    "id": "news:discussion:f63012120d",
@@ -14007,5 +14032,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T17:19:44Z"
+ "updated_at": "2026-12-18T17:34:40Z"
 }
