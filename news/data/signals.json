@@ -2213,6 +2213,23 @@
    }
   },
   {
+   "id": "news:discussion:c9d3fbcf4f",
+   "type": "discussion",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "summary": null,
+   "provider": "mistral",
+   "published_at": "2026-12-18T19:57:18Z",
+   "source_url": "https://news.ycombinator.com/item?id=50956530",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-18T23:04:25Z",
+   "metrics": {
+    "points": 145,
+    "comments": 56,
+    "link": "https://github.com/V3sr/chonk.cpp"
+   }
+  },
+  {
    "id": "news:release-note:5806254fde",
    "type": "release-note",
    "title": "Google models: one more reasoning item before tool calls",
@@ -14257,5 +14274,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T22:49:43Z"
+ "updated_at": "2026-12-18T23:05:04Z"
 }
