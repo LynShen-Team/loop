@@ -2613,6 +2613,22 @@
    "seen_at": "2026-12-18T03:49:24Z"
   },
   {
+   "id": "news:discussion:c91f037ff0",
+   "type": "discussion",
+   "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T22:04:09Z",
+   "source_url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+   "source": "devto",
+   "class": "forum",
+   "seen_at": "2026-12-18T04:49:35Z",
+   "metrics": {
+    "reactions": 30,
+    "comments": 4
+   }
+  },
+  {
    "id": "news:release-note:51fc4c82d4",
    "type": "release-note",
    "title": "Decisions API image limits by model",
@@ -13571,5 +13587,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T04:35:07Z"
+ "updated_at": "2026-12-18T04:49:51Z"
 }
