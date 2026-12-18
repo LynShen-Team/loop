@@ -2167,6 +2167,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:6403d03ea9",
+   "type": "release-note",
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second.",
+   "provider": "nvidia",
+   "published_at": "2026-12-18T17:00:00Z",
+   "source_url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "source": "nvidia-dev-blog",
+   "class": "official",
+   "seen_at": "2026-12-18T17:04:35Z"
+  },
+  {
    "id": "news:article:9399afe013",
    "type": "article",
    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
@@ -13982,5 +13994,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T16:49:42Z"
+ "updated_at": "2026-12-18T17:04:44Z"
 }
