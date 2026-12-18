@@ -2167,6 +2167,30 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:5806254fde",
+   "type": "release-note",
+   "title": "Google models: one more reasoning item before tool calls",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-18T19:49:30Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T19:49:31Z"
+  },
+  {
+   "id": "news:article:16509a6b4a",
+   "type": "article",
+   "title": "Mathematical proof discovery with Gemini",
+   "summary": "Algorithms & Theory",
+   "provider": null,
+   "published_at": "2026-12-18T19:40:25Z",
+   "source_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "source": "google-research-blog",
+   "class": "media",
+   "seen_at": "2026-12-18T19:49:38Z"
+  },
+  {
    "id": "news:release-note:c246952b31",
    "type": "release-note",
    "title": "Monitor API: backfill on the first run and up to 100 results for each run",
@@ -14114,5 +14138,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T19:34:40Z"
+ "updated_at": "2026-12-18T19:49:39Z"
 }
