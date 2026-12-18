@@ -2167,6 +2167,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:f2c09df4bb",
+   "type": "release-note",
+   "title": "Agent API: multi-agent runs",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-18T15:04:30Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T15:04:32Z"
+  },
+  {
    "id": "news:article:4dad8ccc14",
    "type": "article",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -13874,5 +13886,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T14:49:45Z"
+ "updated_at": "2026-12-18T15:04:42Z"
 }
