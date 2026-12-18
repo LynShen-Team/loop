@@ -2501,6 +2501,18 @@
    "seen_at": "2026-12-18T17:34:19Z"
   },
   {
+   "id": "news:release-note:a61e7684ac",
+   "type": "release-note",
+   "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+   "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-18T08:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-18T22:04:33Z"
+  },
+  {
    "id": "news:discussion:f63012120d",
    "type": "discussion",
    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -14232,5 +14244,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T21:49:41Z"
+ "updated_at": "2026-12-18T22:04:43Z"
 }
