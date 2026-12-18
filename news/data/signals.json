@@ -2411,6 +2411,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:c2e4e402fd",
+   "type": "release-note",
+   "title": "From better models to faster inference with Etched",
+   "summary": "OpenAI models sped up inference on Etched chips.",
+   "provider": "openai",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://openai.com/index/faster-inference-with-etched",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T22:34:24Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -14244,5 +14257,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T22:19:41Z"
+ "updated_at": "2026-12-18T22:34:45Z"
 }
