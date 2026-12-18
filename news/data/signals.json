@@ -2167,6 +2167,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:2becaf38fa",
+   "type": "release-note",
+   "title": "GPT-6.1 Terra on the Agent API models page",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-18T20:49:54Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T20:49:55Z"
+  },
+  {
    "id": "news:release-note:5806254fde",
    "type": "release-note",
    "title": "Google models: one more reasoning item before tool calls",
@@ -14174,5 +14186,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T20:34:42Z"
+ "updated_at": "2026-12-18T20:50:08Z"
 }
