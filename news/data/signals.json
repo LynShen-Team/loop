@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:stepfun/step5previewretirementmd",
+   "canon": "step5previewretirementmd",
+   "name": "step-5-preview-retirement.md",
+   "provider": "stepfun",
+   "status": "confirmed",
+   "first_seen": "2026-12-18T03:04:35Z",
+   "confirmed_at": "2026-12-18T03:04:35Z",
+   "sources": [
+    {
+     "source": "stepfun-docs-index",
+     "class": "official",
+     "url": "https://platform.stepfun.com/docs/llms.txt",
+     "seen_at": "2026-12-18T03:04:35Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:mistral/mistral5",
    "canon": "mistral5",
    "name": "Mistral 5",
@@ -13498,5 +13515,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T02:49:41Z"
+ "updated_at": "2026-12-18T03:04:44Z"
 }
