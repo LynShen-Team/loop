@@ -2167,6 +2167,32 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:9d19190640",
+   "type": "release-note",
+   "title": "Gemini Helium (gemini-helium) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T16:04:20Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:22ceb11ec3",
+   "type": "release-note",
+   "title": "Automatic (AUTO) video processing mode",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T16:04:20Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -13886,5 +13912,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T15:49:40Z"
+ "updated_at": "2026-12-18T16:04:47Z"
 }
