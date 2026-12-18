@@ -2167,6 +2167,19 @@
  ],
  "posts": [
   {
+   "id": "news:article:4dad8ccc14",
+   "type": "article",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T13:34:43Z",
+   "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "huggingface-blog",
+   "class": "media",
+   "seen_at": "2026-12-18T13:34:43Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:76e62ef184",
    "type": "article",
    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -13861,5 +13874,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T13:19:47Z"
+ "updated_at": "2026-12-18T13:34:46Z"
 }
