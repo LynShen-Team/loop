@@ -2014,6 +2014,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:817cc02061",
+   "type": "discussion",
+   "title": "Claude：Your account is on hold",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T00:52:23Z",
+   "source_url": "https://www.v2ex.com/t/1265591",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-18T02:49:29Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:bd246b616e",
    "type": "sdk-release",
    "title": "langchain-openai==1.8.11",
@@ -13482,5 +13498,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T02:47:38Z"
+ "updated_at": "2026-12-18T02:49:41Z"
 }
