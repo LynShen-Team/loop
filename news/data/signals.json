@@ -2031,6 +2031,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f7494288f0",
+   "type": "discussion",
+   "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T01:41:37Z",
+   "source_url": "https://www.v2ex.com/t/1265604",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-18T03:19:32Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:817cc02061",
    "type": "discussion",
    "title": "Claude：Your account is on hold",
@@ -13515,5 +13531,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T03:04:44Z"
+ "updated_at": "2026-12-18T03:19:48Z"
 }
