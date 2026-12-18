@@ -2407,6 +2407,18 @@
    "seen_at": "2026-12-18T13:04:31Z"
   },
   {
+   "id": "news:release-note:54598e7810",
+   "type": "release-note",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "provider": "openai",
+   "published_at": "2026-12-18T11:30:00Z",
+   "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T20:07:36Z"
+  },
+  {
    "id": "news:release-note:bb0b7a9e33",
    "type": "release-note",
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -14150,5 +14162,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T20:04:45Z"
+ "updated_at": "2026-12-18T20:07:55Z"
 }
