@@ -2220,6 +2220,22 @@
    "seen_at": "2026-12-18T03:49:24Z"
   },
   {
+   "id": "news:discussion:7359ca2604",
+   "type": "discussion",
+   "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T02:45:01Z",
+   "source_url": "https://www.v2ex.com/t/1265635",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-18T12:34:31Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:f7494288f0",
    "type": "discussion",
    "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
@@ -13833,5 +13849,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T12:20:06Z"
+ "updated_at": "2026-12-18T12:34:46Z"
 }
