@@ -2724,6 +2724,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:1e5db0c112",
+   "type": "release-note",
+   "title": "Post-training: DeepSeek V4.1 Flash 1214",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-17T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-18T17:19:34Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:542b56fc33",
    "type": "discussion",
    "title": "New Mistral Model",
@@ -13994,5 +14007,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T17:04:44Z"
+ "updated_at": "2026-12-18T17:19:44Z"
 }
