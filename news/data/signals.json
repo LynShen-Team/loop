@@ -2453,6 +2453,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:b3a62f2a6a",
+   "type": "release-note",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "provider": "openai",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/qodo",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-18T23:49:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -14286,5 +14299,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T23:44:34Z"
+ "updated_at": "2026-12-18T23:50:03Z"
 }
