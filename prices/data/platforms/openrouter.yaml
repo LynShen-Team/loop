@@ -1693,16 +1693,16 @@ models:
     name: Nemotron 3.5 Lightning
     canonical: nvidia/nemotron-3.5-lightning
     status: active
-    context_window: 1048576
-    max_output: 943718
+    context_window: 262144
+    max_output: 65536
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.03
-        output: 0.15
-        cache_read: 0.006
+        input: 0.02
+        output: 0.096
+        cache_read: 0.01
     sources:
       pricing: https://openrouter.ai/nvidia/nemotron-3.5-lightning
     verified: 2026-12-18
