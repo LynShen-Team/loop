@@ -2031,6 +2031,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:7a1ee68b38",
+   "type": "sdk-release",
+   "title": "b13450",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T05:16:32Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13450",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-18T05:19:37Z"
+  },
+  {
    "id": "news:article:d5a48b3226",
    "type": "article",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -13599,5 +13611,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T05:04:44Z"
+ "updated_at": "2026-12-18T05:19:41Z"
 }
