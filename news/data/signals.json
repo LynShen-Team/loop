@@ -3875,6 +3875,22 @@
    }
   },
   {
+   "id": "news:discussion:66c185c254",
+   "type": "discussion",
+   "title": "突然提示：Gemini 目前不支持你所在的地区",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-16T09:12:58Z",
+   "source_url": "https://www.v2ex.com/t/1265236",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-19T03:04:47Z",
+   "metrics": {
+    "replies": 20,
+    "node": "gemini"
+   }
+  },
+  {
    "id": "news:sdk-release:e03e3ed796",
    "type": "sdk-release",
    "title": "proto-v0.7.0: vllm-proto 0.7.0",
@@ -14405,5 +14421,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T02:49:37Z"
+ "updated_at": "2026-12-19T03:05:01Z"
 }
