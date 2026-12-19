@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:34372eeb5e",
+   "type": "discussion",
+   "title": "Don't Pay Claude API Rates",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T22:47:07Z",
+   "source_url": "https://news.ycombinator.com/item?id=50971112",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-19T23:19:23Z",
+   "metrics": {
+    "points": 95,
+    "comments": 26,
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+   }
+  },
+  {
    "id": "news:discussion:9e0675e95f",
    "type": "discussion",
    "title": "Cancel Claude and Keep AI Research Open",
@@ -14723,5 +14740,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T23:04:46Z"
+ "updated_at": "2026-12-19T23:19:40Z"
 }
