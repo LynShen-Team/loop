@@ -11102,6 +11102,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:fcb13f6af4",
+   "type": "release-note",
+   "title": "Gemini Carbon and Gemini 4 Argon standard pricing",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-01T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-19T01:34:28Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:1ed559b8b8",
    "type": "discussion",
    "title": "Anthropic suspended us in the most critical time of the year",
@@ -12776,6 +12789,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:955b714433",
+   "type": "release-note",
+   "title": "Gemini Neon (gemini-4-neon) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-11-18T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-19T01:34:28Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:3d233a1742",
    "type": "release-note",
    "title": "The Silent Consensus",
@@ -13289,6 +13315,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:d25d3673f3",
+   "type": "release-note",
+   "title": "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-11-12T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-19T01:34:28Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:6a2e292d3a",
    "type": "release-note",
    "title": "Gondola doubles revenue as its team builds more with Codex",
@@ -13374,6 +13413,19 @@
    "source": "minimax-releases",
    "class": "official",
    "seen_at": "2026-12-01T22:19:32Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a1eb35c187",
+   "type": "release-note",
+   "title": "Gemini Carbon (gemini-4-carbon) generally available (GA)",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-11-10T15:59:59Z",
+   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "source": "google-gemini-changelog",
+   "class": "official",
+   "seen_at": "2026-12-19T01:34:28Z",
    "date_only": true
   },
   {
@@ -14353,5 +14405,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T01:19:37Z"
+ "updated_at": "2026-12-19T01:34:47Z"
 }
