@@ -3049,9 +3049,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.117
-        output: 0.878
-        cache_read: 0.105
+        input: 0.111
+        output: 0.835
+        cache_read: 0.1
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.6-35b-a3b
     verified: 2026-12-19
@@ -3691,25 +3691,6 @@ models:
     verified: 2026-12-19
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
-  - id: z-ai/glm-4.5
-    name: GLM 4.5
-    canonical: zhipu/glm-4.5
-    status: deprecated
-    context_window: 131072
-    max_output: 98304
-    modalities:
-      input: [text]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.6
-        output: 2.2
-        cache_read: 0.11
-    sources:
-      pricing: https://openrouter.ai/z-ai/glm-4.5
-    verified: 2026-12-19
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
-
   - id: z-ai/glm-4.5-air
     name: GLM 4.5 Air
     canonical: zhipu/glm-4.5-air
@@ -3728,25 +3709,6 @@ models:
       pricing: https://openrouter.ai/z-ai/glm-4.5-air
     verified: 2026-12-19
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
-
-  - id: z-ai/glm-4.5v
-    name: GLM 4.5V
-    canonical: zhipu/glm-4.5v
-    status: deprecated
-    context_window: 65536
-    max_output: 16384
-    modalities:
-      input: [text, image]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.6
-        output: 1.8
-        cache_read: 0.11
-    sources:
-      pricing: https://openrouter.ai/z-ai/glm-4.5v
-    verified: 2026-12-19
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
 
   - id: z-ai/glm-4.6
     name: GLM 4.6
@@ -3789,7 +3751,7 @@ models:
   - id: z-ai/glm-4.7
     name: GLM 4.7
     canonical: zhipu/glm-4.7
-    status: deprecated
+    status: active
     context_window: 202752
     max_output: 131072
     modalities:
@@ -3797,13 +3759,13 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.6
-        output: 2.2
-        cache_read: 0.11
+        input: 0.4
+        output: 1.75
+        cache_read: 0.08
     sources:
       pricing: https://openrouter.ai/z-ai/glm-4.7
     verified: 2026-12-19
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2026-12-31.
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: z-ai/glm-4.7-flash
     name: GLM 4.7 Flash
@@ -3828,36 +3790,17 @@ models:
     canonical: zhipu/glm-5
     status: active
     context_window: 204800
-    max_output: 131072
+    max_output: 128000
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 1
-        output: 3.2
-        cache_read: 0.2
+        input: 0.6
+        output: 1.92
+        cache_read: 0.12
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5
-    verified: 2026-12-19
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
-
-  - id: z-ai/glm-5-turbo
-    name: GLM 5 Turbo
-    canonical: zhipu/glm-5-turbo
-    status: active
-    context_window: 202752
-    max_output: 131072
-    modalities:
-      input: [text]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 1.2
-        output: 4
-        cache_read: 0.24
-    sources:
-      pricing: https://openrouter.ai/z-ai/glm-5-turbo
     verified: 2026-12-19
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
@@ -3866,15 +3809,15 @@ models:
     canonical: zhipu/glm-5.1
     status: active
     context_window: 204800
-    max_output: 131072
+    max_output: 65535
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 1.4
-        output: 4.4
-        cache_read: 0.26
+        input: 0.94
+        output: 2.95
+        cache_read: 0.17014
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.1
     verified: 2026-12-19
