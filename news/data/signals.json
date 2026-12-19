@@ -2201,6 +2201,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:ef765c6edf",
+   "type": "sdk-release",
+   "title": "v0.40.25",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T09:09:59Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-19T09:19:38Z"
+  },
+  {
    "id": "news:sdk-release:c98031c290",
    "type": "sdk-release",
    "title": "b13501: vocab : initialize regex match outputs (#35193)",
@@ -14514,5 +14526,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T09:04:44Z"
+ "updated_at": "2026-12-19T09:20:02Z"
 }
