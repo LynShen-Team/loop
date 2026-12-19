@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:b8c5aab106",
+   "type": "discussion",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T14:06:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=50965083",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-19T15:19:25Z",
+   "metrics": {
+    "points": 83,
+    "comments": 19,
+    "link": "https://twitter.com/mark_k/status/2134189805395120497"
+   }
+  },
+  {
    "id": "news:discussion:7814b4bcf1",
    "type": "discussion",
    "title": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
@@ -14575,5 +14592,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T15:05:05Z"
+ "updated_at": "2026-12-19T15:19:42Z"
 }
