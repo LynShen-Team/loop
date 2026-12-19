@@ -3323,6 +3323,12 @@ models:
       - currency: USD
         input: 0.02
         output: 0.15
+      - tier: batch
+        currency: USD
+        input: 0.03
+        output: 0.18
+        cache_read: 0.002
+        note: Batch variant qwen/qwen4-35b-a3b:batch.
     sources:
       pricing: https://openrouter.ai/qwen/qwen4-35b-a3b
     verified: 2026-12-19
