@@ -1783,6 +1783,23 @@
    ]
   },
   {
+   "id": "news:new-model:alibaba/qwen435ba3bbatch",
+   "canon": "qwen435ba3bbatch",
+   "name": "qwen4-35b-a3b:batch",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-04T02:21:08Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:batch",
+     "seen_at": "2026-12-04T02:21:08Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen435b",
    "canon": "qwen435b",
    "name": "Qwen4-35B",
@@ -2183,6 +2200,18 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:sdk-release:c98031c290",
+   "type": "sdk-release",
+   "title": "b13501: vocab : initialize regex match outputs (#35193)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T07:29:25Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-19T07:49:33Z"
+  },
   {
    "id": "news:sdk-release:7240a5225c",
    "type": "sdk-release",
@@ -14421,5 +14450,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T07:34:42Z"
+ "updated_at": "2026-12-19T07:49:40Z"
 }
