@@ -2225,6 +2225,22 @@
    "seen_at": "2026-12-19T07:49:33Z"
   },
   {
+   "id": "news:discussion:c02bf2636e",
+   "type": "discussion",
+   "title": "你们的 Claude 日常够用嘛",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T02:45:14Z",
+   "source_url": "https://www.v2ex.com/t/1265863",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-19T10:19:28Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:7240a5225c",
    "type": "sdk-release",
    "title": "v1.0.1",
@@ -14526,5 +14542,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T10:04:49Z"
+ "updated_at": "2026-12-19T10:19:45Z"
 }
