@@ -2252,6 +2252,22 @@
    }
   },
   {
+   "id": "news:discussion:1ea780d1e3",
+   "type": "discussion",
+   "title": "大家跑本地模型吗？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T11:56:02Z",
+   "source_url": "https://www.v2ex.com/t/1265956",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-19T17:19:27Z",
+   "metrics": {
+    "replies": 20,
+    "node": "localllm"
+   }
+  },
+  {
    "id": "news:discussion:7814b4bcf1",
    "type": "discussion",
    "title": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
@@ -14625,5 +14641,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T17:04:42Z"
+ "updated_at": "2026-12-19T17:20:04Z"
 }
