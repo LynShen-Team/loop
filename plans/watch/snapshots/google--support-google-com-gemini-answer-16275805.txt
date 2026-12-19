@@ -33,10 +33,11 @@ A programming project with a lot of revisions.
 Large File Analysis Medium Long documents, codebases, or spreadsheets require that Gemini reads large blocks of data to create a response. "Analyze this 100-page PDF financial report."
 Deep Research High This requires Gemini to use multiple, multi-step search queries and several rounds of reasoning sweeps to create a comprehensive report. "Perform a deep competitive analysis on clean energy technology."
 Video Generation High Multimedia requests (including images, music, and video) require a lot of thinking power from Gemini. Video generally requires the most usage. "Create a dramatic video of a flight over Rome."
-Tip: Start a new chat when you move to a new topic. This will help save usage because Gemini won’t have to re-read a long conversation history before creating a response.
+Tip: In normal chats, start a new chat when you move to a new topic. This will help save usage because Gemini won’t have to re-read a long conversation history before creating a response. our ongoing agent chat manages context automatically and shares the same compute-based usage limits as tasks in Gemini. Learn how to use & manage your agent in Gemini Apps.
 Feature availability
 Some features are only available with Google AI subscription plans. Some features (like media generation or Deep Research) will consume more of your usage.
 Feature Without a Google AI plan Google AI Plus Google AI Pro Google AI Ultra
+Ongoing agent chat & proactive updates
 Canvas
 Skills
 Storybook
@@ -46,14 +47,14 @@ Audio overviews
 Screen automation
 Slide generation
 Deep Research
-Daily brief
+Daily brief*
 Tasks in Gemini
-Image generation with Nano Banana 2
-Redo images with Nano Banana Pro
+Image generation with Nano Banana 3
 Video generation
 Music generation
 Scheduled actions
 Early access to features Priority access to some new features
+* Morning updates will soon be moving into your ongoing agent chat. If you currently use Daily brief it will continue to be available for now, but once you complete setup in your Gemini agent, Daily Brief notifications will be automatically paused so you don’t get duplicate morning alerts.
 More info about limits
 What you can do when you reach a usage limit
 Usage limit changes
