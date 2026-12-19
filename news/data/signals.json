@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:9e0675e95f",
+   "type": "discussion",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T21:29:21Z",
+   "source_url": "https://news.ycombinator.com/item?id=50970379",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-19T22:04:24Z",
+   "metrics": {
+    "points": 116,
+    "comments": 14,
+    "link": "https://dumpclaude.com/"
+   }
+  },
+  {
    "id": "news:article:18892e40b4",
    "type": "article",
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -14706,5 +14723,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T21:58:17Z"
+ "updated_at": "2026-12-19T22:04:40Z"
 }
