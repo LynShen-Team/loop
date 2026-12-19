@@ -2184,6 +2184,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:cafa47bb2b",
+   "type": "discussion",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-18T23:17:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=50958822",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-19T00:04:31Z",
+   "metrics": {
+    "points": 67,
+    "comments": 3,
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+   }
+  },
+  {
    "id": "news:article:77d999c265",
    "type": "article",
    "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -14299,5 +14316,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-18T23:50:03Z"
+ "updated_at": "2026-12-19T00:04:42Z"
 }
