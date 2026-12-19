@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:5445758790",
+   "type": "discussion",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T16:14:51Z",
+   "source_url": "https://news.ycombinator.com/item?id=50966598",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-19T16:49:32Z",
+   "metrics": {
+    "points": 136,
+    "comments": 28,
+    "link": "https://github.com/the-shop/mitnc"
+   }
+  },
+  {
    "id": "news:discussion:b8c5aab106",
    "type": "discussion",
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -2330,6 +2347,18 @@
    "source": "the-verge-ai",
    "class": "media",
    "seen_at": "2026-12-18T23:34:33Z"
+  },
+  {
+   "id": "news:article:78c99c9e05",
+   "type": "article",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "provider": null,
+   "published_at": "2026-12-18T21:59:31Z",
+   "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "ars-technica-ai",
+   "class": "media",
+   "seen_at": "2026-12-19T16:49:42Z"
   },
   {
    "id": "news:release-note:2becaf38fa",
@@ -14596,5 +14625,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T16:34:37Z"
+ "updated_at": "2026-12-19T16:49:49Z"
 }
