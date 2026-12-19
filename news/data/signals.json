@@ -2184,6 +2184,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:7240a5225c",
+   "type": "sdk-release",
+   "title": "v1.0.1",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T00:26:50Z",
+   "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+   "source": "sglang-releases",
+   "class": "official",
+   "seen_at": "2026-12-19T00:34:48Z"
+  },
+  {
    "id": "news:discussion:cafa47bb2b",
    "type": "discussion",
    "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -2480,6 +2492,19 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-18T23:49:42Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d14ec97429",
+   "type": "release-note",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "provider": "openai",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-19T00:34:27Z",
    "date_only": true
   },
   {
@@ -14316,5 +14341,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T00:19:41Z"
+ "updated_at": "2026-12-19T00:34:48Z"
 }
