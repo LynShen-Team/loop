@@ -74,7 +74,12 @@ Rerank 5 is our latest generation, available in two tiers: Pro for the highest r
 | `rerank-v3.5` | `cohere.rerank-v3-5:0` | Unique per deployment | `Cohere-rerank-v3.5` | `cohere.rerank.3-5` | `cohere/rerank-v3.5` |
 | `rerank-english-v3.0` | N/A | Unique per deployment | `Cohere-rerank-v3-english` | N/A | N/A |
 | `rerank-multilingual-v3.0` | N/A | Unique per deployment | `Cohere-rerank-v3-multilingual` | N/A | N/A |
-| `parse-v5.0` | Live | For document intelligence workloads that demand accurate, high-volume parsing | [Parse](../../v2/reference/parse) |
+Parse 5.1 is the latest version of our vision parsing model for extracting structured data from enterprise
+documents that can be used in AI search and agentic applications. It's a drop-in upgrade to Parse 5.0 with
+higher accuracy, support for 80 languages, and nearly four times the throughput.
+| `parse-v5.1` | Live | For document intelligence workloads that demand accurate, high-volume parsing. Supports 80 languages. | [Parse](../../v2/reference/parse) |
+| `parse-v5.0` | Deprecated Feb 15, 2027 | Previous generation. Requests return a deprecation notice. Use `parse-v5.1` instead. | [Parse](../../v2/reference/parse) |
+| `parse-v5.1` | Unique per deployment | `Cohere-parse-v5.1` |
 | `parse-v5.0` | Unique per deployment | `cohere-parse-v5.0` |
 Cohere Transcribe models are our dedicated models for audio-in, text-out automatic speech recognition (ASR) workloads. Transcribe 2 is our most accurate model across all 14 supported languages, including Arabic. Transcribe 2 Nano brings Transcribe 2 features to edge devices and high-volume workloads.
 | `cohere-transcribe-2.0` | Live | Open-weight 2B model, our most accurate for multilingual speech transcription. Supports word-level timestamps, automatic language detection, and verbatim or clean transcripts. | 25MB | [Audio Transcriptions](../../v2/reference/create-audio-transcription) |

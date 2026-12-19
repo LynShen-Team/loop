@@ -1,11 +1,15 @@
 print(chat_response.choices[0].message.content)
-Mistral Large 4
-$0.7
-$0.07
-$2.1
+Mistral 5 Flash
+$0.21
+$0.025
+$0.6
+Mistral 5 Nano
+$0.105
+$0.0125
+$0.3
 GLM-5.4
 $1.4
-$0.14
+$0.18
 $4.4
 GLM 5.3
 A third-party open weight text model from Z.ai with a 1M-token context window.
@@ -34,7 +38,7 @@ Ministral 3 (8B)
 $0.15
 Ministral 3 (3B)
 $0.1
-MISTRAL LARGE 4
+MISTRAL 5 FLASH
 MISTRAL MEDIUM 3
 MISTRAL SMALL 4
 OCR 4.1

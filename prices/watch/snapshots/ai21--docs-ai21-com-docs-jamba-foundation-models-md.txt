@@ -1,3 +1,4 @@
+endpoint: https://docs.ai21.com/.well-known/search?q={query}
 > Fetch the complete documentation index at: https://docs.ai21.com/llms.txt
 Built on the novel Mamba-Transformer architecture, these highly efficient and powerful models push the boundaries of AI. They deliver unmatched speed and quality and feature the longest context window (256K tokens) among open models.
 > [card] Jamba2 Mini

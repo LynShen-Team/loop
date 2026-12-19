@@ -41,7 +41,7 @@ ClarityAI/creative | cents_per_image_unit=5 default_height=0 default_iterations=
 ClarityAI/crystal | cents_per_image_unit=5 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 ClarityAI/flux | cents_per_image_unit=20 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 Cloudflare/clef | cents_per_input_token=0.000024 cents_per_output_token=0 discount=0.2 short=$0.24 / 1M tokens type=tokens
-Cloudflare/clef-flash | cents_per_input_token=0.0000038 cents_per_output_token=0 discount=0.5 short=$0.038 / 1M tokens type=tokens
+Cloudflare/clef-flash | cents_per_input_token=0.0000038 cents_per_output_token=0 discount=0.1 short=$0.038 / 1M tokens type=tokens
 CompVis/stable-diffusion-v1-4 | cents_per_sec=0.05 type=time
 FastVideo/FastWan-QAD-FP8-1.3B | cents_per_output_sec=0.25 short=$0.0025 / second (480p) type=output_length
 FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers | cents_per_frame_unit=0.01859504 short=$0.0225 per 5s video (720p); 480p half price type=frame_units
@@ -53,9 +53,10 @@ Lightricks/LTX-2.3-Fast | cents_per_output_sec=3 full=$0.03 / second for 720p, $
 Lightricks/LTX-2.3-Pro | cents_per_output_sec=4 full=$0.04 / second for 720p, $0.08 / second for 1080p, $0.16 / second for 1440p, $0.32 / second for 4K short=from $0.04 / second table.columns[0]=resolution table.columns[1]=$ cost per second table.rows[0][0]=720p table.rows[0][1]=$0.04 table.rows[1][0]=1080p table.rows[1][1]=$0.08 table.rows[2][0]=1440p table.rows[2][1]=$0.16 table.rows[3][0]=4K table.rows[3][1]=$0.32 type=output_length
 Lightricks/LTX-2.5-Fast | cents_per_output_sec=9 full=$0.09 / second for 720p, $0.13 / second for 1080p, $0.19 / second for 1440p, $0.30 / second for 4K short=from $0.09 / second table.columns[0]=resolution table.columns[1]=$ cost per second table.rows[0][0]=720p table.rows[0][1]=$0.09 table.rows[1][0]=1080p table.rows[1][1]=$0.13 table.rows[2][0]=1440p table.rows[2][1]=$0.19 table.rows[3][0]=4K table.rows[3][1]=$0.30 type=output_length
 Lightricks/LTX-2.5-Pro | cents_per_output_sec=12 full=$0.12 / second for 720p, $0.17 / second for 1080p, $0.25 / second for 1440p, $0.39 / second for 4K short=from $0.12 / second table.columns[0]=resolution table.columns[1]=$ cost per second table.rows[0][0]=720p table.rows[0][1]=$0.12 table.rows[1][0]=1080p table.rows[1][1]=$0.17 table.rows[2][0]=1440p table.rows[2][1]=$0.25 table.rows[3][0]=4K table.rows[3][1]=$0.39 type=output_length
-Lightricks/LTX-AlphaGen | cents_per_output_sec=25 full=$0.25 / second of input video up to 1080p (short side), $0.50 up to 1440p, $1.00 up to 4K short=from $0.25 / second table.columns[0]=input short side table.columns[1]=$ cost per second table.rows[0][0]=up to 1080 table.rows[0][1]=$0.25 table.rows[1][0]=up to 1440 table.rows[1][1]=$0.50 table.rows[2][0]=up to 2160 table.rows[2][1]=$1.00 type=output_length
+Lightricks/LTX-AlphaGen | cents_per_output_sec=10 full=$0.10 / second of input video up to 1080p (short side), $0.25 up to 1440p, $1.00 up to 4K short=from $0.10 / second table.columns[0]=input short side table.columns[1]=$ cost per second table.rows[0][0]=up to 1080 table.rows[0][1]=$0.10 table.rows[1][0]=up to 1440 table.rows[1][1]=$0.25 table.rows[2][0]=up to 2160 table.rows[2][1]=$1.00 type=output_length
 Lightricks/LTX-Compositing | cents_per_output_sec=20 full=$0.20 / second of input video up to 720p (short side), $0.40 up to 1080p, $0.80 up to 1440p, $1.60 up to 4K short=from $0.20 / second table.columns[0]=input short side table.columns[1]=$ cost per second table.rows[0][0]=up to 720 table.rows[0][1]=$0.20 table.rows[1][0]=up to 1080 table.rows[1][1]=$0.40 table.rows[2][0]=up to 1440 table.rows[2][1]=$0.80 table.rows[3][0]=up to 2176 table.rows[3][1]=$1.60 type=output_length
 Lightricks/LTX-HDR | cents_per_output_sec=20 full=$0.20 / second of input video up to 1080p, $0.40 up to 1440p, $0.80 up to 4K short=from $0.20 / second table.columns[0]=input resolution table.columns[1]=$ cost per second table.rows[0][0]=up to 1080p table.rows[0][1]=$0.20 table.rows[1][0]=up to 1440p table.rows[1][1]=$0.40 table.rows[2][0]=up to 4K table.rows[2][1]=$0.80 type=output_length
+Lightricks/LTX-Layout-to-Render | cents_per_output_sec=15 full=$0.15 / second of output video up to 720p (short side), $0.20 up to 1080p, $0.30 up to 1920 px short=from $0.15 / second table.columns[0]=video short side table.columns[1]=$ cost per second table.rows[0][0]=up to 720 table.rows[0][1]=$0.15 table.rows[1][0]=up to 1080 table.rows[1][1]=$0.20 table.rows[2][0]=up to 1920 table.rows[2][1]=$0.30 type=output_length
 Lightricks/LTX-Reframe | cents_per_output_sec=10 full=$0.10 / second of input video at 720p output, $0.20 at 1080p output short=from $0.10 / second table.columns[0]=output resolution table.columns[1]=$ cost per second table.rows[0][0]=720p table.rows[0][1]=$0.10 table.rows[1][0]=1080p table.rows[1][1]=$0.20 type=output_length
 Lightricks/LTX-Shot-Edit | cents_per_output_sec=12 full=$0.12 / second of input video up to 720p (short side), $0.17 up to 1080p short=from $0.12 / second table.columns[0]=input short side table.columns[1]=$ cost per second table.rows[0][0]=up to 720 table.rows[0][1]=$0.12 table.rows[1][0]=up to 1080 table.rows[1][1]=$0.17 type=output_length
 Lightricks/LTX-Upscale | cents_per_output_sec=8 full=$0.08 / second of input video to 1080p, $0.30 to 4K, $1.20 to 8K short=from $0.08 / second table.columns[0]=output resolution table.columns[1]=$ cost per second table.rows[0][0]=1080p table.rows[0][1]=$0.08 table.rows[1][0]=4K table.rows[1][1]=$0.30 table.rows[2][0]=8K table.rows[2][1]=$1.20 type=output_length
@@ -75,6 +76,7 @@ Pixverse/Pixverse-6-T2V | cents_per_output_sec=4.5 full=Per-second pricing varie
 Pixverse/Pixverse-T2V | cents_per_image_unit=20 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 Pixverse/Pixverse-T2V-HD | cents_per_image_unit=40 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 PrunaAI/p-image | cents_per_image_unit=0.5 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
+PrunaAI/p-image-2 | cents_per_image_unit=0.8 default_height=0 default_iterations=0 default_width=0 discount=0.3 discount_ends_at=1798671599 full=Per image, by mode and output size (0.25 / 0.5 / 1 / 2 / 4 / 8 MP): quality (default) $0.005 / $0.0065 / $0.008 / $0.014 / $0.025 / $0.035; speed $0.003 / $0.0045 / $0.006 / $0.009 / $0.015 / $0.025; cost $0.001 / $0.0015 / $0.003 / $0.006 / $0.012 / $0.022; max $0.03 / $0.03 / $0.03 / $0.045 / $0.06 / $0.07. The size is that of the returned image; requests with an input image (edits, style transfer) cost at least the 1 MP price. short=$0.001 - $0.07 / image type=image_units usage_from_cost=false
 PrunaAI/p-image-Edit | cents_per_image_unit=1 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 PrunaAI/p-video | cents_per_output_sec=2 full=$0.02 / second for 720P, $0.04 / second for 1080P, $0.005 / second for 720P DRAFT, $0.01 / second for 1080P DRAFT short=$0.02 / second type=output_length
 PrunaAI/p-video-avatar | cents_per_output_sec=2.25 full=$0.025 / second for 720P, $0.045 / second for 1080P short=$0.025 / second type=output_length
@@ -137,8 +139,9 @@ Qwen/Qwen3.8-2.4T-A95B | cents_per_input_token=0.0002 cents_per_output_token=0.0
 Qwen/Qwen3.8-27B | cents_per_input_token=0.00002 cents_per_output_token=0.00025 discount=0.25 rate_per_input_token_cached=0.25 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 Qwen/Qwen3.8-Flash | cents_per_input_token=0.0000113 cents_per_output_token=0.0000382 rate_per_input_token_cached=0.12477876 type=tokens
 Qwen/Qwen3.8-Max | cents_per_input_token=0.000165 cents_per_output_token=0.0004951 rate_per_input_token_cached=0.12484848 type=tokens
+Qwen/Qwen4-35B-A3B | cents_per_input_token=0.000006 cents_per_output_token=0.000036 rate_per_input_token_cached=0.05 type=tokens
 Qwen/Qwen4-Max | cents_per_input_token=0.0001413 cents_per_output_token=0.000424 rate_per_input_token_cached=0.0502477 type=tokens
-RadixArk/DaisyRose-27B | cents_per_input_token=0.00002 cents_per_output_token=0.00025 discount=0.25 rate_per_input_token_cached=0.25 type=tokens
+RadixArk/DaisyRose-27B | cents_per_input_token=0.00002 cents_per_output_token=0.00025 discount=0 rate_per_input_token_cached=0.25 type=tokens
 ResembleAI/chatterbox | cents_per_input_chars=0.001 type=input_character_length
 ResembleAI/chatterbox-multilingual | cents_per_input_chars=0.0001 type=input_character_length
 ResembleAI/chatterbox-turbo | cents_per_input_chars=0.0001 type=input_character_length
@@ -147,6 +150,7 @@ Sao10K/L3-8B-Lunaris-v1 | cents_per_input_token=0.000003 cents_per_output_token=
 Sao10K/L3-8B-Lunaris-v1-Turbo | cents_per_input_token=0.000004 cents_per_output_token=0.000005 rate_per_service_tier_flex=0.8 type=tokens
 Sao10K/L3.1-70B-Euryale-v2.2 | cents_per_input_token=0.000085 cents_per_output_token=0.000085 rate_per_service_tier_flex=0.8 type=tokens
 Sao10K/L3.3-70B-Euryale-v2.3 | cents_per_input_token=0.000085 cents_per_output_token=0.000085 type=tokens
+Wan-AI/HappyWan | cents_per_output_sec=28 full=$0.28 / second for 1080P, $0.14 / second for 720P, $0.068 / second for 480P of generated video. Input videos (edit, extend, reference) are billed at $0.168 / $0.084 / $0.0408 per second by output resolution. short=$0.28 / second table.columns[0]=resolution table.columns[1]=$ per generated second table.columns[2]=$ per input video second table.rows[0][0]=480P table.rows[0][1]=$0.068 table.rows[0][2]=$0.0408 table.rows[1][0]=720P table.rows[1][1]=$0.14 table.rows[1][2]=$0.084 table.rows[2][0]=1080P table.rows[2][1]=$0.28 table.rows[2][2]=$0.168 type=output_length
 Wan-AI/Wan2.1-T2V-1.3B | cents_per_image_unit=10 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 Wan-AI/Wan2.1-T2V-14B | cents_per_image_unit=40 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=false
 Wan-AI/Wan2.2-T2V-A14B | cents_per_output_sec=3.3 type=output_length
@@ -195,7 +199,6 @@ black-forest-labs/FLUX-2-klein-9b | cents_per_image_unit=1.5 default_height=1024
 black-forest-labs/FLUX-2-max | cents_per_image_unit=10 default_height=0 default_iterations=0 default_price_cents=7 default_width=0 type=image_units usage_from_cost=true
 black-forest-labs/FLUX-2-pro | cents_per_image_unit=1.5 default_height=0 default_iterations=0 default_width=0 type=image_units usage_from_cost=true
 black-forest-labs/FLUX.1-Kontext-dev | cents_per_image_unit=1 default_height=1024 default_iterations=25 default_width=1024 type=image_units usage_from_cost=false
-bosonai/HiggsAudioV2.5 | cents_per_input_chars=0.002 type=input_character_length
 canopylabs/orpheus-3b-0.1-ft | cents_per_input_chars=0.0007 type=input_character_length
 cognitivecomputations/dolphin-2.6-mixtral-8x7b | cents_per_input_token=0.000024 cents_per_output_token=0.000024 type=tokens
 cognitivecomputations/dolphin-2.9.1-llama-3-70b | cents_per_input_token=0.000035 cents_per_output_token=0.00004 type=tokens
@@ -223,6 +226,7 @@ deepseek-ai/DeepSeek-V4-Pro | cents_per_input_token=0.00013 cents_per_output_tok
 deepseek-ai/DeepSeek-V4-Pro-0813 | cents_per_input_token=0.00013 cents_per_output_token=0.00026 rate_per_input_token_cached=0.07692308 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 deepseek-ai/DeepSeek-V4.1-Flash | cents_per_input_token=0.00002 cents_per_output_token=0.00006 discount=0.3 rate_per_input_token_cached=0.03 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 deepseek-ai/DeepSeek-V4.1-Flash-1017 | cents_per_input_token=0.00002 cents_per_output_token=0.00006 discount=0.51 rate_per_input_token_cached=0.03 rate_per_service_tier_flex=0.8 type=tokens
+deepseek-ai/DeepSeek-V4.1-Flash-1214 | cents_per_input_token=0.00002 cents_per_output_token=0.00006 discount=0.51 rate_per_input_token_cached=0.03 type=tokens
 google/codegemma-7b-it | cents_per_input_token=0.000007 cents_per_output_token=0.000007 type=tokens
 google/embeddinggemma-2 | cents_per_input_token=0.000002 type=input_tokens
 google/embeddinggemma-300m | cents_per_input_token=2e-7 type=input_tokens
@@ -296,6 +300,7 @@ meta-llama/Meta-Llama-3.1-70B-Instruct | cents_per_input_token=0.00004 cents_per
 meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo | cents_per_input_token=0.00004 cents_per_output_token=0.00004 rate_per_service_tier_flex=0.8 type=tokens
 meta-llama/Meta-Llama-3.1-8B-Instruct | cents_per_input_token=0.000002 cents_per_output_token=0.000005 type=tokens
 meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo | cents_per_input_token=0.000002 cents_per_output_token=0.000004 rate_per_service_tier_flex=0.8 type=tokens
+meta-models/Muse-Glimmer-1.5-30B | cents_per_input_token=0.00003 cents_per_output_token=0.00012 rate_per_input_token_cached=0.13333333 type=tokens
 meta-models/Muse-Glimmer-30B | cents_per_input_token=0.00003 cents_per_output_token=0.00012 rate_per_input_token_cached=0.13333333 type=tokens
 microsoft/Phi-3-medium-4k-instruct | cents_per_input_token=0.000014 cents_per_output_token=0.000014 type=tokens
 microsoft/Phi-4-multimodal-instruct | cents_per_input_token=0.000005 cents_per_output_token=0.00001 type=tokens
@@ -327,6 +332,7 @@ moonshotai/Kimi-K3 | cents_per_input_token=0.000285 cents_per_output_token=0.001
 moonshotai/Kimi-K3.1-Pro | cents_per_input_token=0.0002 cents_per_output_token=0.001 discount=0.05 rate_per_input_token_cached=0.1 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 nace-ai/drex-max | cents_per_input_token=0.000012 cents_per_output_token=0 discount=0.5 rate_per_input_token_cached=1 short=$0.12 / 1M tokens type=tokens
 nace-ai/drex-max-finance | cents_per_input_token=0.000012 cents_per_output_token=0 discount=0.5 rate_per_input_token_cached=1 short=$0.12 / 1M tokens type=tokens
+nace-ai/drex-max-v2 | cents_per_input_token=0.000006 cents_per_output_token=0 rate_per_input_token_cached=1 short=$0.06 / 1M tokens type=tokens
 nace-ai/drex-v1.5 | cents_per_input_token=0.000004 cents_per_output_token=0 short=$0.04 / 1M tokens type=tokens
 nace-ai/drex-v2.0 | cents_per_input_token=0.000006 cents_per_output_token=0 short=$0.06 / 1M tokens type=tokens
 nvidia/Cosmos3-Nano | cents_per_frame_unit=0.14583333 short=$0.0350 / second (720p) type=frame_units
@@ -336,6 +342,7 @@ nvidia/Llama-3.3-Nemotron-Super-49B-v1.5 | cents_per_input_token=0.00004 cents_p
 nvidia/NVIDIA-Nemotron-3-Super-120B-A12B | cents_per_input_token=0.0000075 cents_per_output_token=0.00004 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B | cents_per_input_token=0.00005 cents_per_output_token=0.00022 explicit_cache_granularity_tokens=8192 rate_per_explicit_cache_write_token.1h=2 rate_per_explicit_cache_write_token.5m=1.25 rate_per_input_token_cached=0.2 rate_per_service_tier_flex=0.8 rate_per_service_tier_priority=1.5 type=tokens
 nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 | cents_per_input_token=0.0001 cents_per_output_token=0.0005 rate_per_input_token_cached=0.3 rate_per_service_tier_priority=1.5 type=tokens
+nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 | cents_per_input_token=0.0000042 cents_per_output_token=0 short=$0.042 / 1M tokens type=tokens
 nvidia/NVIDIA-Nemotron-3.5-Lightning | cents_per_input_token=0.000006 cents_per_output_token=0.000016 rate_per_input_token_cached=0.5 type=tokens
 nvidia/NVIDIA-Nemotron-3.5-Super-VL | cents_per_input_token=0.000015 cents_per_output_token=0.00005 rate_per_input_token_cached=0.13333333 type=tokens
 nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B | cents_per_input_sec=0.00333333 type=input_length
@@ -401,7 +408,7 @@ thenlper/gte-base | cents_per_input_token=5e-7 type=input_tokens
 thenlper/gte-large | cents_per_input_token=0.000001 type=input_tokens
 thinkingmachines/Inkling | cents_per_input_token=0.000095 cents_per_output_token=0.000405 rate_per_input_token_cached=0.16842105 type=tokens
 thinkingmachines/Inkling-2-Mini | cents_per_input_token=0.0000075 cents_per_output_token=0.00003 rate_per_input_token_cached=0.2 type=tokens
-thinkingmachines/Inkling-2-Small | cents_per_input_token=0.00003 cents_per_output_token=0.0001 discount=0.05 rate_per_input_token_cached=0.1 type=tokens
+thinkingmachines/Inkling-2-Small | cents_per_input_token=0.00003 cents_per_output_token=0.0001 discount=0 rate_per_input_token_cached=0.1 type=tokens
 thinkingmachines/Inkling-Small | cents_per_input_token=0.000045 cents_per_output_token=0.00012 rate_per_input_token_cached=0.22222222 type=tokens
 zai-org/GLM-4.5 | cents_per_input_token=0.000038 cents_per_output_token=0.00016 type=tokens
 zai-org/GLM-4.5-Air | cents_per_input_token=0.00002 cents_per_output_token=0.00011 type=tokens
