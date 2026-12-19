@@ -2549,6 +2549,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:38c19176fe",
+   "type": "release-note",
+   "title": "We’ve launched images from MCP tools in beta for the MCP connector.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-19T08:04:34Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:3db7c52414",
+   "type": "release-note",
+   "title": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-19T08:04:34Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d43cee0974",
+   "type": "release-note",
+   "title": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-19T08:04:34Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -14190,6 +14229,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:a6a73b6f6a",
+   "type": "release-note",
+   "title": "The Compliance API chat endpoints now also return chats from the unified Claude experience, in beta for Claude Enterprise organizations, wi…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-08T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-19T08:04:34Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:94305ad6fe",
    "type": "release-note",
    "title": "Gemini Nano Banana 2.1 generally available (GA)",
@@ -14450,5 +14502,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T07:49:40Z"
+ "updated_at": "2026-12-19T08:04:47Z"
 }
