@@ -2201,6 +2201,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:7814b4bcf1",
+   "type": "discussion",
+   "title": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T11:55:06Z",
+   "source_url": "https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5",
+   "source": "devto",
+   "class": "forum",
+   "seen_at": "2026-12-19T12:49:25Z",
+   "metrics": {
+    "reactions": 40,
+    "comments": 22
+   }
+  },
+  {
    "id": "news:sdk-release:ef765c6edf",
    "type": "sdk-release",
    "title": "v0.40.25",
@@ -14559,5 +14575,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T12:34:41Z"
+ "updated_at": "2026-12-19T12:49:41Z"
 }
