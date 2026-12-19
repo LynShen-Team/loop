@@ -2201,6 +2201,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:65f95bf7c4",
+   "type": "sdk-release",
+   "title": "v7.80.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-19T19:55:28Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-19T20:04:26Z"
+  },
+  {
    "id": "news:discussion:5445758790",
    "type": "discussion",
    "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -2510,6 +2522,18 @@
    "source": "anthropic-sdk-typescript-releases",
    "class": "official",
    "seen_at": "2026-12-18T18:49:28Z"
+  },
+  {
+   "id": "news:sdk-release:d5b1666a23",
+   "type": "sdk-release",
+   "title": "v7.79.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-18T17:14:03Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-19T20:04:26Z"
   },
   {
    "id": "news:article:b69423b3fc",
@@ -14670,5 +14694,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-19T19:49:40Z"
+ "updated_at": "2026-12-19T20:04:40Z"
 }
