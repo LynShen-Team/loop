@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:fca22fe001",
+   "type": "discussion",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-20T01:22:26Z",
+   "source_url": "https://news.ycombinator.com/item?id=50972351",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-20T02:34:26Z",
+   "metrics": {
+    "points": 63,
+    "comments": 16,
+    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+   }
+  },
+  {
    "id": "news:discussion:34372eeb5e",
    "type": "discussion",
    "title": "Don't Pay Claude API Rates",
@@ -14757,5 +14774,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-20T02:19:36Z"
+ "updated_at": "2026-12-20T02:34:42Z"
 }
