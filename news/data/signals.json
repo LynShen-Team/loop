@@ -2218,6 +2218,23 @@
    }
   },
   {
+   "id": "news:discussion:7a6d568251",
+   "type": "discussion",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-20T19:52:05Z",
+   "source_url": "https://news.ycombinator.com/item?id=50980867",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-20T23:04:45Z",
+   "metrics": {
+    "points": 235,
+    "comments": 63,
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+   }
+  },
+  {
    "id": "news:discussion:128fa513a4",
    "type": "discussion",
    "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
@@ -14986,5 +15003,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-20T22:49:39Z"
+ "updated_at": "2026-12-20T23:05:03Z"
 }
