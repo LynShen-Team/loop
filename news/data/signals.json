@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:db264b3095",
+   "type": "discussion",
+   "title": "Block Anthropic traffic from your websites",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-20T12:37:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50976255",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-20T13:04:22Z",
+   "metrics": {
+    "points": 81,
+    "comments": 22,
+    "link": "https://github.com/LEXUGE/robotic"
+   }
+  },
+  {
    "id": "news:article:65afe2acf5",
    "type": "article",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -14907,5 +14924,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-20T12:49:39Z"
+ "updated_at": "2026-12-20T13:04:39Z"
 }
