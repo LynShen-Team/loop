@@ -2242,6 +2242,22 @@
    "seen_at": "2026-12-20T12:34:39Z"
   },
   {
+   "id": "news:discussion:41829ddfbb",
+   "type": "discussion",
+   "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-20T08:48:37Z",
+   "source_url": "https://www.v2ex.com/t/1266069",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-20T16:11:18Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:article:c151e63164",
    "type": "article",
    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
@@ -14924,5 +14940,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-20T16:05:01Z"
+ "updated_at": "2026-12-20T16:11:32Z"
 }
