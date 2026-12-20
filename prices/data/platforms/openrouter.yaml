@@ -2917,15 +2917,15 @@ models:
     canonical: alibaba/qwen3.5-35b-a3b
     status: active
     context_window: 262144
-    max_output: 235929
+    max_output: 131072
     modalities:
       input: [text, image, video]
       output: [text]
     prices:
       - currency: USD
-        input: 0.15
-        output: 1
-        cache_read: 0.05
+        input: 0.065
+        output: 0.75
+        cache_read: 0.0325
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.5-35b-a3b
     verified: 2026-12-20
