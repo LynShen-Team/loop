@@ -2234,6 +2234,18 @@
    }
   },
   {
+   "id": "news:sdk-release:490385cadb",
+   "type": "sdk-release",
+   "title": "b13537",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-20T01:31:52Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-20T08:04:49Z"
+  },
+  {
    "id": "news:discussion:fca22fe001",
    "type": "discussion",
    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
@@ -14560,6 +14572,58 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7677195681",
+   "type": "release-note",
+   "title": "The Compliance API can now download Claude Docs documents as Word files, in beta.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-08T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-20T08:04:42Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:3a926051d9",
+   "type": "release-note",
+   "title": "We’ve lowered the price of prompt cache reads on Claude Sonnet 5.5 from $0.20 USD to $0.10 USD per million tokens: 0.05x the base input pri…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-07T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-20T08:04:42Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0019529ea4",
+   "type": "release-note",
+   "title": "We’ve launched Claude Haiku 5.5 (claude-haiku-5-5), our most capable model tuned for high-volume and latency-sensitive work.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-07T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-20T08:04:42Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:207ebff924",
+   "type": "release-note",
+   "title": "Code written for Claude Haiku 4.5 can break on Claude Haiku 5.5.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-07T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-20T08:04:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:94305ad6fe",
    "type": "release-note",
    "title": "Gemini Nano Banana 2.1 generally available (GA)",
@@ -14807,5 +14871,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-20T07:49:41Z"
+ "updated_at": "2026-12-20T08:05:13Z"
 }
