@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.888188
+        input: 0.87725
         output: 1.5082
         cache_read: 0.2
     sources:
@@ -1401,7 +1401,7 @@ models:
     canonical: minimax/MiniMax-M4
     status: active
     context_window: 1048576
-    max_output: 524288
+    max_output: 943718
     modalities:
       input: [text, image, video]
       output: [text]
