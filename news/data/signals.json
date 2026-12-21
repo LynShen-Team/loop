@@ -2029,6 +2029,23 @@
    ]
   },
   {
+   "id": "news:new-model:zhipu/glm53tee",
+   "canon": "glm53tee",
+   "name": "glm-5.3:tee",
+   "provider": "zhipu",
+   "status": "unconfirmed",
+   "first_seen": "2026-08-18T20:57:35Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/z-ai/glm-5.3:tee",
+     "seen_at": "2026-08-18T20:57:35Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen3827btee",
    "canon": "qwen3827btee",
    "name": "qwen3.8-27b:tee",
@@ -15402,5 +15419,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T10:50:05Z"
+ "updated_at": "2026-12-21T11:04:43Z"
 }
