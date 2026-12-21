@@ -2554,6 +2554,18 @@
    "seen_at": "2026-12-21T15:49:31Z"
   },
   {
+   "id": "news:release-note:0727de8d52",
+   "type": "release-note",
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-21T15:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-21T20:04:30Z"
+  },
+  {
    "id": "news:discussion:8bae74ca9b",
    "type": "discussion",
    "title": "Anthropic Wants to End Humanity's Good Fortunes",
@@ -15883,5 +15895,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T19:49:42Z"
+ "updated_at": "2026-12-21T20:04:40Z"
 }
