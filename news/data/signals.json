@@ -2361,6 +2361,23 @@
    }
   },
   {
+   "id": "news:discussion:9afc129faa",
+   "type": "discussion",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T14:47:45Z",
+   "source_url": "https://news.ycombinator.com/item?id=50991352",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T17:34:28Z",
+   "metrics": {
+    "points": 697,
+    "comments": 297,
+    "link": "https://simmsreeve.com/blog/lucky/"
+   }
+  },
+  {
    "id": "news:article:257207b531",
    "type": "article",
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -15644,5 +15661,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T17:19:49Z"
+ "updated_at": "2026-12-21T17:34:45Z"
 }
