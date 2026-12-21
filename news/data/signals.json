@@ -2,6 +2,74 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:anthropic/claudeopus56md",
+   "canon": "claudeopus56md",
+   "name": "claude-opus-5-6.md",
+   "provider": "anthropic",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T19:30:12Z",
+   "confirmed_at": "2026-12-21T19:30:12Z",
+   "sources": [
+    {
+     "source": "anthropic-docs-index",
+     "class": "official",
+     "url": "https://docs.claude.com/llms.txt",
+     "seen_at": "2026-12-21T19:30:12Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:anthropic/claudesonnet56md",
+   "canon": "claudesonnet56md",
+   "name": "claude-sonnet-5-6.md",
+   "provider": "anthropic",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T19:30:12Z",
+   "confirmed_at": "2026-12-21T19:30:12Z",
+   "sources": [
+    {
+     "source": "anthropic-docs-index",
+     "class": "official",
+     "url": "https://docs.claude.com/llms.txt",
+     "seen_at": "2026-12-21T19:30:12Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:anthropic/claudeopus56",
+   "canon": "claudeopus56",
+   "name": "claude-opus-5-6",
+   "provider": "anthropic",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T19:30:11Z",
+   "confirmed_at": "2026-12-21T19:30:11Z",
+   "sources": [
+    {
+     "source": "anthropic-release-notes",
+     "class": "official",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview.md",
+     "seen_at": "2026-12-21T19:30:11Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:anthropic/claudesonnet56",
+   "canon": "claudesonnet56",
+   "name": "claude-sonnet-5-6",
+   "provider": "anthropic",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T19:30:11Z",
+   "confirmed_at": "2026-12-21T19:30:11Z",
+   "sources": [
+    {
+     "source": "anthropic-release-notes",
+     "class": "official",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview.md",
+     "seen_at": "2026-12-21T19:30:11Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:mistral/voxtral31audiofamily",
    "canon": "voxtral31audiofamily",
    "name": "voxtral-3-1-audio-family",
@@ -15726,5 +15794,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T19:19:44Z"
+ "updated_at": "2026-12-21T19:30:27Z"
 }
