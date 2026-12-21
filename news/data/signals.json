@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:3fd5402394",
+   "type": "discussion",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T03:09:08Z",
+   "source_url": "https://news.ycombinator.com/item?id=50984921",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T04:19:26Z",
+   "metrics": {
+    "points": 69,
+    "comments": 23,
+    "link": "https://twitter.com/macintogdev/status/2134722652149358923"
+   }
+  },
+  {
    "id": "news:article:aa78e72035",
    "type": "article",
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -15200,5 +15217,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T04:04:45Z"
+ "updated_at": "2026-12-21T04:19:43Z"
 }
