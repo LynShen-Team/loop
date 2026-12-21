@@ -2332,6 +2332,18 @@
    "seen_at": "2026-12-21T16:49:37Z"
   },
   {
+   "id": "news:release-note:c4369b86ab",
+   "type": "release-note",
+   "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+   "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-21T16:06:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-21T18:04:30Z"
+  },
+  {
    "id": "news:release-note:bbfad83657",
    "type": "release-note",
    "title": "Agent API: medium effort now uses Hydra 1 Flash",
@@ -15661,5 +15673,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T17:49:59Z"
+ "updated_at": "2026-12-21T18:04:40Z"
 }
