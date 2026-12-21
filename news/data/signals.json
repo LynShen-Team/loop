@@ -2320,6 +2320,35 @@
  ],
  "posts": [
   {
+   "id": "news:article:2aadedf5bd",
+   "type": "article",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the…",
+   "provider": null,
+   "published_at": "2026-12-21T19:00:00Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-21T19:04:35Z"
+  },
+  {
+   "id": "news:discussion:781f5c2f29",
+   "type": "discussion",
+   "title": "Claude sabotaged latest Strata 0.2.35 release",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T18:40:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50994725",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T19:04:25Z",
+   "metrics": {
+    "points": 65,
+    "comments": 10,
+    "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+   }
+  },
+  {
    "id": "news:article:0a31499ad7",
    "type": "article",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -15685,5 +15714,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T18:49:42Z"
+ "updated_at": "2026-12-21T19:04:41Z"
 }
