@@ -55,6 +55,24 @@
      "class": "official",
      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
      "seen_at": "2026-12-21T19:31:37Z"
+    },
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+     "seen_at": "2026-12-21T18:22:39Z"
+    },
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=50995436",
+     "seen_at": "2026-12-21T19:20:53Z"
+    },
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-21T19:49:21Z"
     }
    ]
   },
@@ -78,6 +96,24 @@
      "class": "official",
      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
      "seen_at": "2026-12-21T19:31:37Z"
+    },
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+     "seen_at": "2026-12-21T18:22:38Z"
+    },
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=50995436",
+     "seen_at": "2026-12-21T19:20:53Z"
+    },
+    {
+     "source": "models-dev",
+     "class": "aggregator",
+     "url": "https://models.dev/",
+     "seen_at": "2026-12-21T19:49:21Z"
     }
    ]
   },
@@ -2422,6 +2458,23 @@
    "source": "anthropic-sdk-typescript-releases",
    "class": "official",
    "seen_at": "2026-12-21T19:34:27Z"
+  },
+  {
+   "id": "news:discussion:0105b3ffe7",
+   "type": "discussion",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-21T19:20:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=50995436",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T19:49:23Z",
+   "metrics": {
+    "points": 96,
+    "comments": 46,
+    "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+   }
   },
   {
    "id": "news:article:2aadedf5bd",
@@ -15830,5 +15883,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T19:34:42Z"
+ "updated_at": "2026-12-21T19:49:42Z"
 }
