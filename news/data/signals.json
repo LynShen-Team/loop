@@ -2402,6 +2402,23 @@
    }
   },
   {
+   "id": "news:discussion:fd0d9a4aaa",
+   "type": "discussion",
+   "title": "OpenAI Voyager",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T13:58:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=50990681",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T17:04:23Z",
+   "metrics": {
+    "points": 344,
+    "comments": 259,
+    "link": "https://openai.com/index/voyager/"
+   }
+  },
+  {
    "id": "news:discussion:24fcd043d8",
    "type": "discussion",
    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
@@ -15627,5 +15644,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T16:49:45Z"
+ "updated_at": "2026-12-21T17:04:41Z"
 }
