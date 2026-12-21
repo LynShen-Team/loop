@@ -2201,6 +2201,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:aa78e72035",
+   "type": "article",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another exper…",
+   "provider": null,
+   "published_at": "2026-12-21T02:03:04Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-21T02:04:35Z"
+  },
+  {
    "id": "news:discussion:28079f7fac",
    "type": "discussion",
    "title": "Anthropic's developer backlash has officially broken a GitHub record",
@@ -15104,5 +15116,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T01:50:01Z"
+ "updated_at": "2026-12-21T02:04:44Z"
 }
