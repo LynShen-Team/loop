@@ -2506,6 +2506,23 @@
    }
   },
   {
+   "id": "news:discussion:422a679d42",
+   "type": "discussion",
+   "title": "Claude sabotaged latest Strata release?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T18:40:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=50994725",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T20:49:24Z",
+   "metrics": {
+    "points": 380,
+    "comments": 69,
+    "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+   }
+  },
+  {
    "id": "news:article:0a31499ad7",
    "type": "article",
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -15895,5 +15912,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T20:34:40Z"
+ "updated_at": "2026-12-21T20:49:41Z"
 }
