@@ -40,6 +40,7 @@
       "shutdown": "2027-01-22",
       "precision": "exact",
       "replacement": [
+        "claude-opus-5-6",
         "claude-opus-5-5"
       ],
       "replacement_text": null,
@@ -97,7 +98,7 @@
       "shutdown": "2026-11-30",
       "precision": "exact",
       "replacement": [
-        "claude-sonnet-5-5"
+        "claude-sonnet-5-6"
       ],
       "replacement_text": null,
       "note": null,
