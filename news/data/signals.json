@@ -2320,6 +2320,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:bbfad83657",
+   "type": "release-note",
+   "title": "Agent API: medium effort now uses Hydra 1 Flash",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-21T15:49:30Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-21T15:49:31Z"
+  },
+  {
    "id": "news:discussion:8bae74ca9b",
    "type": "discussion",
    "title": "Anthropic Wants to End Humanity's Good Fortunes",
@@ -15603,5 +15615,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T15:34:41Z"
+ "updated_at": "2026-12-21T15:49:41Z"
 }
