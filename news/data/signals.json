@@ -2465,6 +2465,23 @@
    "seen_at": "2026-12-21T21:04:53Z"
   },
   {
+   "id": "news:discussion:d8f879023f",
+   "type": "discussion",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T19:52:37Z",
+   "source_url": "https://news.ycombinator.com/item?id=50996047",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T22:04:31Z",
+   "metrics": {
+    "points": 74,
+    "comments": 8,
+    "link": "https://commontraces.org/"
+   }
+  },
+  {
    "id": "news:sdk-release:fc77aec959",
    "type": "sdk-release",
    "title": "bedrock-sdk-v1.4.1",
@@ -15979,5 +15996,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T21:49:44Z"
+ "updated_at": "2026-12-21T22:04:51Z"
 }
