@@ -2453,6 +2453,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:aa14a78f26",
+   "type": "article",
+   "title": "Hardening Neural Networks for Space",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—place…",
+   "provider": null,
+   "published_at": "2026-12-21T21:30:00Z",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "source": "bair-blog",
+   "class": "media",
+   "seen_at": "2026-12-21T22:49:34Z"
+  },
+  {
+   "id": "news:article:ecbd71542b",
+   "type": "article",
+   "title": "Learning Continually from Inference Compute",
+   "summary": "Figure 1.",
+   "provider": null,
+   "published_at": "2026-12-21T20:54:00Z",
+   "source_url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "source": "bair-blog",
+   "class": "media",
+   "seen_at": "2026-12-21T22:49:34Z"
+  },
+  {
    "id": "news:release-note:54fd6ac6e4",
    "type": "release-note",
    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
@@ -15996,5 +16020,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T22:34:44Z"
+ "updated_at": "2026-12-21T22:49:39Z"
 }
