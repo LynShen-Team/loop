@@ -2288,6 +2288,22 @@
    }
   },
   {
+   "id": "news:discussion:a4517be1f4",
+   "type": "discussion",
+   "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-20T14:43:04Z",
+   "source_url": "https://www.v2ex.com/t/1266111",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-21T01:04:29Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:article:e6cc67d556",
    "type": "article",
    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
@@ -2615,6 +2631,22 @@
    "metrics": {
     "reactions": 40,
     "comments": 22
+   }
+  },
+  {
+   "id": "news:discussion:38ce69146d",
+   "type": "discussion",
+   "title": "astra6.3 是我见过最有人味的模型",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T09:33:40Z",
+   "source_url": "https://www.v2ex.com/t/1265933",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-21T01:04:30Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
    }
   },
   {
@@ -15039,5 +15071,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T00:49:44Z"
+ "updated_at": "2026-12-21T01:04:45Z"
 }
