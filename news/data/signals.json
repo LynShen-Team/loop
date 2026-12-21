@@ -2320,6 +2320,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:8bae74ca9b",
+   "type": "discussion",
+   "title": "Anthropic Wants to End Humanity's Good Fortunes",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T14:47:45Z",
+   "source_url": "https://news.ycombinator.com/item?id=50991352",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T15:34:26Z",
+   "metrics": {
+    "points": 85,
+    "comments": 20,
+    "link": "https://simmsreeve.com/blog/lucky/"
+   }
+  },
+  {
    "id": "news:article:257207b531",
    "type": "article",
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -15586,5 +15603,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T15:19:38Z"
+ "updated_at": "2026-12-21T15:34:41Z"
 }
