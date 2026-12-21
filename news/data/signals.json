@@ -2201,6 +2201,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:1788d8a208",
+   "type": "sdk-release",
+   "title": "b13564",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T07:49:22Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13564",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-21T08:19:31Z"
+  },
+  {
    "id": "news:sdk-release:09a7606a73",
    "type": "sdk-release",
    "title": "langchain-core==1.9.6",
@@ -15052,6 +15064,58 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7b3d52a359",
+   "type": "release-note",
+   "title": "We’ve added capabilities.server_tools to the Models API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-06T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-21T08:19:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d13b3466d8",
+   "type": "release-note",
+   "title": "We’ve added capabilities.thinking.types.disabled to the Models API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-05T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-21T08:19:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:831c70a9cb",
+   "type": "release-note",
+   "title": "We’ve added a line field to the Models API.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-01T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-21T08:19:26Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:78de06cfb0",
+   "type": "release-note",
+   "title": "Dreams (research preview) now supports Claude Opus 5.5, Claude Fable 5.1, and Claude Sonnet 5.5.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-10-01T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-21T08:19:26Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:817d859066",
    "type": "release-note",
    "title": "(GA): Released our next-generation text-to-speech (TTS) audio models and",
@@ -15273,5 +15337,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T08:04:44Z"
+ "updated_at": "2026-12-21T08:19:37Z"
 }
