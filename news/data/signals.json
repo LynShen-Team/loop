@@ -2080,6 +2080,23 @@
    ]
   },
   {
+   "id": "news:new-model:moonshot/kimik31protee",
+   "canon": "kimik31protee",
+   "name": "kimi-k3.1-pro:tee",
+   "provider": "moonshot",
+   "status": "unconfirmed",
+   "first_seen": "2026-10-23T17:56:28Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+     "seen_at": "2026-10-23T17:56:28Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:deepseek/deepseekv41flash1017tee",
    "canon": "deepseekv41flash1017tee",
    "name": "deepseek-v4.1-flash-1017:tee",
@@ -15569,5 +15586,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T15:04:41Z"
+ "updated_at": "2026-12-21T15:19:38Z"
 }
