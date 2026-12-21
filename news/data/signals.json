@@ -2453,6 +2453,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:1c96f71d4f",
+   "type": "release-note",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 on the Agent API and Orchestrator API",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-21T23:34:28Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-21T23:34:30Z"
+  },
+  {
    "id": "news:article:aa14a78f26",
    "type": "article",
    "title": "Hardening Neural Networks for Space",
@@ -16020,5 +16032,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T23:20:19Z"
+ "updated_at": "2026-12-21T23:34:40Z"
 }
