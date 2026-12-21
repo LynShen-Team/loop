@@ -2213,6 +2213,23 @@
    "seen_at": "2026-12-21T02:04:35Z"
   },
   {
+   "id": "news:discussion:f63ffb2a52",
+   "type": "discussion",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T01:45:19Z",
+   "source_url": "https://news.ycombinator.com/item?id=50984133",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T03:19:24Z",
+   "metrics": {
+    "points": 62,
+    "comments": 15,
+    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+   }
+  },
+  {
    "id": "news:discussion:7d423bee9d",
    "type": "discussion",
    "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -15183,5 +15200,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T02:49:45Z"
+ "updated_at": "2026-12-21T03:19:41Z"
 }
