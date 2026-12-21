@@ -2213,6 +2213,22 @@
    "seen_at": "2026-12-21T08:19:31Z"
   },
   {
+   "id": "news:discussion:4193a6bd63",
+   "type": "discussion",
+   "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T07:38:43Z",
+   "source_url": "https://www.v2ex.com/t/1266335",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-21T08:34:29Z",
+   "metrics": {
+    "replies": 21,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:09a7606a73",
    "type": "sdk-release",
    "title": "langchain-core==1.9.6",
@@ -15337,5 +15353,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T08:19:37Z"
+ "updated_at": "2026-12-21T08:34:45Z"
 }
