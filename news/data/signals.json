@@ -2201,6 +2201,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:28079f7fac",
+   "type": "discussion",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T00:50:08Z",
+   "source_url": "https://news.ycombinator.com/item?id=50983734",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-21T01:49:25Z",
+   "metrics": {
+    "points": 70,
+    "comments": 28,
+    "link": "https://twitter.com/hanoverr56/status/2134663585133412667"
+   }
+  },
+  {
    "id": "news:sdk-release:0934db075f",
    "type": "sdk-release",
    "title": "@ai-sdk/vue@2.0.302",
@@ -15087,5 +15104,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T01:34:43Z"
+ "updated_at": "2026-12-21T01:50:01Z"
 }
