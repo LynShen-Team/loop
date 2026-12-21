@@ -2,6 +2,74 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:mistral/voxtralminitranscribe31",
+   "canon": "voxtralminitranscribe31",
+   "name": "voxtral-mini-transcribe-3-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T14:04:20Z",
+   "confirmed_at": "2026-12-21T14:04:20Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-21T14:04:20Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitranscriberealtime31",
+   "canon": "voxtralminitranscriberealtime31",
+   "name": "voxtral-mini-transcribe-realtime-3-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T14:04:20Z",
+   "confirmed_at": "2026-12-21T14:04:20Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-21T14:04:20Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralminitts31",
+   "canon": "voxtralminitts31",
+   "name": "voxtral-mini-tts-3-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T14:04:20Z",
+   "confirmed_at": "2026-12-21T14:04:20Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-21T14:04:20Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:mistral/voxtralsmalltranscribe31",
+   "canon": "voxtralsmalltranscribe31",
+   "name": "voxtral-small-transcribe-3-1",
+   "provider": "mistral",
+   "status": "confirmed",
+   "first_seen": "2026-12-21T14:04:20Z",
+   "confirmed_at": "2026-12-21T14:04:20Z",
+   "sources": [
+    {
+     "source": "mistral-docs-index",
+     "class": "official",
+     "url": "https://docs.mistral.ai/llms.txt",
+     "seen_at": "2026-12-21T14:04:20Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:google/gemini4argondeveloperguidemd",
    "canon": "gemini4argondeveloperguidemd",
    "name": "gemini-4-argon-developer-guide.md",
@@ -2218,6 +2286,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:addc6027e1",
+   "type": "release-note",
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+   "provider": "openai",
+   "published_at": "2026-12-21T14:00:00Z",
+   "source_url": "https://openai.com/index/voyager",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-21T14:04:23Z"
+  },
+  {
    "id": "news:discussion:24fcd043d8",
    "type": "discussion",
    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
@@ -2273,6 +2353,30 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-21T06:49:34Z"
+  },
+  {
+   "id": "news:release-note:828f66bf60",
+   "type": "release-note",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "provider": "openai",
+   "published_at": "2026-12-21T06:00:00Z",
+   "source_url": "https://openai.com/index/gpt-ada-physics",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-21T14:04:23Z"
+  },
+  {
+   "id": "news:release-note:81803842c0",
+   "type": "release-note",
+   "title": "The next generation of game development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks.",
+   "provider": "openai",
+   "published_at": "2026-12-21T05:44:00Z",
+   "source_url": "https://openai.com/index/next-generation-game-development",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-21T14:04:23Z"
   },
   {
    "id": "news:discussion:155ee76cb2",
@@ -15419,5 +15523,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T13:49:39Z"
+ "updated_at": "2026-12-21T14:04:42Z"
 }
