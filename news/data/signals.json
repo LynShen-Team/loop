@@ -2436,6 +2436,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:54fd6ac6e4",
+   "type": "release-note",
+   "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+   "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS G…",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-21T20:25:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-21T21:04:53Z"
+  },
+  {
    "id": "news:sdk-release:fc77aec959",
    "type": "sdk-release",
    "title": "bedrock-sdk-v1.4.1",
@@ -2557,6 +2569,31 @@
    "source": "aws-whats-new",
    "class": "official",
    "seen_at": "2026-12-21T18:04:30Z"
+  },
+  {
+   "id": "news:release-note:a1981e9d52",
+   "type": "release-note",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "provider": "google",
+   "published_at": "2026-12-21T16:00:00Z",
+   "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-21T21:04:46Z"
+  },
+  {
+   "id": "news:release-note:ed990c4a66",
+   "type": "release-note",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "provider": "openai",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-21T21:04:46Z",
+   "date_only": true
   },
   {
    "id": "news:release-note:bbfad83657",
@@ -7982,6 +8019,19 @@
    "source": "anthropic-release-notes",
    "class": "official",
    "seen_at": "2026-12-15T07:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:dc46309b71",
+   "type": "release-note",
+   "title": "Firmware Vulnerability Research With Codex",
+   "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+   "provider": "openai",
+   "published_at": "2026-12-10T15:59:59Z",
+   "source_url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-21T21:04:46Z",
    "date_only": true
   },
   {
@@ -15912,5 +15962,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-21T20:49:41Z"
+ "updated_at": "2026-12-21T21:05:06Z"
 }
