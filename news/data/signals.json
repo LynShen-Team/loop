@@ -2,6 +2,40 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:moonshot/kimik32flashquickstartmd",
+   "canon": "kimik32flashquickstartmd",
+   "name": "kimi-k3-2-flash-quickstart.md",
+   "provider": "moonshot",
+   "status": "confirmed",
+   "first_seen": "2026-12-22T12:04:19Z",
+   "confirmed_at": "2026-12-22T12:04:19Z",
+   "sources": [
+    {
+     "source": "moonshot-docs-index",
+     "class": "official",
+     "url": "https://platform.kimi.com/docs/llms.txt",
+     "seen_at": "2026-12-22T12:04:19Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:moonshot/kimik32flash",
+   "canon": "kimik32flash",
+   "name": "kimi-k3.2-flash",
+   "provider": "moonshot",
+   "status": "confirmed",
+   "first_seen": "2026-12-22T12:04:19Z",
+   "confirmed_at": "2026-12-22T12:04:19Z",
+   "sources": [
+    {
+     "source": "moonshot-docs-index",
+     "class": "official",
+     "url": "https://platform.kimi.com/docs/llms.txt",
+     "seen_at": "2026-12-22T12:04:19Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:moonshot/kimik32",
    "canon": "kimik32",
    "name": "Kimi K3.2",
@@ -16370,5 +16404,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T11:49:43Z"
+ "updated_at": "2026-12-22T12:04:42Z"
 }
