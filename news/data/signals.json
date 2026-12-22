@@ -580,6 +580,12 @@
      "class": "forum",
      "url": "https://juejin.cn/post/7717966830875017266",
      "seen_at": "2026-12-12T04:08:49Z"
+    },
+    {
+     "source": "openai-news",
+     "class": "official",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "seen_at": "2026-12-21T00:00:00Z"
     }
    ]
   },
@@ -2453,6 +2459,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:986de5ae09",
+   "type": "article",
+   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？",
+   "provider": null,
+   "published_at": "2026-12-22T00:17:49Z",
+   "source_url": "https://sspai.com/post/121210",
+   "source": "sspai",
+   "class": "media",
+   "seen_at": "2026-12-22T01:19:38Z"
+  },
+  {
    "id": "news:article:d2af06b96e",
    "type": "article",
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -2675,6 +2693,19 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-21T21:04:46Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:9a9c0cd74c",
+   "type": "release-note",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "provider": "openai",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-22T01:19:19Z",
    "date_only": true
   },
   {
@@ -16044,5 +16075,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T01:04:43Z"
+ "updated_at": "2026-12-22T01:19:58Z"
 }
