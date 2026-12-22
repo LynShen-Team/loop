@@ -724,7 +724,7 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.86711
+        input: 0.85697
         output: 1.5228
         cache_read: 0.2
     sources:
@@ -1631,25 +1631,6 @@ models:
         note: Batch variant moonshotai/kimi-k3.1-pro:batch.
     sources:
       pricing: https://openrouter.ai/moonshotai/kimi-k3.1-pro
-    verified: 2026-12-22
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
-
-  - id: nvidia/nemotron-3-nano-30b-a3b
-    name: Nemotron 3 Nano 30B A3B
-    canonical: nvidia/nemotron-3-nano-30b-a3b
-    status: active
-    context_window: 262144
-    max_output: 235929
-    modalities:
-      input: [text]
-      output: [text]
-    prices:
-      - currency: USD
-        input: 0.06
-        output: 0.24
-        cache_read: 0.012
-    sources:
-      pricing: https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b
     verified: 2026-12-22
     notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
