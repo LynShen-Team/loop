@@ -2476,6 +2476,35 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:6ad83925b8",
+   "type": "sdk-release",
+   "title": "b13599",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T08:22:46Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-22T08:34:38Z"
+  },
+  {
+   "id": "news:discussion:107c853dd8",
+   "type": "discussion",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T07:34:38Z",
+   "source_url": "https://news.ycombinator.com/item?id=51002983",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T08:34:27Z",
+   "metrics": {
+    "points": 77,
+    "comments": 11,
+    "link": "https://news.ycombinator.com/item?id=51002983"
+   }
+  },
+  {
    "id": "news:discussion:6a6c0df01c",
    "type": "discussion",
    "title": "Ask HN: Where did you move to from Claude Code",
@@ -2540,6 +2569,23 @@
    "metrics": {
     "replies": 20,
     "node": "claude"
+   }
+  },
+  {
+   "id": "news:discussion:7432b63f12",
+   "type": "discussion",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T03:39:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=51001491",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T08:34:27Z",
+   "metrics": {
+    "points": 60,
+    "comments": 7,
+    "link": "https://github.com/day50-dev/unrefuse"
    }
   },
   {
@@ -16324,5 +16370,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T08:19:44Z"
+ "updated_at": "2026-12-22T08:34:45Z"
 }
