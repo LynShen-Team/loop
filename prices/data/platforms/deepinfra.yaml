@@ -787,10 +787,10 @@ models:
         cache_read: 0.2
       - tier: flex
         currency: USD
-        input: 1.6
-        output: 8
-        cache_read: 0.16
-        note: "flex service tier: API rate multiplier 0.8 x standard."
+        input: 2
+        output: 10
+        cache_read: 0.2
+        note: "flex service tier: API rate multiplier 1.0 x standard."
       - tier: priority
         currency: USD
         input: 3
