@@ -2476,6 +2476,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:630b66d311",
+   "type": "discussion",
+   "title": "Sitting Congress members have ties to Anthropic",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T03:33:41Z",
+   "source_url": "https://news.ycombinator.com/item?id=51001448",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T04:49:28Z",
+   "metrics": {
+    "points": 84,
+    "comments": 19,
+    "link": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+   }
+  },
+  {
    "id": "news:discussion:32134d940b",
    "type": "discussion",
    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -16188,5 +16205,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T04:34:42Z"
+ "updated_at": "2026-12-22T04:49:44Z"
 }
