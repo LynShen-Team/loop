@@ -2510,6 +2510,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:9bb5f2844e",
+   "type": "discussion",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-22T17:21:32Z",
+   "source_url": "https://news.ycombinator.com/item?id=51009951",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T17:49:45Z",
+   "metrics": {
+    "points": 134,
+    "comments": 63,
+    "link": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+   }
+  },
+  {
    "id": "news:sdk-release:615ef3b89b",
    "type": "sdk-release",
    "title": "langchain-anthropic==1.9.3",
@@ -16599,5 +16616,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T17:34:38Z"
+ "updated_at": "2026-12-22T17:50:00Z"
 }
