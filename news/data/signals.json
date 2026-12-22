@@ -2522,6 +2522,23 @@
    "seen_at": "2026-12-22T16:19:58Z"
   },
   {
+   "id": "news:discussion:cd7ef7c83b",
+   "type": "discussion",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T15:58:09Z",
+   "source_url": "https://news.ycombinator.com/item?id=51008586",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T16:49:27Z",
+   "metrics": {
+    "points": 113,
+    "comments": 22,
+    "link": "https://mistral.ai/news/mistral-discovery/"
+   }
+  },
+  {
    "id": "news:release-note:1a1060723b",
    "type": "release-note",
    "title": "Post-training: multi-LoRA deployment for DeepSeek V4.1 Flash 1214",
@@ -2959,6 +2976,18 @@
    "source": "anthropic-sdk-typescript-releases",
    "class": "official",
    "seen_at": "2026-12-21T19:34:27Z"
+  },
+  {
+   "id": "news:article:8e2794ebf5",
+   "type": "article",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "summary": "Pricing will remain the same for both models.",
+   "provider": null,
+   "published_at": "2026-12-21T19:30:00Z",
+   "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-22T16:49:37Z"
   },
   {
    "id": "news:discussion:0105b3ffe7",
@@ -16557,5 +16586,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T16:34:50Z"
+ "updated_at": "2026-12-22T16:49:42Z"
 }
