@@ -2556,6 +2556,18 @@
    "seen_at": "2026-12-22T19:49:40Z"
   },
   {
+   "id": "news:article:2be4f39211",
+   "type": "article",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
+   "provider": null,
+   "published_at": "2026-12-22T19:43:10Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-22T20:04:33Z"
+  },
+  {
    "id": "news:release-note:5eb8f10cdd",
    "type": "release-note",
    "title": "Orchestrator API: amazon/ergo-1.0 turns strict mode off above its strict function tool limits",
@@ -2606,6 +2618,23 @@
     "points": 69,
     "comments": 31,
     "link": "https://news.ycombinator.com/item?id=51010756"
+   }
+  },
+  {
+   "id": "news:discussion:ceb73cc758",
+   "type": "discussion",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T18:00:00Z",
+   "source_url": "https://news.ycombinator.com/item?id=51010557",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T20:04:25Z",
+   "metrics": {
+    "points": 67,
+    "comments": 17,
+    "link": "https://news.ycombinator.com/item?id=51010557"
    }
   },
   {
@@ -16768,5 +16797,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T19:49:53Z"
+ "updated_at": "2026-12-22T20:04:58Z"
 }
