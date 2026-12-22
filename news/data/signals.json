@@ -2476,6 +2476,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:6a6c0df01c",
+   "type": "discussion",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T07:21:28Z",
+   "source_url": "https://news.ycombinator.com/item?id=51002896",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T08:04:23Z",
+   "metrics": {
+    "points": 67,
+    "comments": 26,
+    "link": "https://news.ycombinator.com/item?id=51002896"
+   }
+  },
+  {
    "id": "news:discussion:e557446038",
    "type": "discussion",
    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
@@ -16238,5 +16255,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T08:02:00Z"
+ "updated_at": "2026-12-22T08:05:01Z"
 }
