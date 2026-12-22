@@ -2510,6 +2510,23 @@
    }
   },
   {
+   "id": "news:discussion:2c0e2142d0",
+   "type": "discussion",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T06:05:14Z",
+   "source_url": "https://news.ycombinator.com/item?id=51002442",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T08:19:30Z",
+   "metrics": {
+    "points": 348,
+    "comments": 103,
+    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+   }
+  },
+  {
    "id": "news:discussion:c4c2c1ddf1",
    "type": "discussion",
    "title": "收到 Claude 节日双倍额度了，来晒一下",
@@ -2870,6 +2887,45 @@
    "source": "openai-news",
    "class": "official",
    "seen_at": "2026-12-22T01:19:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d51a53486b",
+   "type": "release-note",
+   "title": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-22T08:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0f1cf41992",
+   "type": "release-note",
+   "title": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR).",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-22T08:19:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:a9bd7fb178",
+   "type": "release-note",
+   "title": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier m…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-22T08:19:33Z",
    "date_only": true
   },
   {
@@ -16034,6 +16090,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:1238af7878",
+   "type": "release-note",
+   "title": "In Python SDK 1.10.0, TypeScript SDK 0.130.0, C# SDK 12.52.0, Go SDK 1.77.0, Java SDK 2.67.0, PHP SDK 0.53.0, Ruby SDK 1.75.0, and version…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-30T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-22T08:19:33Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:817d859066",
    "type": "release-note",
    "title": "(GA): Released our next-generation text-to-speech (TTS) audio models and",
@@ -16255,5 +16324,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T08:05:01Z"
+ "updated_at": "2026-12-22T08:19:44Z"
 }
