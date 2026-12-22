@@ -2510,6 +2510,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:0d16cffa92",
+   "type": "release-note",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "provider": "google",
+   "published_at": "2026-12-22T14:02:46Z",
+   "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-22T14:04:52Z"
+  },
+  {
    "id": "news:sdk-release:6ad83925b8",
    "type": "sdk-release",
    "title": "b13599",
@@ -16417,5 +16429,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T13:49:43Z"
+ "updated_at": "2026-12-22T14:05:22Z"
 }
