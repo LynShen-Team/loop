@@ -2476,6 +2476,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:81f52471fd",
+   "type": "discussion",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T02:18:16Z",
+   "source_url": "https://news.ycombinator.com/item?id=51000839",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T03:19:26Z",
+   "metrics": {
+    "points": 74,
+    "comments": 30,
+    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+   }
+  },
+  {
    "id": "news:discussion:fe36cf2795",
    "type": "discussion",
    "title": "Kimi K3.2 Flash",
@@ -16138,5 +16155,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T03:04:41Z"
+ "updated_at": "2026-12-22T03:19:43Z"
 }
