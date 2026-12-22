@@ -2544,6 +2544,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:454c98cc58",
+   "type": "discussion",
+   "title": "Anthropic's Crypto-Notes",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T19:56:29Z",
+   "source_url": "https://news.ycombinator.com/item?id=51012335",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T21:34:51Z",
+   "metrics": {
+    "points": 65,
+    "comments": 29,
+    "link": "https://github.com/anthropics/crypto-notes"
+   }
+  },
+  {
    "id": "news:article:6a03edc13a",
    "type": "article",
    "title": "Mathematicians challenge OpenAI to show their receipts",
@@ -16797,5 +16814,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T21:19:44Z"
+ "updated_at": "2026-12-22T21:35:10Z"
 }
