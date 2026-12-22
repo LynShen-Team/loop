@@ -2544,6 +2544,35 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:6f5a0a662e",
+   "type": "release-note",
+   "title": "Agent API: high and xhigh now include the browser tool",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-22T23:49:54Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-22T23:49:55Z"
+  },
+  {
+   "id": "news:discussion:3b65b5e90f",
+   "type": "discussion",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T22:02:33Z",
+   "source_url": "https://news.ycombinator.com/item?id=51014479",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T23:49:50Z",
+   "metrics": {
+    "points": 63,
+    "comments": 12,
+    "link": "https://mistral.ai/pricing/"
+   }
+  },
+  {
    "id": "news:discussion:454c98cc58",
    "type": "discussion",
    "title": "Anthropic's Crypto-Notes",
@@ -16831,5 +16860,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T23:34:41Z"
+ "updated_at": "2026-12-22T23:50:08Z"
 }
