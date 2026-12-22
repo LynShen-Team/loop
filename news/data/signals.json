@@ -3166,6 +3166,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:b389150d06",
+   "type": "release-note",
+   "title": "Project-scoped billing usage",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-21T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-22T17:19:54Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:bbfad83657",
    "type": "release-note",
    "title": "Agent API: medium effort now uses Hydra 1 Flash",
@@ -16586,5 +16599,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T17:04:40Z"
+ "updated_at": "2026-12-22T17:20:04Z"
 }
