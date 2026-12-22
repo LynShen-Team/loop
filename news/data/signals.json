@@ -3118,6 +3118,18 @@
    "seen_at": "2026-12-21T21:04:46Z"
   },
   {
+   "id": "news:release-note:fec983c162",
+   "type": "release-note",
+   "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+   "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-21T16:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-22T18:04:32Z"
+  },
+  {
    "id": "news:release-note:ed990c4a66",
    "type": "release-note",
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -16616,5 +16628,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T17:50:00Z"
+ "updated_at": "2026-12-22T18:04:47Z"
 }
