@@ -2510,6 +2510,56 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:1a1060723b",
+   "type": "release-note",
+   "title": "Post-training: multi-LoRA deployment for DeepSeek V4.1 Flash 1214",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-22T15:46:13Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-22T15:46:13Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:ca697d1386",
+   "type": "release-note",
+   "title": "Post-training: longer context on the DeepSeek V4.1 Flash single-node variants",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-22T15:46:13Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-22T15:46:13Z",
+   "date_only": true
+  },
+  {
+   "id": "news:sdk-release:63667c6ed2",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow-harness@1.0.224",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T15:44:47Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.224",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-22T15:46:12Z"
+  },
+  {
+   "id": "news:sdk-release:d92315a0eb",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow@2.0.140",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T15:44:44Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.140",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-22T15:46:12Z"
+  },
+  {
    "id": "news:release-note:d06eb705da",
    "type": "release-note",
    "title": "Opening an OpenAI Office in Canada",
@@ -16466,5 +16516,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T15:34:42Z"
+ "updated_at": "2026-12-22T15:46:21Z"
 }
