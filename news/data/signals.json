@@ -2790,6 +2790,23 @@
    }
   },
   {
+   "id": "news:discussion:39ea8a2a46",
+   "type": "discussion",
+   "title": "With models later than Claude 5.5, structured outputs might never match schema",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T01:24:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=51000342",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-22T16:34:31Z",
+   "metrics": {
+    "points": 61,
+    "comments": 13,
+    "link": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches"
+   }
+  },
+  {
    "id": "news:article:8717913051",
    "type": "article",
    "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
@@ -16540,5 +16557,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T16:20:06Z"
+ "updated_at": "2026-12-22T16:34:50Z"
 }
