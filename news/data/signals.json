@@ -4332,6 +4332,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:edf9c6ba57",
+   "type": "release-note",
+   "title": "Fine-tuning: LoRA jobs on most base models no longer build a merged model",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-22T12:19:37Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -16404,5 +16417,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-22T12:04:42Z"
+ "updated_at": "2026-12-22T12:19:44Z"
 }
