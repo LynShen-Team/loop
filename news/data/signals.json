@@ -4053,6 +4053,36 @@
    "seen_at": "2026-12-23T16:19:31Z"
   },
   {
+   "id": "news:discussion:15d475e81a",
+   "type": "discussion",
+   "title": "OpenAI also becomes unusable – what next?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T16:17:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=51025085",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T17:19:23Z",
+   "metrics": {
+    "points": 62,
+    "comments": 58,
+    "link": "https://news.ycombinator.com/item?id=51025085"
+   }
+  },
+  {
+   "id": "news:release-note:84d5c7fa27",
+   "type": "release-note",
+   "title": "Animating worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "provider": "openai",
+   "published_at": "2026-12-23T15:59:59Z",
+   "source_url": "https://openai.com/index/animating-worlds",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-23T17:19:19Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:4c4c242462",
    "type": "article",
    "title": "Claude is refusing to do a ton of math now",
@@ -18708,5 +18738,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T17:04:43Z"
+ "updated_at": "2026-12-23T17:19:37Z"
 }
