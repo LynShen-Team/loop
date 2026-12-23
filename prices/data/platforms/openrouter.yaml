@@ -724,9 +724,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.638846
-        output: 1.5816
-        cache_read: 0.21
+        input: 0.888188
+        output: 1.5082
+        cache_read: 0.2
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro
     verified: 2026-12-23
@@ -3167,7 +3167,7 @@ models:
   - id: qwen/qwen3.8-2.4t-a95b
     name: Qwen3.8 2.4T A95B
     canonical: alibaba/qwen3.8-2.4t-a95b
-    status: active
+    status: deprecated
     context_window: 1000000
     max_output: 900000
     modalities:
@@ -3181,7 +3181,7 @@ models:
     sources:
       pricing: https://openrouter.ai/qwen/qwen3.8-2.4t-a95b
     verified: 2026-12-23
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). OpenRouter lists expiration date 2027-01-19.
 
   - id: qwen/qwen3.8-27b
     name: Qwen3.8 27B
