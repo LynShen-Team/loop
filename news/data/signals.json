@@ -4029,6 +4029,35 @@
  ],
  "posts": [
   {
+   "id": "news:article:4c4c242462",
+   "type": "article",
+   "title": "Claude is refusing to do a ton of math now",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+   "provider": null,
+   "published_at": "2026-12-23T15:13:22Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-23T15:34:37Z"
+  },
+  {
+   "id": "news:discussion:d11b6afcd6",
+   "type": "discussion",
+   "title": "GLM-5.4 Weights Released",
+   "summary": null,
+   "provider": "zhipu",
+   "published_at": "2026-12-23T14:42:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=51023701",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T15:34:28Z",
+   "metrics": {
+    "points": 82,
+    "comments": 15,
+    "link": "https://huggingface.co/zai-org/GLM-5.4"
+   }
+  },
+  {
    "id": "news:discussion:670c836895",
    "type": "discussion",
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -18638,5 +18667,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T15:19:42Z"
+ "updated_at": "2026-12-23T15:34:46Z"
 }
