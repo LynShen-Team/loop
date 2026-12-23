@@ -2544,6 +2544,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:dc878a8e9e",
+   "type": "sdk-release",
+   "title": "v7.82.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-23T00:36:56Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-23T00:49:46Z"
+  },
+  {
+   "id": "news:article:1eeef93bfe",
+   "type": "article",
+   "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+   "summary": "“已经一年没手写代码了”",
+   "provider": null,
+   "published_at": "2026-12-23T00:07:51Z",
+   "source_url": "https://www.qbitai.com/2026/12/518900.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-23T00:49:55Z"
+  },
+  {
    "id": "news:sdk-release:79c6a0e916",
    "type": "sdk-release",
    "title": "rust-v0.180.0",
@@ -16889,5 +16913,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T00:34:42Z"
+ "updated_at": "2026-12-23T00:50:17Z"
 }
