@@ -3846,9 +3846,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.11
-        output: 0.6
-        cache_read: 0.02
+        input: 0.075
+        output: 0.25
+        cache_read: 0.015
       - tier: batch
         currency: USD
         input: 0.023
