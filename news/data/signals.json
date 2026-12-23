@@ -4092,6 +4092,23 @@
    }
   },
   {
+   "id": "news:discussion:eec0fd33eb",
+   "type": "discussion",
+   "title": "Making sense of Anthropic's crypto dump",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T12:58:14Z",
+   "source_url": "https://news.ycombinator.com/item?id=51022452",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T16:04:26Z",
+   "metrics": {
+    "points": 60,
+    "comments": 16,
+    "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+   }
+  },
+  {
    "id": "news:release-note:10de45d869",
    "type": "release-note",
    "title": "GLM 5.3 Flash Ultra-fast (preview)",
@@ -18667,5 +18684,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T15:50:02Z"
+ "updated_at": "2026-12-23T16:04:46Z"
 }
