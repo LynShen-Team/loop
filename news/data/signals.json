@@ -2544,6 +2544,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:7f2c36ca1d",
+   "type": "discussion",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T06:40:37Z",
+   "source_url": "https://news.ycombinator.com/item?id=51019266",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T08:04:41Z",
+   "metrics": {
+    "points": 75,
+    "comments": 33,
+    "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   }
+  },
+  {
    "id": "news:sdk-release:dc878a8e9e",
    "type": "sdk-release",
    "title": "v7.82.0",
@@ -16930,5 +16947,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T07:49:46Z"
+ "updated_at": "2026-12-23T08:04:57Z"
 }
