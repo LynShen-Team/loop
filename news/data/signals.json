@@ -4029,6 +4029,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:10de45d869",
+   "type": "release-note",
+   "title": "GLM 5.3 Flash Ultra-fast (preview)",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-23T12:34:34Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-23T12:34:35Z"
+  },
+  {
    "id": "news:sdk-release:8bd03af587",
    "type": "sdk-release",
    "title": "b13648: CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)",
@@ -18563,5 +18575,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T12:19:39Z"
+ "updated_at": "2026-12-23T12:34:45Z"
 }
