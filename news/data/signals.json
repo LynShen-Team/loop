@@ -4029,6 +4029,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:374aeb3009",
+   "type": "release-note",
+   "title": "Higher token limits for DeepSeek V4.1 Flash and GLM 5.3 Flash",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-23T21:19:32Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-23T21:19:34Z"
+  },
+  {
    "id": "news:sdk-release:b8dc7b7fd5",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.76",
@@ -4051,6 +4063,23 @@
    "source": "vercel-ai-releases",
    "class": "official",
    "seen_at": "2026-12-23T19:49:34Z"
+  },
+  {
+   "id": "news:discussion:cce041ff7b",
+   "type": "discussion",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T19:26:21Z",
+   "source_url": "https://news.ycombinator.com/item?id=51027707",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T21:19:28Z",
+   "metrics": {
+    "points": 63,
+    "comments": 16,
+    "link": "https://news.ycombinator.com/item?id=51027707"
+   }
   },
   {
    "id": "news:discussion:3bd02f6afd",
@@ -18854,5 +18883,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T21:04:58Z"
+ "updated_at": "2026-12-23T21:19:46Z"
 }
