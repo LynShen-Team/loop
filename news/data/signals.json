@@ -4029,6 +4029,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:66f470ae64",
+   "type": "discussion",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T13:19:20Z",
+   "source_url": "https://news.ycombinator.com/item?id=51022703",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T14:34:26Z",
+   "metrics": {
+    "points": 61,
+    "comments": 17,
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+   }
+  },
+  {
    "id": "news:release-note:10de45d869",
    "type": "release-note",
    "title": "GLM 5.3 Flash Ultra-fast (preview)",
@@ -18592,5 +18609,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T14:19:43Z"
+ "updated_at": "2026-12-23T14:34:43Z"
 }
