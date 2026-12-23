@@ -4029,6 +4029,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:b8dc7b7fd5",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@3.0.76",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T19:46:59Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.76",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-23T19:49:34Z"
+  },
+  {
+   "id": "news:sdk-release:9463fd0148",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@5.0.70",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T19:46:56Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.70",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-23T19:49:34Z"
+  },
+  {
    "id": "news:article:8ad5fed32f",
    "type": "article",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -18801,5 +18825,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T19:34:42Z"
+ "updated_at": "2026-12-23T19:49:42Z"
 }
