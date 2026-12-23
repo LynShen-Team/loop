@@ -3796,15 +3796,15 @@ models:
     canonical: zhipu/glm-5.2
     status: active
     context_window: 1048576
-    max_output: 128000
+    max_output: 943718
     modalities:
       input: [text]
       output: [text]
     prices:
       - currency: USD
-        input: 0.61306
-        output: 1.92676
-        cache_read: 0.113854
+        input: 0.62
+        output: 2.42
+        cache_read: 0.14
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.2
     verified: 2026-12-23
