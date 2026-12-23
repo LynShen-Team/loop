@@ -4092,6 +4092,22 @@
    }
   },
   {
+   "id": "news:discussion:6fb7403537",
+   "type": "discussion",
+   "title": "Claude 用不完了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T03:37:32Z",
+   "source_url": "https://www.v2ex.com/t/1266902",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-23T11:04:32Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:sdk-release:dc878a8e9e",
    "type": "sdk-release",
    "title": "v7.82.0",
@@ -18547,5 +18563,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T10:49:42Z"
+ "updated_at": "2026-12-23T11:04:47Z"
 }
