@@ -2544,6 +2544,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:79c6a0e916",
+   "type": "sdk-release",
+   "title": "rust-v0.180.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-23T00:05:39Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "source": "openai-codex-releases",
+   "class": "official",
+   "seen_at": "2026-12-23T00:19:26Z"
+  },
+  {
    "id": "news:release-note:6f5a0a662e",
    "type": "release-note",
    "title": "Agent API: high and xhigh now include the browser tool",
@@ -16860,5 +16872,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T00:05:03Z"
+ "updated_at": "2026-12-23T00:19:37Z"
 }
