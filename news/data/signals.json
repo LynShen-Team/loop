@@ -49,6 +49,12 @@
      "class": "forum",
      "url": "https://news.ycombinator.com/item?id=51000756",
      "seen_at": "2026-12-22T02:10:43Z"
+    },
+    {
+     "source": "juejin",
+     "class": "forum",
+     "url": "https://juejin.cn/post/7721649901454000164",
+     "seen_at": "2026-12-22T03:01:18Z"
     }
    ]
   },
@@ -2817,6 +2823,45 @@
    "seen_at": "2026-12-22T16:19:58Z"
   },
   {
+   "id": "news:release-note:a230ab6572",
+   "type": "release-note",
+   "title": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-23T08:34:29Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:e27bd9a0c6",
+   "type": "release-note",
+   "title": "These reports now show some costs during the month instead of after it closes.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-23T08:34:29Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:c8a605142f",
+   "type": "release-note",
+   "title": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-23T08:34:29Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:cd7ef7c83b",
    "type": "discussion",
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -3060,6 +3105,23 @@
     "points": 84,
     "comments": 19,
     "link": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+   }
+  },
+  {
+   "id": "news:discussion:5cbb76ebef",
+   "type": "discussion",
+   "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
+   "summary": null,
+   "provider": "moonshot",
+   "published_at": "2026-12-22T03:01:18Z",
+   "source_url": "https://juejin.cn/post/7721649901454000164",
+   "source": "juejin",
+   "class": "forum",
+   "seen_at": "2026-12-23T08:34:28Z",
+   "metrics": {
+    "likes": 8,
+    "comments": 3,
+    "views": 800
    }
   },
   {
@@ -16726,6 +16788,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:0e9e0debae",
+   "type": "release-note",
+   "title": "We announced the deprecation of the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929), with retirement on the Claude API scheduled for…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-30T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-23T08:34:29Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:817d859066",
    "type": "release-note",
    "title": "(GA): Released our next-generation text-to-speech (TTS) audio models and",
@@ -16947,5 +17022,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T08:19:38Z"
+ "updated_at": "2026-12-23T08:34:43Z"
 }
