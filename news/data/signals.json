@@ -4029,6 +4029,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:670c836895",
+   "type": "discussion",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T13:43:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=51022963",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T15:14:52Z",
+   "metrics": {
+    "points": 65,
+    "comments": 13,
+    "link": "https://github.com/erfanzar/inferrex"
+   }
+  },
+  {
    "id": "news:discussion:66f470ae64",
    "type": "discussion",
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -5227,6 +5244,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-21T14:34:34Z"
+  },
+  {
+   "id": "news:article:7583b38c92",
+   "type": "article",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "provider": null,
+   "published_at": "2026-12-21T14:34:10Z",
+   "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-23T15:15:04Z"
   },
   {
    "id": "news:release-note:addc6027e1",
@@ -18609,5 +18638,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T15:04:45Z"
+ "updated_at": "2026-12-23T15:15:10Z"
 }
