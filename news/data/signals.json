@@ -4041,6 +4041,23 @@
    "seen_at": "2026-12-23T12:34:35Z"
   },
   {
+   "id": "news:discussion:de4e9dfe4d",
+   "type": "discussion",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T11:29:39Z",
+   "source_url": "https://news.ycombinator.com/item?id=51021542",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T14:04:37Z",
+   "metrics": {
+    "points": 62,
+    "comments": 46,
+    "link": "https://news.ycombinator.com/item?id=51021542"
+   }
+  },
+  {
    "id": "news:sdk-release:8bd03af587",
    "type": "sdk-release",
    "title": "b13648: CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)",
@@ -18575,5 +18592,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T13:49:46Z"
+ "updated_at": "2026-12-23T14:04:59Z"
 }
