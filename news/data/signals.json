@@ -4041,6 +4041,23 @@
    "seen_at": "2026-12-23T21:19:34Z"
   },
   {
+   "id": "news:discussion:62a63b990d",
+   "type": "discussion",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T20:58:30Z",
+   "source_url": "https://news.ycombinator.com/item?id=51028795",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-23T22:49:42Z",
+   "metrics": {
+    "points": 63,
+    "comments": 32,
+    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+   }
+  },
+  {
    "id": "news:sdk-release:b8dc7b7fd5",
    "type": "sdk-release",
    "title": "@ai-sdk/zai@3.0.76",
@@ -18883,5 +18900,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T22:34:41Z"
+ "updated_at": "2026-12-23T22:49:58Z"
 }
