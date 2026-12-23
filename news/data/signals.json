@@ -2550,6 +2550,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:8bd03af587",
+   "type": "sdk-release",
+   "title": "b13648: CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T08:23:35Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-23T08:49:37Z"
+  },
+  {
    "id": "news:discussion:7f2c36ca1d",
    "type": "discussion",
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -17022,5 +17034,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T08:34:43Z"
+ "updated_at": "2026-12-23T08:49:44Z"
 }
