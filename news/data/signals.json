@@ -4285,6 +4285,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:1a4dce0174",
+   "type": "release-note",
+   "title": "A Sonnet for Another Machine",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "provider": "openai",
+   "published_at": "2026-12-23T15:59:59Z",
+   "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "openai-news",
+   "class": "official",
+   "seen_at": "2026-12-24T02:19:42Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:4c4c242462",
    "type": "article",
    "title": "Claude is refusing to do a ton of math now",
@@ -18974,5 +18987,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T02:04:44Z"
+ "updated_at": "2026-12-24T02:19:59Z"
 }
