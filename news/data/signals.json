@@ -4029,6 +4029,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:1366f91db8",
+   "type": "discussion",
+   "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T01:36:14Z",
+   "source_url": "https://www.v2ex.com/t/1267144",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-24T02:49:25Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:ea8d5116c6",
    "type": "discussion",
    "title": "6.3Astra 你们都用哪个推理档位？",
@@ -18987,5 +19003,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T02:34:48Z"
+ "updated_at": "2026-12-24T02:49:42Z"
 }
