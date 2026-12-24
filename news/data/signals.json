@@ -4029,6 +4029,34 @@
  ],
  "posts": [
   {
+   "id": "news:article:e8a50d6ae4",
+   "type": "article",
+   "title": "Claude Code之父自曝已告别命令行",
+   "summary": "95%任务在云端运行",
+   "provider": null,
+   "published_at": "2026-12-24T07:39:15Z",
+   "source_url": "https://www.qbitai.com/2026/12/519147.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-24T08:34:40Z"
+  },
+  {
+   "id": "news:discussion:1ad7ea8c0f",
+   "type": "discussion",
+   "title": "还是想不通中国企业为什么要开源大模型？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T05:39:48Z",
+   "source_url": "https://www.v2ex.com/t/1267256",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-24T08:34:26Z",
+   "metrics": {
+    "replies": 48,
+    "node": "qna"
+   }
+  },
+  {
    "id": "news:discussion:478a435770",
    "type": "discussion",
    "title": "Did OpenAI just ban Codex from composing music through code?",
@@ -19061,5 +19089,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T08:19:45Z"
+ "updated_at": "2026-12-24T08:34:43Z"
 }
