@@ -1382,7 +1382,7 @@ models:
     canonical: minimax/MiniMax-M4
     status: active
     context_window: 1048576
-    max_output: 943718
+    max_output: 524288
     modalities:
       input: [text, image, video]
       output: [text]
