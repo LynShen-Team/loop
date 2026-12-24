@@ -4215,6 +4215,18 @@
    "seen_at": "2026-12-23T20:19:32Z"
   },
   {
+   "id": "news:release-note:67fb183221",
+   "type": "release-note",
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-23T16:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-24T00:04:58Z"
+  },
+  {
    "id": "news:release-note:84d5c7fa27",
    "type": "release-note",
    "title": "Animating worlds",
@@ -18900,5 +18912,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-23T23:49:42Z"
+ "updated_at": "2026-12-24T00:05:08Z"
 }
