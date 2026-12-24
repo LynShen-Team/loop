@@ -4029,6 +4029,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:eb9acc409f",
+   "type": "article",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had inte…",
+   "provider": null,
+   "published_at": "2026-12-24T10:50:37Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-24T11:04:36Z"
+  },
+  {
    "id": "news:article:e8a50d6ae4",
    "type": "article",
    "title": "Claude Code之父自曝已告别命令行",
@@ -19158,5 +19170,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T10:49:45Z"
+ "updated_at": "2026-12-24T11:04:41Z"
 }
