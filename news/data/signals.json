@@ -4029,6 +4029,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:034d69392f",
+   "type": "discussion",
+   "title": "OpenAI has banned composing music in Codex",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T12:47:51Z",
+   "source_url": "https://news.ycombinator.com/item?id=51036911",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-24T14:19:25Z",
+   "metrics": {
+    "points": 67,
+    "comments": 27,
+    "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+   }
+  },
+  {
    "id": "news:article:eb9acc409f",
    "type": "article",
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -19182,5 +19199,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T14:04:40Z"
+ "updated_at": "2026-12-24T14:19:43Z"
 }
