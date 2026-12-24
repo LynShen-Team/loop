@@ -4029,6 +4029,39 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:ea8d5116c6",
+   "type": "discussion",
+   "title": "6.3Astra 你们都用哪个推理档位？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T01:19:53Z",
+   "source_url": "https://www.v2ex.com/t/1267137",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-24T02:04:28Z",
+   "metrics": {
+    "replies": 24,
+    "node": "openai"
+   }
+  },
+  {
+   "id": "news:discussion:9cf096a6ee",
+   "type": "discussion",
+   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-24T00:49:37Z",
+   "source_url": "https://news.ycombinator.com/item?id=51031390",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-24T02:04:27Z",
+   "metrics": {
+    "points": 60,
+    "comments": 23,
+    "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+   }
+  },
+  {
    "id": "news:article:7c5b64aea8",
    "type": "article",
    "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
@@ -18941,5 +18974,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T01:49:44Z"
+ "updated_at": "2026-12-24T02:04:44Z"
 }
