@@ -4029,6 +4029,30 @@
  ],
  "posts": [
   {
+   "id": "news:article:06ae7d5634",
+   "type": "article",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship ove…",
+   "provider": null,
+   "published_at": "2026-12-24T22:32:42Z",
+   "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-24T22:34:32Z"
+  },
+  {
+   "id": "news:sdk-release:334f58d392",
+   "type": "sdk-release",
+   "title": "v0.36.0",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T22:26:14Z",
+   "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "source": "vllm-releases",
+   "class": "official",
+   "seen_at": "2026-12-24T22:34:35Z"
+  },
+  {
    "id": "news:discussion:be31544bb8",
    "type": "discussion",
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -19176,5 +19200,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T22:19:43Z"
+ "updated_at": "2026-12-24T22:34:40Z"
 }
