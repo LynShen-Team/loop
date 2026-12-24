@@ -4029,6 +4029,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:478a435770",
+   "type": "discussion",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T05:23:39Z",
+   "source_url": "https://news.ycombinator.com/item?id=51033607",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-24T07:14:27Z",
+   "metrics": {
+    "points": 65,
+    "comments": 35,
+    "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+   }
+  },
+  {
    "id": "news:sdk-release:c6d149125e",
    "type": "sdk-release",
    "title": "v0.40.26",
@@ -19044,5 +19061,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T07:04:38Z"
+ "updated_at": "2026-12-24T07:14:44Z"
 }
