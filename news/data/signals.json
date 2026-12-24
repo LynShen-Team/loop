@@ -4675,6 +4675,23 @@
    }
   },
   {
+   "id": "news:discussion:8c26de62e9",
+   "type": "discussion",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-22T20:11:22Z",
+   "source_url": "https://news.ycombinator.com/item?id=51012583",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-24T09:19:27Z",
+   "metrics": {
+    "points": 63,
+    "comments": 1,
+    "link": "https://github.com/thom-heinrich/piratecontextprotocol"
+   }
+  },
+  {
    "id": "news:discussion:454c98cc58",
    "type": "discussion",
    "title": "Anthropic's Crypto-Notes",
@@ -19141,5 +19158,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T09:04:42Z"
+ "updated_at": "2026-12-24T09:19:45Z"
 }
