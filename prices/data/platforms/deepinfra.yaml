@@ -1059,3 +1059,18 @@ models:
       pricing: https://deepinfra.com/zai-org/GLM-5.3-Flash
     verified: 2026-12-24
     notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
+
+  - id: zai-org/GLM-5.4
+    name: GLM-5.4
+    canonical: zhipu/glm-5.4
+    status: active
+    context_window: 1000000
+    prices:
+      - currency: USD
+        input: 1.19
+        output: 3.74
+        cache_read: 0.221
+    sources:
+      pricing: https://deepinfra.com/zai-org/GLM-5.4
+    verified: 2026-12-24
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
