@@ -18868,6 +18868,58 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:7f9ce21a42",
+   "type": "release-note",
+   "title": "We’ve launched Claude Sonnet 5.5 (claude-sonnet-5-5).",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-28T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-24T08:49:27Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:6b54653ab5",
+   "type": "release-note",
+   "title": "Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-28T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-24T08:49:27Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:12480534ae",
+   "type": "release-note",
+   "title": "Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-28T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-24T08:49:27Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0b328e3b06",
+   "type": "release-note",
+   "title": "We’re resuming billing for refusals that arrive before any output when stop_details.category is \"bio\", \"frontier_llm\", or \"reasoning…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-24T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-24T08:49:27Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:817d859066",
    "type": "release-note",
    "title": "(GA): Released our next-generation text-to-speech (TTS) audio models and",
@@ -19089,5 +19141,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T08:34:43Z"
+ "updated_at": "2026-12-24T08:49:42Z"
 }
