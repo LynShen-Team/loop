@@ -4029,6 +4029,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:be31544bb8",
+   "type": "discussion",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T20:02:13Z",
+   "source_url": "https://news.ycombinator.com/item?id=51042083",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-24T21:04:28Z",
+   "metrics": {
+    "points": 96,
+    "comments": 29,
+    "link": "https://github.com/openai/codex/issues/70477"
+   }
+  },
+  {
    "id": "news:article:1d036cc678",
    "type": "article",
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -19159,5 +19176,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T20:50:03Z"
+ "updated_at": "2026-12-24T21:04:47Z"
 }
