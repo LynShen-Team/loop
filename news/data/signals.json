@@ -4029,6 +4029,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:1d036cc678",
+   "type": "article",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "provider": null,
+   "published_at": "2026-12-24T15:00:00Z",
+   "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-24T16:04:34Z"
+  },
+  {
    "id": "news:discussion:034d69392f",
    "type": "discussion",
    "title": "OpenAI has banned composing music in Codex",
@@ -19145,59 +19157,7 @@
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
    "date_only": true
-  },
-  {
-   "id": "news:release-note:d0abdb8dc0",
-   "type": "release-note",
-   "title": "GLM-5.3-Flash 原生多模态模型上线",
-   "summary": null,
-   "provider": "zhipu",
-   "published_at": "2026-08-26T15:59:59Z",
-   "source_url": "https://docs.bigmodel.cn/cn/update/new-releases",
-   "source": "zhipu-releases",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:17Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:bf2c817448",
-   "type": "release-note",
-   "title": "Gemini 3.5 Transcribe generally available (GA)",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-26T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:db411eff19",
-   "type": "release-note",
-   "title": "Gemini 3.5 Transcribe",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-26T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:65151d16ce",
-   "type": "release-note",
-   "title": "Gemini 3.5 Transcribe Live",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-26T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
   }
  ],
- "updated_at": "2026-12-24T15:49:53Z"
+ "updated_at": "2026-12-24T16:04:41Z"
 }
