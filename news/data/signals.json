@@ -4041,6 +4041,18 @@
    "seen_at": "2026-12-24T11:04:36Z"
   },
   {
+   "id": "news:sdk-release:7189ad60c6",
+   "type": "sdk-release",
+   "title": "b13687: vulkan: add Intel Xe2 int8 coopmat matmul support (#35560)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-24T09:46:48Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-24T12:34:33Z"
+  },
+  {
    "id": "news:article:e8a50d6ae4",
    "type": "article",
    "title": "Claude Code之父自曝已告别命令行",
@@ -19170,5 +19182,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T12:19:40Z"
+ "updated_at": "2026-12-24T12:34:43Z"
 }
