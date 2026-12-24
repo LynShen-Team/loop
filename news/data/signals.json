@@ -6298,6 +6298,18 @@
    }
   },
   {
+   "id": "news:sdk-release:f39dc49da4",
+   "type": "sdk-release",
+   "title": "v0.40.25",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-19T21:04:12Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-24T03:34:39Z"
+  },
+  {
    "id": "news:article:18892e40b4",
    "type": "article",
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -19003,5 +19015,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-24T03:19:42Z"
+ "updated_at": "2026-12-24T03:34:44Z"
 }
