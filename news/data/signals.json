@@ -4060,6 +4060,22 @@
    "date_only": true
   },
   {
+   "id": "news:discussion:3190de46c7",
+   "type": "discussion",
+   "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T09:53:21Z",
+   "source_url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+   "source": "devto",
+   "class": "forum",
+   "seen_at": "2026-12-25T16:04:24Z",
+   "metrics": {
+    "reactions": 30,
+    "comments": 4
+   }
+  },
+  {
    "id": "news:article:9a1d63a2ba",
    "type": "article",
    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -19375,59 +19391,7 @@
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
    "date_only": true
-  },
-  {
-   "id": "news:release-note:13e76a7204",
-   "type": "release-note",
-   "title": "Gemini Omni Flash generally available (GA)",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-27T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:f06a0a89c8",
-   "type": "release-note",
-   "title": "Video extension",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-27T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:2ef2f0693e",
-   "type": "release-note",
-   "title": "Interpolation (first + last frame)",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-27T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:5e42cdae02",
-   "type": "release-note",
-   "title": "Resolution control",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-08-27T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
   }
  ],
- "updated_at": "2026-12-25T15:49:47Z"
+ "updated_at": "2026-12-25T16:04:45Z"
 }
