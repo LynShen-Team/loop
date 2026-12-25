@@ -1511,6 +1511,12 @@
      "class": "official",
      "url": "https://platform.kimi.com/docs/llms.txt",
      "seen_at": "2026-12-22T12:04:19Z"
+    },
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+     "seen_at": "2026-12-25T13:57:46Z"
     }
    ]
   },
@@ -19411,5 +19417,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T14:35:00Z"
+ "updated_at": "2026-12-25T14:41:18Z"
 }
