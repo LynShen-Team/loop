@@ -762,9 +762,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.13
-        output: 0.59
-        cache_read: 0.002
+        input: 0.05
+        output: 0.24
+        cache_read: 0.018
       - tier: batch
         currency: USD
         input: 0.05
@@ -781,15 +781,15 @@ models:
     canonical: deepseek/deepseek-flash
     status: active
     context_window: 1048576
-    max_output: 393216
+    max_output: 943718
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.098
-        output: 0.294
-        cache_read: 0.0029
+        input: 0.045
+        output: 0.25
+        cache_read: 0.0025
       - tier: batch
         currency: USD
         input: 0.035
