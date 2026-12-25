@@ -4029,6 +4029,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:5cdc9ab5ac",
+   "type": "discussion",
+   "title": "今天 gpt 没有重置，我不中了，剩余 1%的额度",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T01:17:54Z",
+   "source_url": "https://www.v2ex.com/t/1267455",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-25T02:34:25Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:436b72f8bc",
    "type": "discussion",
    "title": "第一次订阅 Claude，根本用不完",
@@ -19274,5 +19290,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T02:19:51Z"
+ "updated_at": "2026-12-25T02:34:41Z"
 }
