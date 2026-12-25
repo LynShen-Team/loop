@@ -19161,6 +19161,45 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:3779cd4742",
+   "type": "release-note",
+   "title": "The Compliance API local session endpoints are out of beta for Claude for Microsoft 365 sessions in Excel, PowerPoint, Word, and Outlook (…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-24T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-25T09:04:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0c1caf0592",
+   "type": "release-note",
+   "title": "The Compliance API Activity Feed no longer returns file names, project document names, or artifact titles.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-24T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-25T09:04:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:846a7b9bc5",
+   "type": "release-note",
+   "title": "Cache diagnostics is out of beta on the Claude API and no longer requires the cache-diagnosis-2026-04-07 beta header.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-23T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-25T09:04:25Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:817d859066",
    "type": "release-note",
    "title": "(GA): Released our next-generation text-to-speech (TTS) audio models and",
@@ -19171,6 +19210,19 @@
    "source": "google-gemini-changelog",
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:325f388185",
+   "type": "release-note",
+   "title": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-22T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-25T09:04:25Z",
    "date_only": true
   },
   {
@@ -19330,5 +19382,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T08:49:39Z"
+ "updated_at": "2026-12-25T09:04:44Z"
 }
