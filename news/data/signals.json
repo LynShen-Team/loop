@@ -4035,6 +4035,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:e002841b65",
+   "type": "sdk-release",
+   "title": "b13711",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T14:47:07Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-25T14:49:32Z"
+  },
+  {
    "id": "news:release-note:b0b1bcc409",
    "type": "release-note",
    "title": "Search API now supports image search",
@@ -19417,5 +19429,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T14:41:18Z"
+ "updated_at": "2026-12-25T14:49:38Z"
 }
