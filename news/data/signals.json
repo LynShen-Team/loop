@@ -4035,6 +4035,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:4ca9ecba14",
+   "type": "discussion",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T19:58:31Z",
+   "source_url": "https://news.ycombinator.com/item?id=51053188",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-25T21:04:23Z",
+   "metrics": {
+    "points": 64,
+    "comments": 42,
+    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+   }
+  },
+  {
    "id": "news:discussion:2dd3d1cdb3",
    "type": "discussion",
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -19427,5 +19444,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T20:49:42Z"
+ "updated_at": "2026-12-25T21:04:49Z"
 }
