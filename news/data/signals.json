@@ -4029,6 +4029,19 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:b0b1bcc409",
+   "type": "release-note",
+   "title": "Search API now supports image search",
+   "summary": null,
+   "provider": "deepseek",
+   "published_at": "2026-12-25T13:19:24Z",
+   "source_url": "https://api-docs.deepseek.com/updates",
+   "source": "deepseek-updates",
+   "class": "official",
+   "seen_at": "2026-12-25T13:19:24Z",
+   "date_only": true
+  },
+  {
    "id": "news:article:9a1d63a2ba",
    "type": "article",
    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -19382,5 +19395,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T13:05:05Z"
+ "updated_at": "2026-12-25T13:19:41Z"
 }
