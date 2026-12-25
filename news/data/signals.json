@@ -4035,6 +4035,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:2dd3d1cdb3",
+   "type": "discussion",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T15:34:21Z",
+   "source_url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-25T17:04:27Z",
+   "metrics": {
+    "points": 68,
+    "comments": 50,
+    "link": "https://news.ycombinator.com/item?id=51050528"
+   }
+  },
+  {
    "id": "news:sdk-release:e002841b65",
    "type": "sdk-release",
    "title": "b13711",
@@ -19393,5 +19410,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T16:49:42Z"
+ "updated_at": "2026-12-25T17:04:44Z"
 }
