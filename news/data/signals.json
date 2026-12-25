@@ -4029,6 +4029,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:436b72f8bc",
+   "type": "discussion",
+   "title": "第一次订阅 Claude，根本用不完",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T00:54:57Z",
+   "source_url": "https://www.v2ex.com/t/1267442",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-25T02:19:27Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:release-note:e31213cafe",
    "type": "release-note",
    "title": "Nexus Max and Ultra plans, and model choice on every plan",
@@ -4308,6 +4324,23 @@
     "points": 63,
     "comments": 32,
     "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+   }
+  },
+  {
+   "id": "news:discussion:1a6e3876bc",
+   "type": "discussion",
+   "title": "Tell HN: You can't use Claude to improve your SaaS security",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-23T20:23:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=51028412",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-25T02:19:25Z",
+   "metrics": {
+    "points": 60,
+    "comments": 12,
+    "link": "https://news.ycombinator.com/item?id=51028412"
    }
   },
   {
@@ -19241,5 +19274,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-25T02:04:37Z"
+ "updated_at": "2026-12-25T02:19:51Z"
 }
