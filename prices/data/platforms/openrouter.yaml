@@ -2960,12 +2960,14 @@ models:
         input: 0.3
         output: 1.8
         cache_write: 0.375
+        cache_read: 0.03
         when:
           input_tokens_lte: 256000
       - currency: USD
         input: 0.375
         output: 2.25
         cache_write: 0.46875
+        cache_read: 0.0375
         when:
           input_tokens_gt: 256000
     sources:
@@ -3025,12 +3027,14 @@ models:
         input: 0.1875
         output: 1.125
         cache_write: 0.234375
+        cache_read: 0.01875
         when:
           input_tokens_lte: 256000
       - currency: USD
         input: 0.75
         output: 3
         cache_write: 0.9375
+        cache_read: 0.075
         when:
           input_tokens_gt: 256000
     sources:
@@ -3052,12 +3056,14 @@ models:
         input: 0.325
         output: 1.95
         cache_write: 0.40625
+        cache_read: 0.0325
         when:
           input_tokens_lte: 256000
       - currency: USD
         input: 1.3
         output: 3.9
         cache_write: 1.625
+        cache_read: 0.13
         when:
           input_tokens_gt: 256000
     sources:
@@ -3070,7 +3076,7 @@ models:
     canonical: alibaba/qwen3.7-flash
     status: active
     context_window: 1000000
-    max_output: 65536
+    max_output: 131072
     modalities:
       input: [text, image, video]
       output: [text]
