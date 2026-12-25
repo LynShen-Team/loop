@@ -743,21 +743,13 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.66
-        output: 1.98
-        cache_read: 0.022
-        when:
-          time: UTC Sat-Sun all day; Mon-Fri 00:00-01:00; Mon-Fri 04:00-06:00; Mon-Fri 10:00-24:00
-      - currency: USD
         input: 1.32
         output: 3.96
         cache_read: 0.044
-        when:
-          time: UTC Mon-Fri 01:00-04:00; Mon-Fri 06:00-10:00
     sources:
       pricing: https://openrouter.ai/deepseek/deepseek-v4-pro-0813
     verified: 2026-12-25
-    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens). Time-of-day prices as published in the API (UTC windows).
+    notes: Prices from the OpenRouter models API (per-token, converted to per 1M tokens).
 
   - id: deepseek/deepseek-v4.1-flash
     name: DeepSeek V4.1 Flash
