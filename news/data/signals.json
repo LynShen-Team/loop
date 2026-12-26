@@ -4035,6 +4035,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:e6413660b5",
+   "type": "article",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+   "provider": null,
+   "published_at": "2026-12-26T05:10:47Z",
+   "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2026-12-26T05:34:35Z"
+  },
+  {
    "id": "news:discussion:9259d2f908",
    "type": "discussion",
    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
@@ -19506,5 +19518,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T05:19:43Z"
+ "updated_at": "2026-12-26T05:34:41Z"
 }
