@@ -4149,6 +4149,23 @@
    }
   },
   {
+   "id": "news:discussion:70ef72f12e",
+   "type": "discussion",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "summary": null,
+   "provider": "alibaba",
+   "published_at": "2026-12-26T21:18:28Z",
+   "source_url": "https://news.ycombinator.com/item?id=51066798",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-26T23:34:24Z",
+   "metrics": {
+    "points": 88,
+    "comments": 17,
+    "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+   }
+  },
+  {
    "id": "news:sdk-release:5dbff91a6e",
    "type": "sdk-release",
    "title": "b13722: models(granite): skip residual scale = 1.0f (#35790)",
@@ -19742,5 +19759,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T23:19:39Z"
+ "updated_at": "2026-12-26T23:34:38Z"
 }
