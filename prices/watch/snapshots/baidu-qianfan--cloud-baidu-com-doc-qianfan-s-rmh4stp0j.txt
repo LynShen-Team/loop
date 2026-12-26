@@ -1,4 +1,4 @@
-云服务器2核2G低至59元起
+完成企业实名得1999元福利津贴
 企业新客云服务器0元试用
 企业数字员工低至9.9元
 低至4.9元/千次调用
@@ -14,14 +14,19 @@ ERNIE-5.5-Flash预览版4.9元抢先体验
 企业首购SSL证书5折
 ERNIE-5.5-Flash-Preview
 ERNIE-Light-DT-1.0
-面向企业办公与知识库场景的结构化文档解析服务：支持 PDF、Word、Excel、图片等 18 种主流格式
-基于 PaddleOCR-VL 1.6 多模态大模型的企业级文档解析服务：端到端识别印刷/手写文本、复杂表格、公式、统计图表与印章等全要素
-Unlimited-OCR-2
-PP-StructureV3
-录制5秒音频，即可极速复刻音色
 DeepSeek-V4.1-Flash
 GLM-5.4
-Qwen3.5-397B-A17B
+ERNIE-Wizshot-ME-2.0
+ERNIE-Wizshot-R1
+生成 5–15 秒视听一体化视频内容
+Kling-4.5-Preview
+支持单次最长45秒视频直出
+MiniMax-H3-Max
+Unlimited-OCR-2
+Step-5
+支持文本、图片和视频输入，提供1M tokens上下文
+Kimi-K3
+录 5 秒音频即可复刻音色
 18 种格式解析，结构化输出文档关键信息
 10分钟快速部署OpenClaw
 500+节免费观看 持续更新
@@ -31,13 +36,15 @@ Qwen3.5-397B-A17B
 2026智能经济论坛
 Token Plan个人版邀新有礼，首购5折秒杀
 5G消息服务
-更新时间：2026-12-07
+更新时间：2026-12-14
 ERNIE-5.5-Flash-Preview ernie-5.5-flash-preview 1M 1M 1M RPM = 300
 TPM = 3000000
 ERNIE-Light-DT-1.0 ernie-light-dt-1.0 1M 1M 128k RPM = 60
 TPM = 1000000
 ERNIE 5.1 ernie-5.1 128k 119k [1，65536] RPM = 60
 TPM = 150000
+DeepSeek-V4.1 DeepSeek-V4.1-flash-1214 deepseek-v4.1-flash-1214 1M 1M [1,393216] RPM = 60
+TPM = 1000000
 DeepSeek-V4.1 DeepSeek-V4.1-flash-1017 deepseek-v4.1-flash-1017 1M 1M [1,393216] RPM = 60
 TPM = 1000000
 DeepSeek-V4.1 DeepSeek-V4.1-flash deepseek-v4.1-flash 1M 1M [1,393216] RPM = 60
@@ -51,9 +58,16 @@ TPM = 1000000
 InternVL3 InternVL3-38B internvl3-38b 32k 24k 8k
 默认2k RPM = 60
 TPM = 60000
+DeepSeek-V4.1 DeepSeek-V4.1-flash-1214 deepseek-v4.1-flash-1214 1M 1M [1,393216] RPM = 60
+TPM = 1000000
+DeepSeek-V4.1 DeepSeek-V4.1-flash-1017 deepseek-v4.1-flash-1017 1M 1M [1,393216] RPM = 60
+TPM = 1000000
+DeepSeek-V4.1 DeepSeek-V4.1-flash deepseek-v4.1-flash 1M 1M
 ERNIE-5.5-Flash-Preview ernie-5.5-flash-preview 1M 1M 1M RPM = 300
 TPM = 3000000
 ERNIE-Light-DT-1.0 ernie-light-dt-1.0 1M 1M 128k RPM = 60
+TPM = 1000000
+DeepSeek-V4.1 DeepSeek-V4.1-flash-1214 deepseek-v4.1-flash-1214 1M 1M [1,393216] RPM = 60
 TPM = 1000000
 DeepSeek-V4.1 DeepSeek-V4.1-flash-1017 deepseek-v4.1-flash-1017 1M 1M [1,393216] 32k RPM = 60
 TPM = 1000000
@@ -71,16 +85,12 @@ Qwen3.5 Qwen3.5-27B qwen3.5-27b 256k 252k [1，65536] 80k RPM = 60
 TPM = 250000
 Qwen3.5 Qwen3.5-35B-A3B qwen3.5-35b-a3b 256k 252k [1，65536] 80k RPM = 60
 TPM = 250000
-GLM-5.3-Flash GLM-5.3-Flash glm-5.3-flash 1M 1M [1，131072] RPM = 60
+GLM-5.4 GLM-5.4 glm-5.4 1M 1M 128k RPM = 60
 TPM = 1000000
-GLM-5.3 GLM-5.3 glm-5.3 1M 1M [1，131072] RPM = 60
+GLM-5.3-Flash GLM-5.3-Flash glm-5.3-flash 1M 1M 128k RPM = 60
 TPM = 1000000
-GLM-5.2 GLM-5.2 glm-5.2 1M 1M [1，131072] RPM = 60
+GLM-5.3 GLM-5.3 glm-5.3 1M 1M 128k RPM = 60
 TPM = 1000000
-GLM-5.1 GLM-5.1 glm-5.1 198k 198k [1，131072] RPM = 60
-TPM = 250000
-GLM-5 GLM-5（即将下线） glm-5 198k 198k [1，131072] RPM = 60
-TPM = 250000
 Kimi-K2.6 Kimi-K2.6（即将下线） kimi-k2.6 256k 256k [1，262144] RPM = 60
 TPM = 250000
 PaddleOCR-VL PaddleOCR-VL-0.9B paddleocr-vl-0.9b - - - RPM = 60
@@ -115,6 +125,7 @@ Qwen3-Reranker-8B Qwen3-Reranker-8B qwen3-reranker-8b 输入最大32k
 query：1条
 RPM = 1800
 TPM = 800000
+Hi，现在除了回答问题，还能替你查资源、算账单、改配置（关闭 2s）
 1
 2
 3

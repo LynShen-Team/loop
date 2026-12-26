@@ -53,6 +53,12 @@ Azure Baseten Models | Kimi K3 Opt DZ | Kimi K3 Opt DZ 1M Tokens | Consumption |
 Azure Baseten Models | Kimi K3 Opt Gl | Kimi K3 Opt Gl 1M Tokens | Consumption | eastus2 | USD 15 per 1M
 Azure Baseten Models | Kimi K3 cd Inp DZ | Kimi K3 cd Inp DZ 1M Tokens | Consumption | eastus2 | USD 0.33 per 1M
 Azure Baseten Models | Kimi K3 cd Inp Gl | Kimi K3 cd Inp Gl 1M Tokens | Consumption | eastus2 | USD 0.3 per 1M
+Azure Baseten Models | M8 Inp Dz | Kimi K3.1 Pro Inp glbl 1M Tokens | Consumption | eastus2 | USD 2 per 1M
+Azure Baseten Models | M8 Inp Rg | GLM 5.4 Inp glbl 1M Tokens | Consumption | eastus2 | USD 1.4 per 1M
+Azure Baseten Models | M8 Opt Dz | Kimi K3.1 Pro Opt glbl 1M Tokens | Consumption | eastus2 | USD 10 per 1M
+Azure Baseten Models | M8 Opt Rg | GLM 5.4 Opt glbl 1M Tokens | Consumption | eastus2 | USD 4.4 per 1M
+Azure Baseten Models | M8 cd Inp Dz | Kimi K3.1 Pro cd Inp glbl 1M Tokens | Consumption | eastus2 | USD 0.2 per 1M
+Azure Baseten Models | M8 cd Inp Rg | GLM 5.4 cd Inp glbl 1M Tokens | Consumption | eastus2 | USD 0.14 per 1M
 Azure Baseten Models | Provisioned Managed Data Zone | Provisioned Managed Data Zone Unit | Consumption | eastus2 | USD 1.1 per 1/Hour
 Azure Baseten Models | Provisioned Managed Global | Provisioned Managed Global Unit | Consumption | eastus2 | USD 1 per 1/Hour
 Azure Baseten Models | Provisioned Managed Regional | Provisioned Managed Regional Unit | Consumption | eastus2 | USD 2 per 1/Hour
@@ -127,6 +133,9 @@ Azure Deepseek Models | V4.1 Flash1017 cached Glbl | V4.1 Flash1017 cached Glbl 
 Azure Deepseek Models | V4.1Flash 1017 Inp DZ | V4.1Flash 1017 Inp DZ 1M Tokens | Consumption | eastus2 | USD 0.33 per 1M
 Azure Deepseek Models | V4.1Flash 1017 Opt DZ | V4.1Flash 1017 Opt DZ 1M Tokens | Consumption | eastus2 | USD 1.32 per 1M
 Azure Deepseek Models | V4.1Flash 1017 cached DZ | V4.1Flash 1017 cached DZ 1M Tokens | Consumption | eastus2 | USD 0.0066 per 1M
+Azure Fal | Fal 1M Tok 21 | Fal MM H3 Max Ref to Vd 480p 1M Tokens | Consumption | eastus2 | USD 0.05 per 1M
+Azure Fal | Fal 1M Tok 22 | Fal MM H3 Max Ref to Vd 768p 1M Tokens | Consumption | eastus2 | USD 0.08 per 1M
+Azure Fal | Fal 1M Tok 23 | Fal MM H3 Max Ref to Vd 1080p 1M Tokens | Consumption | eastus2 | USD 0.16 per 1M
 Azure Fal | Fal Kling V3 Pro Img to Vd Aud + VC | Fal Kling V3 Pro Img to Vd Aud + VC Video | Consumption | eastus2 | USD 0.2156 per 1 Second
 Azure Fal | Fal Kling V3 Pro Img to Vd Aud Off | Fal Kling V3 Pro Img to Vd Aud Off Video | Consumption | eastus2 | USD 0.1232 per 1 Second
 Azure Fal | Fal Kling V3 Pro Img to Vd Aud On | Fal Kling V3 Pro Img to Vd Aud On Video | Consumption | eastus2 | USD 0.1848 per 1 Second
@@ -229,6 +238,24 @@ Azure Fireworks Models | FW NVIDIA Nemotron 3.5 LN Opt DZ | FW NVIDIA Nemotron 3
 Azure Fireworks Models | FW NVIDIA Nemotron 3U Cd Inp DZ | FW NVIDIA Nemotron 3U Cd Inp DZ Tokens | Consumption | eastus2 | USD 0.00013 per 1K
 Azure Fireworks Models | FW NVIDIA Nemotron 3U Inp DZ | FW NVIDIA Nemotron 3U Inp DZ Tokens | Consumption | eastus2 | USD 0.00066 per 1K
 Azure Fireworks Models | FW NVIDIA Nemotron 3U Opt DZ | FW NVIDIA Nemotron 3U Opt DZ Tokens | Consumption | eastus2 | USD 0.00264 per 1K
+Azure Fireworks Models | Fireworks Model al | FW Kimi K3.1 Pro Inp - USA DZ 1M Tokens | Consumption | eastus2 | USD 2.5 per 1M
+Azure Fireworks Models | Fireworks Model am | FW Kimi K3.1 Pro Cd inp - USA DZ 1M Tokens | Consumption | eastus2 | USD 0.25 per 1M
+Azure Fireworks Models | Fireworks Model an | FW Kimi K3.1 Pro Opt - USA DZ 1M Tokens | Consumption | eastus2 | USD 12.5 per 1M
+Azure Fireworks Models | Fireworks Model ar | FW Qwen4 Max Inp - Global 1M Tokens | Consumption | eastus2 | USD 1.5 per 1M
+Azure Fireworks Models | Fireworks Model as | FW Qwen4 Max Cd Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.075 per 1M
+Azure Fireworks Models | Fireworks Model at | FW Qwen4 Max Opt - Global 1M Tokens | Consumption | eastus2 | USD 4.5 per 1M
+Azure Fireworks Models | Fireworks Model au | FW HY4 Flash Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.07 per 1M
+Azure Fireworks Models | Fireworks Model av | FW HY4 Flash Cd Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.003 per 1M
+Azure Fireworks Models | Fireworks Model aw | FW HY4 Flash Opt - Global 1M Tokens | Consumption | eastus2 | USD 0.281 per 1M
+Azure Fireworks Models | Fireworks Model ax | FW Inkling 2 Small Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.3 per 1M
+Azure Fireworks Models | Fireworks Model ay | FW Inkling 2 Small Cd Inp- Global 1M Tokens | Consumption | eastus2 | USD 0.03 per 1M
+Azure Fireworks Models | Fireworks Model az | FW Inkling 2 Small Opt - Global 1M Tokens | Consumption | eastus2 | USD 1 per 1M
+Azure Fireworks Models | Fireworks Model b | FW Nemotron 3.5 Super VL Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.2 per 1M
+Azure Fireworks Models | Fireworks Model ba | FW Nemotron 3.5 Super VL Cd Inp - Global 1M Tokens | Consumption | eastus2 | USD 0.04 per 1M
+Azure Fireworks Models | Fireworks Model bb | FW Nemotron 3.5 Super VL Opt - Global 1M Tokens | Consumption | eastus2 | USD 0.5 per 1M
+Azure Fireworks Models | Fireworks Model bc | FW GLM 5.4 Inp - Global 1M Tokens | Consumption | eastus2 | USD 1.4 per 1M
+Azure Fireworks Models | Fireworks Model bd | FW GLM 5.4 Cd Inp- Global 1M Tokens | Consumption | eastus2 | USD 0.18 per 1M
+Azure Fireworks Models | Fireworks Model be | FW GLM 5.4 Opt - Global 1M Tokens | Consumption | eastus2 | USD 4.4 per 1M
 Azure Fireworks Models | GLM 5.3 Flash Cd Inp - US DZ | GLM 5.3 Flash Cd Inp - US DZ 1M Tokens | Consumption | eastus2 | USD 0.045 per 1M
 Azure Fireworks Models | GLM 5.3 Flash Inp - US DZ | GLM 5.3 Flash Inp - US DZ 1M Tokens | Consumption | eastus2 | USD 0.225 per 1M
 Azure Fireworks Models | GLM 5.3 Flash Opt - US DZ | GLM 5.3 Flash Opt - US DZ 1M Tokens | Consumption | eastus2 | USD 0.75 per 1M
@@ -880,6 +907,16 @@ Azure OpenAI GPT5 | gpt-5-codex-inp-dzone | gpt-5-codex-inp-dzone Tokens | Consu
 Azure OpenAI GPT5 | gpt-5-codex-inp-glbl | gpt-5-codex-inp-glbl Tokens | Consumption | eastus2 | USD 0.00125 per 1K
 Azure OpenAI GPT5 | gpt-5-codex-out-dzone | gpt-5-codex-out-dzone Tokens | Consumption | eastus2 | USD 0.011 per 1K
 Azure OpenAI GPT5 | gpt-5-codex-out-glbl | gpt-5-codex-out-glbl Tokens | Consumption | eastus2 | USD 0.01 per 1K
+Azure OpenAI GPT6 Extn | 63astra LoCo Cd Inp Fl Gl | 63astra LoCo Cd Inp Fl Gl 1M Tokens | Consumption | eastus2 | USD 0.4 per 1M
+Azure OpenAI GPT6 Extn | 63astra LoCo Cd Wr Fl Gl | 63astra LoCo Cd Wr Fl Gl 1M Tokens | Consumption | eastus2 | USD 10 per 1M
+Azure OpenAI GPT6 Extn | 63astra LoCo CdWr12 Fl Gl | 63astra LoCo CdWr12 Fl Gl 1M Tokens | Consumption | eastus2 | USD 20 per 1M
+Azure OpenAI GPT6 Extn | 63astra LoCo Inp Fl Gl | 63astra LoCo Inp Fl Gl 1M Tokens | Consumption | eastus2 | USD 8 per 1M
+Azure OpenAI GPT6 Extn | 63astra LoCo Opt Fl Gl | 63astra LoCo Opt Fl Gl 1M Tokens | Consumption | eastus2 | USD 30 per 1M
+Azure OpenAI GPT6 Extn | 63astra ShCo Cd Inp Fl Gl | 63astra ShCo Cd Inp Fl Gl 1M Tokens | Consumption | eastus2 | USD 0.2 per 1M
+Azure OpenAI GPT6 Extn | 63astra ShCo Cd Wr Fl Gl | 63astra ShCo Cd Wr Fl Gl 1M Tokens | Consumption | eastus2 | USD 5 per 1M
+Azure OpenAI GPT6 Extn | 63astra ShCo CdWr12 Fl Gl | 63astra ShCo CdWr12 Fl Gl 1M Tokens | Consumption | eastus2 | USD 10 per 1M
+Azure OpenAI GPT6 Extn | 63astra ShCo Inp Fl Gl | 63astra ShCo Inp Fl Gl 1M Tokens | Consumption | eastus2 | USD 4 per 1M
+Azure OpenAI GPT6 Extn | 63astra ShCo Opt Fl Gl | 63astra ShCo Opt Fl Gl 1M Tokens | Consumption | eastus2 | USD 20 per 1M
 Azure OpenAI GPT6 | 6-astra LongCo Cd Inp Flex Gl | 6-astra LongCo Cd Inp Flex Gl 1M Tokens | Consumption | eastus2 | USD 1 per 1M
 Azure OpenAI GPT6 | 6-astra LongCo Cd Inp Std DZ | 6-astra LongCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 2.2 per 1M
 Azure OpenAI GPT6 | 6-astra LongCo Cd Inp Std Gl | 6-astra LongCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 2 per 1M
@@ -904,6 +941,10 @@ Azure OpenAI GPT6 | 6-astra ShortCo Inp Std Gl | 6-astra ShortCo Inp Std Gl 1M T
 Azure OpenAI GPT6 | 6-astra ShortCo Opt Flex Gl | 6-astra ShortCo Opt Flex Gl 1M Tokens | Consumption | eastus2 | USD 25 per 1M
 Azure OpenAI GPT6 | 6-astra ShortCo Opt Std DZ | 6-astra ShortCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 55 per 1M
 Azure OpenAI GPT6 | 6-astra ShortCo Opt Std Gl | 6-astra ShortCo Opt Std Gl 1M Tokens | Consumption | eastus2 | USD 50 per 1M
+Azure OpenAI GPT6 | 6-astraMI LoCo Cd Inp Flex DZ | 6.3 astra LoCo Cd Wr 12hr Std Gl 1M Tokens | Consumption | eastus2 | USD 40 per 1M
+Azure OpenAI GPT6 | 6-astraMI LoCo Cd Wr Flex DZ | 6-astraMI LoCo Cd Wr Flex DZ 1M Tokens | Consumption | eastus2 | USD 44 per 1M
+Azure OpenAI GPT6 | 6-astraMI ShCo Cd Inp Flex DZ | 6.3 astra ShCo Cd Wr 12hr Std Gl 1M Tokens | Consumption | eastus2 | USD 20 per 1M
+Azure OpenAI GPT6 | 6-astraMI ShCo Cd Wr Flex DZ | 6.3 astra ShCo Cd Wr 12hr Std DZ 1M Tokens | Consumption | eastus2 | USD 22 per 1M
 Azure OpenAI GPT6 | 6-luna LongCo Cd Inp Flex Gl | 6-luna LongCo Cd Inp Flex Gl 1M Tokens | Consumption | eastus2 | USD 0.01 per 1M
 Azure OpenAI GPT6 | 6-luna LongCo Cd Inp Std DZ | 6-luna LongCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 0.022 per 1M
 Azure OpenAI GPT6 | 6-luna LongCo Cd Inp Std Gl | 6-luna LongCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 0.02 per 1M
@@ -1052,20 +1093,36 @@ Azure OpenAI GPT6 | 6.2-sol ShCo Inp Std Gl | 6.2-sol ShCo Inp Std Gl 1M Tokens 
 Azure OpenAI GPT6 | 6.2-sol ShCo Opt Flex Gl | 6.2-sol ShCo Opt Flex Gl 1M Tokens | Consumption | eastus2 | USD 5 per 1M
 Azure OpenAI GPT6 | 6.2-sol ShCo Opt Std DZ | 6.2-sol ShCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 11 per 1M
 Azure OpenAI GPT6 | 6.2-sol ShCo Opt Std Gl | 6.2-sol ShCo Opt Std Gl 1M Tokens | Consumption | eastus2 | USD 10 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Cd Inp Flex DZ | 6.3 astra LongCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 0.88 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Cd Inp Flex Gl | 6.3 astra LongCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 0.8 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Cd Inp Std DZ | 61 terra LongCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 0.11 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Cd Inp Std Gl | 61 terra LongCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 0.1 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Cd Wr Flex DZ | 6.3 astra LongCo Cd Wr Std DZ 1M Tokens | Consumption | eastus2 | USD 22 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Cd Wr Flex Gl | 6.3 astra LongCo Cd Wr Std Gl 1M Tokens | Consumption | eastus2 | USD 20 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Cd Wr Std DZ | 61 terra LongCo Cd Wr Std DZ 1M Tokens | Consumption | eastus2 | USD 2.75 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Cd Wr Std Gl | 61 terra LongCo Cd Wr Std Gl 1M Tokens | Consumption | eastus2 | USD 2.5 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Inp Flex DZ | 6.3 astra LongCo Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 17.6 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Inp Flex Gl | 6.3 astra LongCo Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 16 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Inp Std DZ | 61 terra LongCo Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 2.2 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Inp Std Gl | 61 terra LongCo Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 2 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Opt Flex DZ | 6.3 astra LongCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 66 per 1M
+Azure OpenAI GPT6 | 61 terra LongCo Opt Flex Gl | 6.3 astra LongCo Opt Std Gl 1M Tokens | Consumption | eastus2 | USD 60 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Opt Std DZ | 61 terra LongCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 8.25 per 1M
 Azure OpenAI GPT6 | 61 terra LongCo Opt std Gl | 61 terra LongCo Opt std Gl 1M Tokens | Consumption | eastus2 | USD 7.5 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Cd Inp Flex DZ | 6.3 astra ShortCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 0.44 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Cd Inp Flex Gl | 6.3 astra ShortCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 0.4 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Cd Inp Std DZ | 61 terra ShortCo Cd Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 0.055 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Cd Inp Std Gl | 61 terra ShortCo Cd Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 0.05 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Cd Wr Flex DZ | 6.3 astra ShortCo Cd Wr Std DZ 1M Tokens | Consumption | eastus2 | USD 11 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Cd Wr Flex Gl | 6.3 astra ShortCo Cd Wr Std Gl 1M Tokens | Consumption | eastus2 | USD 10 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Cd Wr Std DZ | 61 terra ShortCo Cd Wr Std DZ 1M Tokens | Consumption | eastus2 | USD 1.375 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Cd Wr Std Gl | 61 terra ShortCo Cd Wr Std Gl 1M Tokens | Consumption | eastus2 | USD 1.25 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Inp Flex DZ | 6.3 astra ShortCo Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 8.8 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Inp Flex Gl | 6.3 astra ShortCo Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 8 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Inp Std DZ | 61 terra ShortCo Inp Std DZ 1M Tokens | Consumption | eastus2 | USD 1.1 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Inp Std Gl | 61 terra ShortCo Inp Std Gl 1M Tokens | Consumption | eastus2 | USD 1 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Opt Flex DZ | 6.3 astra ShortCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 44 per 1M
+Azure OpenAI GPT6 | 61 terra ShortCo Opt Flex Gl | 6.3 astra ShortCo Opt Std Gl 1M Tokens | Consumption | eastus2 | USD 40 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Opt Std DZ | 61 terra ShortCo Opt Std DZ 1M Tokens | Consumption | eastus2 | USD 5.5 per 1M
 Azure OpenAI GPT6 | 61 terra ShortCo Opt std Gl | 61 terra ShortCo Opt std Gl 1M Tokens | Consumption | eastus2 | USD 5 per 1M
 Azure OpenAI GPT6 | 61sol LoCo Cd Wr 12hr Dz | 61sol LoCo Cd Wr 12hr Dz 1M Tokens | Consumption | eastus2 | USD 11 per 1M
@@ -1308,15 +1365,28 @@ Azure OpenAI Media | gpt rt txt mn cd in gl 1215 | gpt rt txt mn cd in gl 1215 1
 Azure OpenAI Media | gpt rt txt mn in DZ 1215 | gpt rt txt mn in DZ 1215 1M Tokens | Consumption | eastus2 | USD 0.66 per 1M
 Azure OpenAI Media | gpt rt txt mn in gl 1215 | gpt rt txt mn in gl 1215 1M Tokens | Consumption | eastus2 | USD 0.6 per 1M
 Azure OpenAI Media | gpt rt txt mn out DZ 1215 | gpt rt txt mn out DZ 1215 1M Tokens | Consumption | eastus2 | USD 2.64 per 1M
+Azure OpenAI Media | gpt-live-1.1 Dz | gpt-live-1.1 Dz Unit | Consumption | eastus2 | USD 3.3 per 1 Hour
+Azure OpenAI Media | gpt-live-1.1 Gl | gpt-live-1.1 Gl Unit | Consumption | eastus2 | USD 3 per 1 Hour
+Azure OpenAI Media | gpt-live-11 standby Gl | gpt-live-11 standby Gl Unit | Consumption | eastus2 | USD 1.2 per 1 Hour
+Azure OpenAI Media | gpt-live-12 Gl | gpt-live-12 Gl Unit | Consumption | eastus2 | USD 3 per 1 Hour
+Azure OpenAI Media | gpt-live-12 standby Gl | gpt-live-12 standby Gl Unit | Consumption | eastus2 | USD 1.2 per 1 Hour
 Azure OpenAI Media | gpt-live-transcribe Dz | gpt-live-transcribe Dz Unit | Consumption | eastus2 | USD 1.122 per 1 Hour
 Azure OpenAI Media | gpt-live-transcribe Gl | gpt-live-transcribe Gl Unit | Consumption | eastus2 | USD 1.02 per 1 Hour
+Azure OpenAI Media | gpt-realtime-2 Audio cd inp DZ | gpt-realtime-2 Audio cd inp DZ 1M Tokens | Consumption | eastus2 | USD 0.44 per 1M
 Azure OpenAI Media | gpt-realtime-2 Audio cd inp Gl | gpt-realtime-2 Audio cd inp Gl 1M Tokens | Consumption | eastus2 | USD 0.4 per 1M
+Azure OpenAI Media | gpt-realtime-2 Audio inp DZ | gpt-realtime-2 Audio inp DZ 1M Tokens | Consumption | eastus2 | USD 35.2 per 1M
 Azure OpenAI Media | gpt-realtime-2 Audio inp Gl | gpt-realtime-2 Audio inp Gl 1M Tokens | Consumption | eastus2 | USD 32 per 1M
+Azure OpenAI Media | gpt-realtime-2 Audio opt DZ | gpt-realtime-2 Audio opt DZ 1M Tokens | Consumption | eastus2 | USD 70.4 per 1M
 Azure OpenAI Media | gpt-realtime-2 Audio opt Gl | gpt-realtime-2 Audio opt Gl 1M Tokens | Consumption | eastus2 | USD 64 per 1M
+Azure OpenAI Media | gpt-realtime-2 Image cd inp DZ | gpt-realtime-2 Image cd inp DZ 1M Tokens | Consumption | eastus2 | USD 0.55 per 1M
 Azure OpenAI Media | gpt-realtime-2 Image cd inp Gl | gpt-realtime-2 Image cd inp Gl 1M Tokens | Consumption | eastus2 | USD 0.5 per 1M
+Azure OpenAI Media | gpt-realtime-2 Image inp DZ | gpt-realtime-2 Image inp DZ 1M Tokens | Consumption | eastus2 | USD 5.5 per 1M
 Azure OpenAI Media | gpt-realtime-2 Image inp Gl | gpt-realtime-2 Image inp Gl 1M Tokens | Consumption | eastus2 | USD 5 per 1M
+Azure OpenAI Media | gpt-realtime-2 Text cd inp DZ | gpt-realtime-2 Text cd inp DZ 1M Tokens | Consumption | eastus2 | USD 0.44 per 1M
 Azure OpenAI Media | gpt-realtime-2 Text cd inp Gl | gpt-realtime-2 Text cd inp Gl 1M Tokens | Consumption | eastus2 | USD 0.4 per 1M
+Azure OpenAI Media | gpt-realtime-2 Text inp DZ | gpt-realtime-2 Text inp DZ 1M Tokens | Consumption | eastus2 | USD 4.4 per 1M
 Azure OpenAI Media | gpt-realtime-2 Text inp Gl | gpt-realtime-2 Text inp Gl 1M Tokens | Consumption | eastus2 | USD 4 per 1M
+Azure OpenAI Media | gpt-realtime-2 Text opt DZ | gpt-realtime-2 Text opt DZ 1M Tokens | Consumption | eastus2 | USD 26.4 per 1M
 Azure OpenAI Media | gpt-realtime-2 Text opt Gl | gpt-realtime-2 Text opt Gl 1M Tokens | Consumption | eastus2 | USD 24 per 1M
 Azure OpenAI Media | gpt-realtime-2.1 Audio cd inp DZ | gpt-realtime-2.1 Audio cd inp DZ 1M Tokens | Consumption | eastus2 | USD 0.44 per 1M
 Azure OpenAI Media | gpt-realtime-2.1 Audio cd inp Gl | gpt-realtime-2.1 Audio cd inp Gl 1M Tokens | Consumption | eastus2 | USD 0.4 per 1M
@@ -1350,6 +1420,7 @@ Azure OpenAI Media | gpt-realtime-2.1-mini Text inp DZ | gpt-realtime-2.1-mini T
 Azure OpenAI Media | gpt-realtime-2.1-mini Text inp Gl | gpt-realtime-2.1-mini Text inp Gl 1M Tokens | Consumption | eastus2 | USD 0.6 per 1M
 Azure OpenAI Media | gpt-realtime-2.1-mini Text opt DZ | gpt-realtime-2.1-mini Text opt DZ 1M Tokens | Consumption | eastus2 | USD 2.64 per 1M
 Azure OpenAI Media | gpt-realtime-2.1-mini Text opt Gl | gpt-realtime-2.1-mini Text opt Gl 1M Tokens | Consumption | eastus2 | USD 2.4 per 1M
+Azure OpenAI Media | gpt-realtime-translate Opt DZ | gpt-realtime-translate Opt DZ Unit | Consumption | eastus2 | USD 2.244 per 1 Hour
 Azure OpenAI Media | gpt-realtime-translate Opt Gl | gpt-realtime-translate Opt Gl Unit | Consumption | eastus2 | USD 2.04 per 1 Hour
 Azure OpenAI Media | gpt-realtime-whisper Opt Gl | gpt-realtime-whisper Opt Gl Unit | Consumption | eastus2 | USD 1.02 per 1 Hour
 Azure OpenAI Media | gpt-transcribe Dz | gpt-transcribe Dz Unit | Consumption | eastus2 | USD 0.297 per 1 Hour
@@ -2203,8 +2274,10 @@ Managed Compute | Mngd H100_80GB Dz | Mngd H100_80GB Dz | Consumption | eastus2 
 Managed Compute | Mngd H100_80GB Gl | Mngd H100_80GB Gl | Consumption | eastus2 | USD 7.91 per 1 Hour
 Managed Compute | Mngd H200_141GB Dz | Mngd H200_141GB Dz | Consumption | eastus2 | USD 10.01 per 1 Hour
 Managed Compute | Mngd H200_141GB Gl | Mngd H200_141GB Gl | Consumption | eastus2 | USD 9.1 per 1 Hour
-Managed Compute | Mngd Hosting 1 | Mngd Hosting Gl | Consumption | eastus2 | USD 35.15 per 1 Hour
-Managed Compute | Mngd Hosting 2 | Mangd Hosting DZ | Consumption | eastus2 | USD 38.665 per 1 Hour
+Managed Compute | Mngd Hosting 1 | Mngd Hosting 3 Gl | Consumption | eastus2 | USD 35.15 per 1 Hour
+Managed Compute | Mngd Hosting 2 | Mangd Hosting 3 USDZ | Consumption | eastus2 | USD 38.665 per 1 Hour
+Managed Compute | Mngd Hosting 3 | Mngd Hosting 2 Gl | Consumption | eastus2 | USD 27.04 per 1 Hour
+Managed Compute | Mngd Hosting 4 | Mngd Hosting 2 USDZ | Consumption | eastus2 | USD 29.744 per 1 Hour
 Managed Compute | Mngd MI300_192GB Dz | Mngd MI300_192GB Dz | Consumption | eastus2 | USD 8.701 per 1 Hour
 Managed Compute | Mngd MI300_192GB Gl | Mngd MI300_192GB Gl | Consumption | eastus2 | USD 7.91 per 1 Hour
 Microsoft Decision Models | Decision 1.1 DZ | Decision 1.1 DZ 1M Tokens | Consumption | eastus2 | USD 0.046 per 1M

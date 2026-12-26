@@ -1,9 +1,10 @@
-DeepInfra raises $107M Series B to scale the inference cloud — read the announcement
 Model Context $ per 1M input tokens $ per 1M output tokens
-DeepSeek-V4.1-Flash-101751% off
-1024k $0.20 / $0.006 cached$0.098 / $0.0029 cached $0.60$0.294
-DeepSeek-V4.1-Flash30% off
-1024k $0.20 / $0.006 cached$0.14 / $0.0042 cached $0.60$0.42
+DeepSeek-V4.1-Flash-1214
+1024k $0.098 / $0.0029 cached $0.294
+DeepSeek-V4.1-Flash-1017
+1024k $0.098 / $0.0029 cached $0.294
+DeepSeek-V4.1-Flash
+1024k $0.14 / $0.0042 cached $0.42
 DeepSeek-V4-Pro-0813
 1024k $1.30 / $0.10 cached $2.60
 DeepSeek-V4-Flash-0731
@@ -12,8 +13,8 @@ DeepSeek-V4-Pro
 1024k $1.30 / $0.10 cached $2.60
 DeepSeek-V4-Flash
 1024k $0.09 / $0.018 cached $0.18
-DeepSeek-V4-Flash-Vision-Exp51% off
-1024k $0.44 / $0.014 cached$0.2156 / $0.0069 cached $1.32$0.6468
+DeepSeek-V4-Flash-Vision-Exp
+1024k $0.2156 / $0.0069 cached $0.6468
 DeepSeek-V3.2
 160k $0.26 / $0.13 cached $0.38
 DeepSeek-V3.1
@@ -23,10 +24,12 @@ DeepSeek-V3
 DeepSeek-R1-0528
 160k $0.50 / $0.35 cached $2.15
 Model Context $ per 1M input tokens $ per 1M output tokens
-DeepSeek-V4.1-Flash-101751% off
-1024k $0.20 / $0.006 cached$0.098 / $0.0029 cached $0.60$0.294
-DeepSeek-V4.1-Flash30% off
-1024k $0.20 / $0.006 cached$0.14 / $0.0042 cached $0.60$0.42
+DeepSeek-V4.1-Flash-1214
+1024k $0.098 / $0.0029 cached $0.294
+DeepSeek-V4.1-Flash-1017
+1024k $0.098 / $0.0029 cached $0.294
+DeepSeek-V4.1-Flash
+1024k $0.14 / $0.0042 cached $0.42
 DeepSeek-V4-Pro-0813
 1024k $1.30 / $0.10 cached $2.60
 DeepSeek-V4-Flash-0731
@@ -35,8 +38,8 @@ DeepSeek-V4-Pro
 1024k $1.30 / $0.10 cached $2.60
 DeepSeek-V4-Flash
 1024k $0.09 / $0.018 cached $0.18
-DeepSeek-V4-Flash-Vision-Exp51% off
-1024k $0.44 / $0.014 cached$0.2156 / $0.0069 cached $1.32$0.6468
+DeepSeek-V4-Flash-Vision-Exp
+1024k $0.2156 / $0.0069 cached $0.6468
 DeepSeek-V3.2
 160k $0.26 / $0.13 cached $0.38
 DeepSeek-V3.1
@@ -60,34 +63,40 @@ Kimi-K3
 Kimi-K2.6
 256k $0.75 / $0.15 cached $3.50
 Model Context $ per 1M input tokens $ per 1M output tokens
-GLM-5.338% off
-1024k $0.90 / $0.20 cached$0.5625 / $0.125 cached $4.00$2.50
+GLM-5.3
+1024k $0.5625 / $0.125 cached $2.50
+GLM-5.4
+976k $1.19 / $0.221 cached $3.74
 GLM-5.3-Flash
 1024k $0.15 / $0.03 cached $0.50
-GLM-5.225% off
-1024k $0.75 / $0.14 cached$0.5625 / $0.105 cached $2.40$1.80
+GLM-5.2
+1024k $0.5625 / $0.105 cached $1.80
 GLM-4.7
 198k $0.40 / $0.08 cached $1.75
 GLM-4.6
 198k $0.50 / $0.10 cached $2.00
 Model Context $ per 1M input tokens $ per 1M output tokens
-GLM-5.338% off
-1024k $0.90 / $0.20 cached$0.5625 / $0.125 cached $4.00$2.50
+GLM-5.3
+1024k $0.5625 / $0.125 cached $2.50
+GLM-5.4
+976k $1.19 / $0.221 cached $3.74
 GLM-5.3-Flash
 1024k $0.15 / $0.03 cached $0.50
-GLM-5.225% off
-1024k $0.75 / $0.14 cached$0.5625 / $0.105 cached $2.40$1.80
+GLM-5.2
+1024k $0.5625 / $0.105 cached $1.80
 GLM-4.7
 198k $0.40 / $0.08 cached $1.75
 GLM-4.6
 198k $0.50 / $0.10 cached $2.00
 Model Context $ per 1M input tokens $ per 1M output tokens
+Qwen4-35B-A3B
+1024k $0.06 / $0.003 cached $0.36
 Qwen4-Max
 976k $1.413 / $0.071 cached $4.24
 Qwen3.8-Flash
 976k $0.113 / $0.0141 cached $0.382
-Qwen3.8-27B25% off
-256k $0.20 / $0.05 cached$0.15 / $0.0375 cached $2.50$1.875
+Qwen3.8-27B
+256k $0.15 / $0.0375 cached $1.875
 Qwen3.6-27B
 256k $0.32 $3.20
 Qwen3.6-35B-A3B
@@ -123,12 +132,14 @@ Qwen3-14B
 Qwen2.5-72B-Instruct
 32k $0.36 $0.40
 Model Context $ per 1M input tokens $ per 1M output tokens
+Qwen4-35B-A3B
+1024k $0.06 / $0.003 cached $0.36
 Qwen4-Max
 976k $1.413 / $0.071 cached $4.24
 Qwen3.8-Flash
 976k $0.113 / $0.0141 cached $0.382
-Qwen3.8-27B25% off
-256k $0.20 / $0.05 cached$0.15 / $0.0375 cached $2.50$1.875
+Qwen3.8-27B
+256k $0.15 / $0.0375 cached $1.875
 Qwen3.6-27B
 256k $0.32 $3.20
 Qwen3.6-35B-A3B
@@ -244,6 +255,8 @@ gemma-3-12b-it
 gemma-3-4b-it
 128k $0.05 $0.10
 Model Context $ per 1M input tokens $ per 1M output tokens
+NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+128k $0.042 $0.00
 NVIDIA-Nemotron-3.5-Lightning
 256k $0.06 / $0.03 cached $0.16
 NVIDIA-Nemotron-3.5-Super-VL
@@ -253,6 +266,8 @@ NVIDIA-Nemotron-3-Ultra-550B-A55B
 NVIDIA-Nemotron-3-Super-120B-A12B
 256k $0.075 $0.40
 Model Context $ per 1M input tokens $ per 1M output tokens
+NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+128k $0.042 $0.00
 NVIDIA-Nemotron-3.5-Lightning
 256k $0.06 / $0.03 cached $0.16
 NVIDIA-Nemotron-3.5-Super-VL
@@ -347,36 +362,20 @@ gemma-3-27b-it
 128k $0.08 $0.16
 gemma-3-12b-it
 128k $0.05 $0.15
-FLUX-2-dev
-$0.01 x (w / 1024) x (h / 1024) x (iters / 28)
 FLUX-2-klein-9b
 $0.015 x (w / 1024) x (h / 1024)
-FLUX-2-klein-4b
-$0.014 x (w / 1024) x (h / 1024)
 FLUX-2-max
 $0.07
 FLUX-2-pro
 $0.015
-FLUX-1-dev
-$0.009 x (w / 1024) x (h / 1024) x (iters / 25)
-FLUX-1-schnell
-$0.0005 x (w / 1024) x (h / 1024) x iters
 FLUX-1.1-pro
 $0.04
-FLUX-2-dev
-$0.01 x (w / 1024) x (h / 1024) x (iters / 28)
 FLUX-2-klein-9b
 $0.015 x (w / 1024) x (h / 1024)
-FLUX-2-klein-4b
-$0.014 x (w / 1024) x (h / 1024)
 FLUX-2-max
 $0.07
 FLUX-2-pro
 $0.015
-FLUX-1-dev
-$0.009 x (w / 1024) x (h / 1024) x (iters / 25)
-FLUX-1-schnell
-$0.0005 x (w / 1024) x (h / 1024) x iters
 FLUX-1.1-pro
 $0.04
 Standard Default for production traffic. For the fastest responses at peak demand, use Priority 1x base price
@@ -415,6 +414,6 @@ Nemotron-3-Embed-1B-NVFP4 32k $0.01
 llama-nemotron-embed-vl-1b-v2 10k $0.01
 Our serverless models run on NVIDIA A100, H100, H200, B200 and B300 GPUs, optimized for inference performance and low latency.
 Our system will automatically scale the model to more hardware based on your needs. Each account starts at 200 concurrent requests per public model, and you can request a higher limit in your dashboard. Dedicated deployments are limited only by their GPUs.
-Monthly invoicing, zero data retention on DeepInfra-hosted models, SOC 2 and ISO 27001 certification, HIPAA compliance with a BAA on annual contracts, and a 99.982% uptime SLA on DeepCluster (dedicated GPU clusters). Contact sales
-inclusionAI/Ling-3.2-flashinclusionAI/Ming-Image-0.2-DesignLightricks/LTX-Shot-EditLightricks/LTX-CompositingByteDance/Seedream-5.5
-zai-org/GLM-5.3-Flashgoogle/gemma-4-31B-itgoogle/gemma-4-26B-A4B-itQwen/Qwen3-TTSnvidia/NVIDIA-Nemotron-3-Super-120B-A12B
+Monthly invoicing, zero data retention on DeepInfra-hosted models, SOC 2 and ISO 27001 certification, HIPAA compliance with a BAA on annual contracts, and DeepCluster (dedicated GPU clusters), hosted in Tier 3 facilities that have a 99.982% uptime SLA. Contact sales
+inclusionAI/Ling-3.3-flashtencent/Hy4.1-flashzai-org/GLM-5.4meta-models/Muse-Glimmer-1.5-30BPrunaAI/p-image-2
+tencent/Hy4nvidia/NVIDIA-Nemotron-3-Super-120B-A12Bzai-org/GLM-5.4deepseek-ai/DeepSeek-V4.1-Flash-1214deepseek-ai/DeepSeek-V4.1-Flash-1017

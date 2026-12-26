@@ -1,17 +1,12 @@
-最近更新时间：2026-12-04 21:02:00
+最近更新时间：2026-12-24 21:08:00
 3D 生成
-Hy4 flash
+Hy4.1 flash
 hy4-flash
 1M
 960k
 64k
 Hy4
 hy4
-1M
-960k
-64k
-Hy4 preview（2026-12-07下线）
-hy4-preview
 1M
 960k
 64k
@@ -41,13 +36,11 @@ hy-mt2-lite
 32k
 28k
 4k
-DeepSeek-V4.1-Flash-1017 原厂直供
+DeepSeek V4.1 Flash 经济版
+deepseek-v4.1-flash-economy
 1M
 384k
-DeepSeek-V4-Flash 0731 正式版 原厂直供
-deepseek-v4-flash-202605
-deepseek/deepseek-v4-flash-0731
-deepseek/deepseek-v4-flash
+DeepSeek-V4.1-Flash-1214 原厂直供
 1M
 384k
 DeepSeek-V4-Pro 0813 正式版 原厂直供
@@ -56,8 +49,8 @@ deepseek/deepseek-v4-pro-0813
 deepseek/deepseek-v4-pro
 1M
 384k
-DeepSeek-V4-Flash-Vision-Exp 原厂直供
-deepseek/deepseek-v4-flash-vision-exp
+DeepSeek-V4.1-Flash-1214
+deepseek-v4.1-flash-1214
 1M
 384k
 DeepSeek-V4.1-Flash-1017
@@ -117,6 +110,10 @@ kimi-k2.7-code
 Kimi-K2.6
 kimi-k2.6
 256k
+MiniMax-M4-Highspeed
+minimax-m4-highspeed
+1M
+256k
 MiniMax-M4
 minimax-m4
 1M
@@ -128,16 +125,13 @@ minimax-m3.1-flash
 MiniMax-M3
 minimax-m3
 1M
+512k
 MiMo-V2.6-Pro
 mimo-v2.6-pro
 1M
 128k
 MiMo-V2.6-Flash
 mimo-v2.6-flash
-1M
-128k
-MiMo-V2.5-Pro
-mimo-v2.5-pro
 1M
 128k
 Step 5
@@ -148,6 +142,10 @@ Step 5 Preview
 step-5-preview
 1M
 64k
+Hy-Image-3.5
+hy-image-v3.5
+混元 Image-3.5 生图模型，腾讯混元全新一代图像生成与编辑模型，理解、表达与控制全面进阶，辅助用户更加准确的呈现复杂创意。
+5
 Hy-Image-3.5-preview
 hy-image-v3.5-preview
 混元 Image-3.5 生图模型，腾讯混元新一代图像生成模型，从意图理解到视觉表达，全面提升内容交付能力。
@@ -342,6 +340,9 @@ PixVerse-Video-c1
 pixverse-video-c1
 面向影视行业深度优化，支持文本、图像、首尾帧及多宫格分镜参考等多模态输入，可直出15秒1080P 音画同步视频，具备工业级动作表现与影视场景特效渲染能力，适用于短剧、动漫、仙侠特效与影视前期分镜制作场景。
 5
+MAGI-Video-v2
+magi-video-v2
+5
 HY-Video-1.5
 hy-video-1.5
 5
@@ -423,6 +424,12 @@ hy-3d-3.6
 文生3D
 图生3D
 3
+Hy3D 3.6 flash
+hy-3d-3.6-flash
+可根据输入文字和图片快速生成3D 模型，兼顾纹理贴图质量、细节表现及结构精度，适用于对生成效率有较高要求的应用场景。
+文生3D
+图生3D
+3
 Hy3D 3.1
 hy-3d-3.1
 采用混元生3D 3.1模型，可生成更高精度以及更高质量的3D 模型，支持文生3D、图生3D、八视图生3D、单几何生成（白模）功能。
@@ -469,9 +476,21 @@ Hy3D Texture 3.6
 hy-3d-texture-3.6
 支持根据输入的 3D 几何模型结合参考图片，智能生成细节丰富、质感细腻的高质量纹理贴图，提升 3D 模型的视觉表现力与真实感。
 1
+Hy3D Texture 3.6 flash
+hy-3d-texture-3.6-flash
+支持根据输入的3D 几何模型结合参考图片，快速生成纹理贴图，兼顾纹理细节、材质质感及视觉表现，适用于对贴图生成效率有较高要求的应用场景。
+1
 Hy3D UV
 hy-3d-uv
 输入3D 模型后，可自动化生成高质量 UV 切线模型。
+1
+Hy3D UV 3.0
+hy-3d-uv-3.0
+支持对 3D 模型进行 UV 重新展开与布局优化，并支持原有贴图的重新映射及骨骼、动画数据的保留，适用于 3D 资产优化及后续制作场景。
+1
+Hy3D UV 4.0
+hy-3d-uv-4.0
+基于语义感知算法，支持对3D 模型进行自动 UV 展开与布局优化，结合模型结构及语义边界进行接缝划分，兼顾接缝自然度及 UV 空间利用率，同时支持模型平滑组自动优化及渲染预览图自定义水印，适用于3D 资产优化、贴图制作及游戏开发等场景。
 1
 Hy3D Polygen Mesh
 hy-3d-polygen-mesh
@@ -497,6 +516,12 @@ Hy3D Polygen Flash Image 3.0
 hy-3d-polygen-flash-image-3.0
 基于输入图片，通过大模型算法快速生成低面片 3D 模型，并支持网格布线优化。
 1
+Tripo-3D-3.5
+tripo-3d-3.5
+新一代 H 系列 3D 生成模型，支持高面数 3D 模型生成及输入图片超分辨率处理，适用于文生 3D、图生 3D 及多图生 3D 场景。
+文生3D
+图生3D
+3
 Tripo-3D-3.1
 tripo-3d-3.1
 可实现高保真 3D 生成，支持最高 200 万面数（2M polygons）。
@@ -576,10 +601,20 @@ hy-nomas-v1.0
 1
 MiniMax-Music-v2.6
 minimax-music-v2.6
-MiniMax Music 2.6 高质量音乐生成模型
+MiniMax Music 2.6 高质量音乐生成模型。
+5
+MiniMax-Music-v3.0
+minimax-music-v3.0
+MiniMax Music 3.0 音乐生成模型，更懂创作意图。
 5
 Mureka-Music-v9
 mureka-music-v9
+5
+Mureka-Music-v9.5
+mureka-music-v9.5
+5
+WAND-Vega-Music-1.0
+wand-vega-music-1.0
 5
 Tenlai-TTS-v1
 tenlai-tts-v1.0
@@ -666,4 +701,5 @@ kinfra-vl-embedding-8b
 4096
 32k
 以上模型均支持 30 余种主流语言，包括中文、英语、日语、韩语、法语、德语、俄语、葡萄牙语、西班牙语等。
+云应用工具以腾讯云渲染为基座，依托低延迟、高画质的实时串流能力，让 3D、数字孪生、工业软件等专业应用在云端运行，无需下载安装、不依赖高端设备，即开即用。在支持的应用和任务场景中，Agent 可根据自然语言描述拆解任务，并通过 MCP / API 调用与画面识别辅助执行操作，适用于开源软件创作、数字孪生巡检、应用测试等场景。
 签名方法 v3
