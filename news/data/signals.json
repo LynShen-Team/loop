@@ -4069,6 +4069,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:5dbff91a6e",
+   "type": "sdk-release",
+   "title": "b13722: models(granite): skip residual scale = 1.0f (#35790)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-26T16:55:39Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-26T17:04:36Z"
+  },
+  {
    "id": "news:discussion:b1abbfe320",
    "type": "discussion",
    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
@@ -19638,5 +19650,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T16:49:43Z"
+ "updated_at": "2026-12-26T17:04:42Z"
 }
