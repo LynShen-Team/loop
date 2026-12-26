@@ -4069,6 +4069,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:b1abbfe320",
+   "type": "discussion",
+   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-26T15:20:23Z",
+   "source_url": "https://news.ycombinator.com/item?id=51062008",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-26T16:04:28Z",
+   "metrics": {
+    "points": 69,
+    "comments": 26,
+    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+   }
+  },
+  {
    "id": "news:article:e6413660b5",
    "type": "article",
    "title": "Quoting Sholto Douglas, Anthropic",
@@ -19604,5 +19621,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T15:49:57Z"
+ "updated_at": "2026-12-26T16:04:45Z"
 }
