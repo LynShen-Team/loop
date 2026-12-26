@@ -4127,6 +4127,22 @@
    }
   },
   {
+   "id": "news:discussion:d4a6edd6af",
+   "type": "discussion",
+   "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T09:25:19Z",
+   "source_url": "https://www.v2ex.com/t/1267653",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-26T01:19:28Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:article:9a1d63a2ba",
    "type": "article",
    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -19461,5 +19477,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T01:04:43Z"
+ "updated_at": "2026-12-26T01:19:44Z"
 }
