@@ -4035,6 +4035,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:9259d2f908",
+   "type": "discussion",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-26T01:55:21Z",
+   "source_url": "https://news.ycombinator.com/item?id=51056347",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-26T03:34:31Z",
+   "metrics": {
+    "points": 60,
+    "comments": 65,
+    "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+   }
+  },
+  {
    "id": "news:article:4afaf3f78b",
    "type": "article",
    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
@@ -19489,5 +19506,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T03:19:43Z"
+ "updated_at": "2026-12-26T03:34:48Z"
 }
