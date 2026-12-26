@@ -4103,6 +4103,35 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:2cca82cf44",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.7",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-26T22:43:12Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-26T22:49:31Z"
+  },
+  {
+   "id": "news:discussion:787997c2c1",
+   "type": "discussion",
+   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+   "summary": null,
+   "provider": "alibaba",
+   "published_at": "2026-12-26T21:18:28Z",
+   "source_url": "https://news.ycombinator.com/item?id=51066798",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-26T22:49:22Z",
+   "metrics": {
+    "points": 63,
+    "comments": 13,
+    "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+   }
+  },
+  {
    "id": "news:sdk-release:5dbff91a6e",
    "type": "sdk-release",
    "title": "b13722: models(granite): skip residual scale = 1.0f (#35790)",
@@ -6369,6 +6398,18 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-22T16:19:58Z"
+  },
+  {
+   "id": "news:sdk-release:5602057dd5",
+   "type": "sdk-release",
+   "title": "langchain-fireworks==1.8.3",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T06:56:26Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-26T22:49:31Z"
   },
   {
    "id": "news:sdk-release:09a7606a73",
@@ -19684,5 +19725,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T22:34:44Z"
+ "updated_at": "2026-12-26T22:49:40Z"
 }
