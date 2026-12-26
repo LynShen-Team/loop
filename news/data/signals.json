@@ -4067,6 +4067,23 @@
    ]
   },
   {
+   "id": "news:new-model:openai/gptoss120btee",
+   "canon": "gptoss120btee",
+   "name": "gpt-oss-120b:tee",
+   "provider": "openai",
+   "status": "unconfirmed",
+   "first_seen": "2025-08-05T17:17:11Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/openai/gpt-oss-120b:tee",
+     "seen_at": "2025-08-05T17:17:11Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen330ba3binstruct2507tee",
    "canon": "qwen330ba3binstruct2507tee",
    "name": "qwen3-30b-a3b-instruct-2507:tee",
@@ -19725,5 +19742,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T23:05:07Z"
+ "updated_at": "2026-12-26T23:19:39Z"
 }
