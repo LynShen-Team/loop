@@ -4050,6 +4050,23 @@
    ]
   },
   {
+   "id": "news:new-model:alibaba/qwen3vl30ba3binstructtee",
+   "canon": "qwen3vl30ba3binstructtee",
+   "name": "qwen3-vl-30b-a3b-instruct:tee",
+   "provider": "alibaba",
+   "status": "unconfirmed",
+   "first_seen": "2025-10-06T23:47:56Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct:tee",
+     "seen_at": "2025-10-06T23:47:56Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen330ba3binstruct2507tee",
    "canon": "qwen330ba3binstruct2507tee",
    "name": "qwen3-30b-a3b-instruct-2507:tee",
@@ -19667,5 +19684,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-26T18:07:54Z"
+ "updated_at": "2026-12-26T18:19:43Z"
 }
