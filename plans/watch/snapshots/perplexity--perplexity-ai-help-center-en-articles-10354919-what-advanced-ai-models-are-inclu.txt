@@ -1,6 +1,6 @@
 Perplexity combines web search with models built by Perplexity and by leading third-party providers. Which models you can choose depends on your plan and the mode you’re using. On the Enterprise Pro and Enterprise Max plans, it also depends on your organization’s model and data-retention settings.
 Important
-Models are subject to change. Perplexity adds new models and retires older ones as providers release them. The Search model tables below are a snapshot as of November 19, 2026 and are not a commitment to keep any individual model available. The model selector in Perplexity is always the source of truth for your account.
+Models are subject to change. Perplexity adds new models and retires older ones as providers release them. The Search model tables below are a snapshot as of December 19, 2026 and are not a commitment to keep any individual model available. The model selector in Perplexity is always the source of truth for your account.
 Modes in Perplexity
 Search — Fast answers to everyday questions. Leave the model on Best, or choose an eligible model manually. Pro Search isn’t a separate mode or toggle; Search applies it automatically when your plan includes it. See What is Pro Search? for how search depth differs by plan.
 Deep Research — In-depth reports with more sources, charts, and advanced reasoning. Perplexity selects the models automatically. See What’s New in Advanced Deep Research.
@@ -22,13 +22,12 @@ Max
 GPT-6.2 Sol
 OpenAI
 Yes
-GPT-6.2 Astra
+GPT-6.3 Astra
 OpenAI
 No
 Yes
-Gemini 4 Carbon
+Gemini Helium
 Google
-No
 Yes
 Gemini 4 Neon
 Google
@@ -36,7 +35,14 @@ Yes
 Claude Sonnet 5.5
 Anthropic
 Yes
+Claude Sonnet 5.6
+Anthropic
+Yes
 Claude Opus 5.5
+Anthropic
+No
+Yes
+Claude Opus 5.6
 Anthropic
 No
 Yes
@@ -56,7 +62,7 @@ Yes
 Nemotron 3.5 Super VL
 NVIDIA
 Yes
-Table 1 — Search models on the Pro and Max plans, as of November 19, 2026.
+Table 1 — Search models on the Pro and Max plans, as of December 19, 2026.
 For what the top consumer tier adds beyond model access, see Perplexity Max.
 Enterprise Pro and Enterprise Max plans
 Model
@@ -66,13 +72,12 @@ Enterprise Max
 GPT-6.2 Sol
 OpenAI
 Yes
-GPT-6.2 Astra
+GPT-6.3 Astra
 OpenAI
 No
 Yes
-Gemini 4 Carbon
+Gemini Helium
 Google
-No
 Yes
 Gemini 4 Neon
 Google
@@ -80,7 +85,14 @@ Yes
 Claude Sonnet 5.5
 Anthropic
 Yes
+Claude Sonnet 5.6
+Anthropic
+Yes
 Claude Opus 5.5
+Anthropic
+No
+Yes
+Claude Opus 5.6
 Anthropic
 No
 Yes
@@ -100,14 +112,14 @@ Yes
 Nemotron 3.5 Super VL
 NVIDIA
 Yes
-Table 2 — Search models on the Enterprise Pro and Enterprise Max plans, as of November 19, 2026.
+Table 2 — Search models on the Enterprise Pro and Enterprise Max plans, as of December 19, 2026.
 For government organizations, Search offers leading models from American frontier labs. Availability depends on your plan and your organization’s settings.
 For the difference between the two Enterprise tiers, see What is Enterprise Max?.
 Important
 Both tables show standard plan availability. Trials, promotional allowances, staged rollouts, regional requirements, and Enterprise organization settings can make your model selector look different from the tables above.
 If your Enterprise list is shorter than the table
-Your organization administrator can restrict model providers or individual models. Regional requirements and data-retention settings may also make your list shorter. If a model you expect is missing, contact your organization administrator.
-Administrators can find these controls in Enterprise Organization Permissions and Data Retention and Privacy for Enterprise Organizations and Users.
+Your organization administrator can turn off individual models or limit them to certain roles. Regional requirements and data-retention settings may also make your list shorter. If a model you expect is missing, contact your organization administrator.
+Administrators can find these controls in How to manage model access for your organization.
 What does the Thinking option do?
 Thinking gives a model more time to reason before answering. It can help with complex or multi-step questions, but it may take longer.
 Thinking is a setting on a model, not a separate model. When it is supported, the option appears with that model in your selector. Some reasoning-focused models use Thinking automatically.
@@ -119,7 +131,8 @@ Comet has its own model selection experience, and its available models may diffe
 On Enterprise plans, administrators can restrict Comet features. See Comet for Enterprise and Managing Comet Assistant permissions.
 Models available in Computer
 Computer has its own model selector and availability rules, separate from Search. For current availability, see What is Computer?.
-Computer tasks use credits. See How Credits Work on Perplexity, or, on an Enterprise plan, How Credits Work for Enterprise Organizations — Member Guide and Computer for Enterprise.
+Amazon Ergo 1.0 is available in Computer on the Perplexity Pro and Perplexity Max plans. To use it, choose Custom in the effort selector, then select the model. It is not available on Enterprise Pro or Enterprise Max, and promotional access may not include it. Ergo 1.0 is a text-only model that does not view images directly, so choose another model for tasks that depend on visual detail.
+Computer tasks use credits. See How Credits Work on Perplexity, or, on an Enterprise plan, How credits work for Enterprise organizations — member guide and Computer for Enterprise.
 How should I choose a model?
 Start with Best for everyday questions.
 Turn on Thinking for complex reasoning, planning, coding, or multi-step analysis.
@@ -134,7 +147,10 @@ Will my queries be used to train these models?
 Why can I not see a model listed here?
 Need more help?
 Contact us via Help > Contact Support. Pro subscribers can access live chat in Settings. On an Enterprise plan, you can also reach out to your account team.
-Last modified on November 19, 2026
+Last modified on December 25, 2026
 Related topics
-AI Models & Content GenerationWhat is Pro Search?How do I change to my preferred AI model?Effort mode in Perplexity Computer
+AI Models & Content Generation
+How to manage model access for your organization
+What is Pro Search?
+How do I change to my preferred AI model?
 Ctrl+I

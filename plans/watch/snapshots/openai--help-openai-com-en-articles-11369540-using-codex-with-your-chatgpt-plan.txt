@@ -1,8 +1,13 @@
 Using Codex with your ChatGPT plan
 Learn how to access and get started with Codex.
+Chat and Work availability
+Chat and Work are now together on ChatGPT Pro and in eligible self-serve ChatGPT Business workspaces.
+On ChatGPT Plus, you can now use Chat and Work together on web, mobile, and desktop.
+Owners of eligible Enterprise workspaces can opt in to the beta and choose which roles have access.
+Learn how to use Chat and Work in one conversation.
 Overview
-This article covers Codex, OpenAI's coding agent that helps you write, review, and ship code.
-If you're interested in ChatGPT Work, a separate ChatGPT experience for longer research and deliverable tasks, see: ChatGPT Work and Codex; for technical Codex details, see the Codex page on our developers site.
+Codex helps you write, review, and ship code.
+Select Codex in the ChatGPT desktop app to get started. Codex keeps its own tab and chat history. See ChatGPT Work and Codex or the Codex developer guide.
 Availability
 Codex is included across ChatGPT plans, including Free and Go. Codex Cloud is available to eligible Plus, all Pro tiers, Business, Enterprise, Healthcare, and Education accounts, subject to rollout and workspace settings. It is not included with Free or Go.
 Get started
@@ -62,7 +67,7 @@ Some local or Codex-specific plugins may be usable only in Codex. If a plugin wa
 Sites in Codex
 Sites availability depends on your plan, workspace, and what you want to do. For availability details, see: Creating and using ChatGPT Sites.
 If Sites is available in Codex, describe what you want to build, review the preview, and use the available sharing controls.
-Building or editing a Site counts toward Codex usage. For the full workflow, see: Codex Sites developer guide.
+Building or editing a Site counts toward Codex usage. If you have a shared ChatGPT and Codex allowance, these tasks draw from it. For the full workflow, see: Codex Sites developer guide.
 Workspace admins can control Sites creation and public publishing through the settings available to their plan.
 The controls available depend on your plan and workspace settings.
 Developer mode for Browser use and in-app browser
@@ -75,25 +80,28 @@ Workspace admins can grant Codex access to specific roles. For setup instruction
 Compliance API
 Codex usage, including local clients such as the CLI and IDE extension as well as web or cloud-delegated usage, is available in the Compliance API. This log surface covers supported Codex clients, separate from cloud-task-specific endpoints.
 Usage limits by plan
-If you’re nearing or have reached a Codex limit, open Settings or your usage dashboard. Check which allowance is exhausted, your credit balance, and any reset time shown. In an active Codex CLI session, enter /status.
+In ChatGPT, open Settings → Usage or check your usage dashboard. Look for the limit you reached, when it resets, and any available credits. In an active Codex CLI session, enter /status.
 At launch, standard Codex Cloud environments have no separate VM charge. Model usage counts toward your normal Codex usage limits and applicable credits or billing.
 When you’re signed in with a ChatGPT account, auto-review safety checks are free and don’t count toward your plan’s usage limits. Other Codex activity remains subject to your plan’s usage limits and applicable charges.
 For current limits, rates, and credit options, check the pricing page.
-Why usage can run out
-For plans that use shared allowances or credits, Codex, ChatGPT Work, ChatGPT for Excel, and Workspace Agents use a shared allowance and credit pool when those features are available on your plan. Usage depends on the model, where the task runs, task complexity, context, reasoning, speed, and tools. A long-running task can use substantially more than a short request.
+How Codex usage works
+A long coding task can use more of your allowance than a short question. Usage depends on the model, reasoning level, speed, tools, context, and where the task runs. When you sign in with ChatGPT, Codex can share usage and credits with ChatGPT, ChatGPT for Excel, and Workspace Agents, depending on your plan. Sessions that use an API key are billed separately.
 Codex usage on token-based Enterprise agreements is billed in US dollars (USD), instead of deducted from credits. Ask your admin which billing model applies. For applicable rates, see: Enterprise token-based rate card. For billing concepts, see: Token-based billing for ChatGPT Enterprise.
-Task work started through ChatGPT Voice in Work or Codex on desktop uses that same allowance. Connected Voice time is metered separately where flexible pricing applies. Regular Chat Voice has separate limits and doesn’t consume Codex usage.
-For credit-based plans, where supported, ChatGPT Desktop shows credit usage for individual Work and Codex chats. Regular Chat usage isn’t included. Estimated dollar values appear only when your workspace enables member cost visibility. They’re planning estimates, not invoices.
-Members of eligible Enterprise workspaces with credit-based billing can open Settings > Usage & billing in ChatGPT Desktop. This shows their monthly Work and Codex allowance and recent credit history. Where available, they can also review locally available high-usage Work and Codex chats and each chat’s lifetime credit usage. See Reviewing Work and Codex usage and using Personal Analytics for navi …
+On desktop, tasks you start by voice in ChatGPT or Codex follow the same billing rules as tasks you type. Where flexible pricing applies, connected Voice time is metered separately. For Voice on the web and mobile, see ChatGPT Voice.
+In eligible credit-based workspaces, the ChatGPT desktop app can show credit estimates for individual Work and Codex chats. Those estimates may exclude activity that still counts toward your limit. If your workspace enables cost visibility, you may also see an estimated dollar amount. Check your workspace’s billing records for actual charges.
+In an eligible Enterprise workspace with credit-based billing, open Settings in the ChatGPT desktop app and select Usage & billing or Usage. Check your monthly limit and recent credit history. If you see Top chats, you can review lifetime usage for recent chats on this device. See how to review usage and use Personal Analytics.
+ChatGPT and Codex share one included allowance on Pro, on Standard and Premium seats in eligible self-serve Business workspaces, and on Plus accounts with shared usage. Legacy Business Codex seats use workspace credits from the first billable request. Enterprise billing depends on your workspace’s agreement.
+With shared usage on Plus, Pro, or Business, a text reply on Instant doesn’t use your allowance. If ChatGPT switches to higher reasoning or generates an image, that step counts. See what counts toward your allowance and how shared limits reset.
+On Plus and Business Standard, shared usage has both five-hour and weekly limits. On Pro and Business Premium, only the weekly limit applies. Open Settings > Usage to check your remaining allowance and reset times. If you see a separate limit for a model or feature, follow the reset time in that notice.
 What you can do next
 If your Enterprise workspace uses token-based billing in USD, contact your workspace admin to check the workspace budget, your effective user limit, and the reset period shown for each control. Follow your organization's process for requesting additional usage. For workspace controls, see: Manage usage limits and overages in ChatGPT Enterprise and Edu.
-Check the limit notice for the options available to your account. You may be able to add credits, use an available reset, upgrade, or wait until the displayed reset time. Eligible Plus and Pro users can buy credits without changing plans.
+Look at the options in your limit notice. You may be able to wait for a reset, use a saved reset, or upgrade your plan. Eligible Plus and Pro users can buy credits without changing plans. In a Business workspace, ask a workspace owner to check the credit balance and your spending limit.
 If purchased credits appear missing, first check that you’re in the correct account or workspace and review your recent usage. The credits guide also explains how a negative balance can affect a later purchase.
-Can Support investigate my Work or Codex usage?
+Can Support investigate how much usage a task consumed?
 On personal plans, OpenAI Support is unable to investigate why you reached a limit sooner than expected or used more credits than expected. See which billing and access issues Support can investigate.
 How can I review my usage?
 On a personal plan, open Settings > Usage in ChatGPT to check your remaining allowance, reset times, and credit balance.
-In the Codex desktop app:
+To review usage in more detail, select Codex in the ChatGPT desktop app.
 Open Settings.
 Select Usage & billing.
 Select Analytics.
@@ -101,13 +109,14 @@ Credits history shows credits used over time, grouped by product. Select a perio
 In Usage history, select By model to see which models you used across your plan allowance and credits.
 If you see Top chats, select Credits used to sort recent chats. Expand a chat to see its models, reasoning effort, and speed when available.
 Top chats shows recent chats on this device. Each total covers the chat’s lifetime, including work by subagents, even if you select a shorter date range in the charts.
-Learn how the 5-hour and weekly limits work and why some tasks use more of your allowance.
+Learn which limits apply to your plan and why some tasks use more of your allowance.
 What happens if there’s an issue with my usage?
-OpenAI checks for errors in how Work and Codex count usage and deduct credits.
+OpenAI checks for errors in how tasks count toward usage and deduct credits.
 If credits you bought are missing, sign in to the account you used to pay and check your balance and recent usage. If the credits are still missing, contact OpenAI Support with the purchase date and receipt reference.
-If a paid reset didn’t change your usage meter, don’t buy another reset. Follow the steps to check your reset and contact Support.
+If a paid reset didn’t change your usage meter, contact OpenAI Support from the account used for the purchase.
 Does using Codex guarantee that my task will be completed successfully?
-No. A task can still use your allowance or credits even if Work or Codex makes a mistake or doesn’t finish it. For personal plans, see how the refund and reset policy applies to unsuccessful tasks.
+No. A task can use your allowance or credits even if ChatGPT or Codex makes a mistake or doesn’t finish it. For personal plans, see how the refund and reset policy applies to unsuccessful tasks.
+If a task stops, open it and check for a pending approval. If it finished, check the saved changes before you run it again. If you can’t tell whether it sent a message or changed a file, don’t repeat the action. For a desktop error, try the Codex troubleshooting steps. If the problem persists, contact OpenAI Support with the error and the step that failed.
 Context and data controls
 Some Codex features can make Codex more helpful by letting it remember context, continue work over time, and connect with tools you choose to use. These include Memories, Scheduled Tasks, Codex’s in-app browser, and Computer Use. For more information on these and other features, including how to manage the data that these features store and interact with, see our developer center.
 Record & Replay
@@ -131,7 +140,7 @@ How do workspace permissions apply to Codex in the ChatGPT desktop app?
 Managed workspaces can control Codex local use and Codex cloud tasks separately. Codex Local covers the CLI, IDE extension, and desktop workflows, while Codex Cloud covers delegated cloud tasks. Remote Control may also require workspace enablement or RBAC permission, and the device must allow discovery and control in ChatGPT desktop settings.
 For workspace setup instructions, see: Enterprise Admin Guide
 What can I try if Codex gets stuck?
-If Codex repeatedly shows “Context automatically compacted” without making progress, stop the affected task and start a new Codex chat with a short summary of your goal and the work already completed. Starting a new chat does not reset your usage limits.
+If Codex repeatedly shows “Context automatically compacted” without making progress, stop the affected task and check what it already changed. Once you know what’s left to do, start a new Codex chat with a short summary of your goal and the work already completed. Starting a new chat does not reset your usage limits.
 If Codex in the ChatGPT desktop app on Windows opens a site but cannot control its tab and shows a “Trusted RPC dependency” error, try the task in a new Codex chat. Keep the existing chat for reference. Do not edit or delete bundled browser files or trusted-path settings.
 Where can I find help troubleshooting Codex in the ChatGPT desktop app?
 If you run into issues using Codex in the ChatGPT desktop app, see: Troubleshooting.
@@ -141,32 +150,46 @@ In Admin console, select the correct ChatGPT workspace, open Credentials > Admin
 For setup and permissions, see: Managing Admin keys in Admin console.
 For endpoint details, see: Codex Enterprise Analytics API reference.
 Do ChatGPT file-upload, image, and voice limits apply to Codex?
-ChatGPT file uploads, image generation, and voice have separate usage limits, reset periods, and banners. For example, if you see banners such as “50 images in the last day” or “resets in 720 hours,” reach voice caps, or see upload-limit banners while uploading files in ChatGPT, those limits do not apply to Codex.
+File uploads have separate limits. If you have shared usage, image generation, Voice, and Codex tasks count toward one allowance. Check Settings → Usage for your remaining allowance and reset times. If the notice names a specific feature, check the limit in that notice.
 For details about image generation and voice usage limits, see: Images in ChatGPT and voice usage limits. For information about ChatGPT file upload limits and troubleshooting, see: File Uploads FAQ. For information on the status of various ChatGPT services, including file uploads, refer to the OpenAI status page.
-ChatGPT Voice used inside Work or Codex on desktop is metered separately, while tasks started through Voice use the same shared agentic pool as Work and Codex on plans that use shared allowances or credits. Learn more.
+On desktop, a task you start by voice can use your allowance or credits. Check desktop Voice pricing to see how connected time is metered on your plan.
 How do Codex referral invitations and banked resets work?
 Eligible users may see Codex referral invitations in the profile menu. Personal plan users may see Invite a friend, and eligible Business workspace members may see Invite a coworker. The invitation dialog shows details for the current offer, such as the current reward, invite limits, expiration, and any recipient requirements that apply.
 For some Plus and Pro promotions, a successful referral can add a banked Codex rate-limit reset. To use a banked reset, open the profile menu and select the usage summary showing the available reset count, such as 1 reset available.
-Using a full banked reset refreshes your 5-hour and weekly Codex usage windows and changes your weekly reset date. Go to Settings > Usage to check your updated reset time.
-Referral rewards vary by offer and plan. For current reward, limit, and eligibility details, see: Invite friends and coworkers and Codex Referral Promotions.
+A full banked reset restores each covered allowance that’s below 100%. If you have shared usage, the reset applies to ChatGPT and Codex. Your weekly reset date can change if the weekly allowance is restored. Go to Settings > Usage to check your updated reset time.
+Referral rewards vary by offer and plan. For current reward, limit, and eligibility details, see: Invite friends and coworkers and ChatGPT Desktop Referral Promotions.
 How can I create project instructions in Codex?
 Use /init in the ChatGPT desktop app while using Codex to generate an AGENTS.md scaffold for the current project. This uses the same initialization workflow as the Codex CLI. For other commands, see: Slash commands.
 What happens if I reach a usage limit while Codex is working?
 For Enterprise workspaces with token-based billing in USD, continuation can depend on the workspace budget and user limits. Contact your workspace admin to identify the relevant limit and available options.
 For plans with included allowances or credit-based billing, if you reach a usage limit during an active turn, Codex can continue working on that turn, subject to fair-use limits. After that turn, check the Codex usage page or the limit banner for the options available on your plan, such as adding credits, applying an available reset, upgrading, or waiting for the limit to reset.
 For more details, see: Codex usage limits.
+If you reach your shared limit on Plus, Pro, or a Business Standard or Premium seat, you can still start a new chat on Instant in ChatGPT. Switching to Instant won’t restart a Codex task.
+What happens to my GPT-5.6 Sol or Terra threads?
+If you’re signed in with ChatGPT and have access to the replacement model, Codex switches models when you send your next message in an affected thread.
+GPT-5.6 Sol switches to GPT-6.2 Sol. GPT-5.6 Terra switches to GPT-6.1 Terra. Your workspace settings can affect which models you can use.
+If Codex Desktop shows “This model isn’t available” on your latest message, select Choose another model. Pick an available model and send your message again.
+If a saved task, script, or workspace default requests a model you can no longer use, choose a supported replacement. For a scheduled task, check which model it uses on its next run.
+GPT-5.6 Luna remains available. Daybreak Blue users and workspaces keep their existing access to GPT-5.6 Sol and GPT-5.6 Terra.
+Workspaces with UAE inference residency keep access to GPT-5.6 Terra in Codex for now. Terra may be hidden for new tasks even when it’s available in an existing thread.
+For details about exceptions, see: Model Release Notes.
+This retirement doesn’t change API access or Codex sessions that use your own API key.
 What happens to GPT-5.4 and GPT-5.4 mini in Codex?
 As of August 31, 2026, GPT-5.4 and GPT-5.4 mini are no longer available in Codex when you sign in with your ChatGPT account.
-Replace GPT-5.4 with GPT-5.6 Terra.
-Replace GPT-5.4 mini with GPT-5.6 Luna.
+Replace GPT-5.4 with GPT-6 Sol if it’s available to your account.
+Replace GPT-5.4 mini with GPT-6 Luna if it’s available to your account. In Enterprise and Edu, an admin must enable GPT-6 Luna first.
 Update any workspace defaults, saved model settings, managed configurations, or automations that still use these models.
 This change does not affect the OpenAI API or using Codex with your own API key.
 Can Support reset my usage limits?
 No. OpenAI Support does not reset ChatGPT or Codex usage limits. If you reach a limit, wait until it resets or use another available option shown in your account.
-If access hasn’t returned after the stated reset time, contact Support so we can investigate.
+After the reset time shown in Settings > Usage, check whether another limit still applies. If no other limit applies and you still can’t use Codex, contact OpenAI Support.
+Can I get a refund, credits, or a reset if a task fails?
+On personal plans, a task can use your allowance or credits even if Codex makes a mistake, leaves the task unfinished, or produces work you can’t use.
+If Codex did only what you asked and authorized, OpenAI Support is unable to issue a refund, return credits, or reset your limits just because the result wasn’t useful or the task used more credits than expected.
+We’ll apply your plan terms, our refund policy, and applicable law. If you don’t qualify, we’ll explain why and close the request.
 How do one-time usage-limit resets work?
-OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed.
-Eligible ChatGPT Business users who received the November 24, 2026, banked reset have seven days from the grant to use it. See How resets work in Codex to find your reset and check its expiration.
+OpenAI may occasionally offer a one-time reset for Codex or tasks in ChatGPT. Check the offer for eligibility, which limits it covers, and how and when to use it. Future resets aren’t guaranteed.
+The November 24, 2026, ChatGPT Business banked reset expired seven days after it was added to each eligible account. See How resets work in Codex to check your reset history.
 An automatic reset is applied directly to the usage limits covered by the announcement. The automatic reset itself is not saved for later. Usage after it is applied counts toward your refreshed allowance. Some offers may also include a separate banked reset. If you receive one, check your account or the offer for redemption and expiration details.
 We do not provide an additional reset, credit, refund, or other compensation solely because you were not eligible for a one-time reset, did not notice a correctly applied reset, or did not use a banked reset before its stated expiration.
 For free promotional resets, OpenAI Support is unable to investigate whether a reset should have been granted or applied.
@@ -183,3 +206,12 @@ Chat now
 AI Phone Call
 1-888-GPT-0090
 Calls may be recorded to improve OpenAI services. If you wish to report content, please use the in-app reporting or the Report Content Form. Learn more.
+Related articles
+ChatGPT release notes
+Review the latest updates and release notes for ChatGPT.
+ChatGPT Business release notes
+Review the latest features and updates for the ChatGPT Business plan.
+Agentic tools in ChatGPT
+Ask questions and use tools in ChatGPT, or switch to Codex for software development.
+Was this article helpful?
+Submit

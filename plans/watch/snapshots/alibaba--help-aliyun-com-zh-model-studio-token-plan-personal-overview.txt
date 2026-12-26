@@ -1,4 +1,4 @@
-更新时间：2026-12-07 16:57:01
+更新时间：2026-12-24 09:48:07
 Token Plan 个人版目前仅支持华北2（北京）地域。
 39 元/月
 新用户限时价 19.5 元/月
@@ -14,12 +14,14 @@ Token Plan 个人版目前仅支持华北2（北京）地域。
 2-3 个
 3-4 个
 6-8 个
-新用户限时价有效期至 2026 年 11 月 30 日 23:59:59（UTC+8），仅同一用户下全部账号均未购买过 Token Plan 个人版时可享受；账号关联判定见常见问题。价格以实际页面为准。
+新用户限时价有效期至 2027 年 1 月 1 日 00:00:00（UTC+8），仅同一用户下全部账号均未购买过 Token Plan 个人版时可享受；账号关联判定见常见问题。价格以实际页面为准。
 用量包：定价 100 元/个/月，每个用量包含 20,000 Credits。需先订阅有效套餐后购买，最多同时持有 5 个；不占用、不计入套餐月额度，有效期为 1 个月，到期后未使用的额度自动作废，不支持退款。抵扣顺序见用量与额度·抵扣顺序。
 额度调整：2026 年 11 月 9 日 20:00:00（UTC+8）起，Token Plan 个人版四档套餐额度上调，Pro 套餐目录价及官网折扣价下调。存量订阅在当前订阅周期内按新额度补齐，已使用额度不变；Pro 套餐当前订阅周期价格不变，新价格于下一订阅周期生效。详情参见《Token Plan 个人版套餐降价通知》。
 qwen4-max-preview 已下线：原模型 ID 仍可正常调用，请求自动路由至 qwen4-max，Credits 抵扣和用量统计均按 qwen4-max 计算；预览期的限时折扣不再适用，调用按 qwen4-max 标准价格计费，费用可能高于预览期。建议将配置中的模型 ID 更新为 qwen4-max。详情参见《模型升级通知》。
-限时夜间折扣：每晚 22:00 - 次日 08:00 调用 qwen3.8-max、qwen3.8-flash 享 4 折，调用 deepseek-v4-pro-0813、deepseek-v4-flash-0731、deepseek-v4.1-flash、deepseek-v4.1-flash-1017 享 5 折。
+限时夜间折扣：每晚 22:00 - 次日 08:00 调用 qwen3.8-max、qwen3.8-flash 享 4 折。
+限时空闲时段折扣：UTC+8 周一至周五 9:00–12:00、14:00–18:00 为高峰时段，其余时段为空闲时段，周末（含调休补班的周末）及中国法定节假日全天为空闲时段；调用 deepseek-v4-pro-0813、deepseek-v4-flash-0731、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4.1-flash 享 5 折。
 qwen4-max
+qwen4-35b-a3b
 qwen3.8-max
 qwen3.8-flash
 qwen3.7-max
@@ -29,6 +31,8 @@ qwen-image-3.0-pro
 qwen-audio-3.0-tts-plus
 qwen-audio-3.0-realtime-plus
 qwen-audio-3.0-asr-flash
+个人版每个阿里云账号最多创建 5 个 API Key。第一个 API Key 为主 API Key，后续创建的为副 API Key，全部 API Key 共享当前订阅的 Credits 额度。
+创建：点击创建API-KEY，填写名称（必填，最长 128 个字符）和描述（可选），点击确定。创建后的 API Key 只在成功弹窗中完整显示一次，请先复制保存。按钮显示当前已创建数量，达到 5 个后置灰并提示 最多可创建5个Key。
 本页导读 （1）
 千问官方 MaaS 平台，为开发者和 Agent 而生，新用户赠送 1 亿 + tokens 额度
 Qwen4-Max
@@ -41,7 +45,6 @@ GLM-5.4
 智谱新一代旗舰大语言模型，以约 750B 参数实现 2–3T 级智能水平
 Wan3.0-Video
 Qwen-Image-3.0-Pro
-HappyHorse-1.1-T2V
 Qwen3-TTS-Flash
 Cosyvoice-V3-Flash
 个人版上线、团队版降价；千问3.8-Max首发发尝鲜
@@ -52,13 +55,12 @@ Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
 国内短信简单易用，安全可靠，秒级触达，全球覆盖200+国家和地区。
-100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
 提供一站式管理容器应用的 K8s 服务
-阿里云百炼 Qwen-Audio-3.1-Live 实时语音模型上线
-云数据库 RDS PostgreSQL 版发布 Ontology V2.0
+100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
+百炼上线 HappyOyster-1.5-Adventure 模型
+Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 MiniMax-H3：一键部署，即刻创作
 通过计算巢快速部署 MiniMax H3 全模态视频创作环境。
-Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 即刻拥有 DeepSeek-V4-Pro
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
@@ -72,8 +74,9 @@ Qwen4-Max：百万上下文，重塑专业生产力
 170+云产品 免费试用
 产品新客免费试用，最长12个月
 Token Plan 39元起，节省计划低至 4.5 折
+首发上线 Token Plan 低至5折，赢百万 AI 助力金
 万小智 AI 建站低至 15元/月
-万镜一刻，视频创作低至59元/月
+万镜一刻，视频创作低至99元/月
 0 代码专业建站，无忧落地极速上线
 一句话做分析，99 元开启经营洞察
 覆盖90%+业务场景，专享组合折扣价
