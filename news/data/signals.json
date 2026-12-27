@@ -4137,6 +4137,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:945c077696",
+   "type": "discussion",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T15:01:07Z",
+   "source_url": "https://news.ycombinator.com/item?id=51074534",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-27T16:04:30Z",
+   "metrics": {
+    "points": 64,
+    "comments": 61,
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   }
+  },
+  {
    "id": "news:release-note:02aaa5108d",
    "type": "release-note",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -19892,5 +19909,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T15:49:41Z"
+ "updated_at": "2026-12-27T16:04:48Z"
 }
