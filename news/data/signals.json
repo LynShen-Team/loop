@@ -4149,6 +4149,22 @@
    "seen_at": "2026-12-27T15:04:33Z"
   },
   {
+   "id": "news:discussion:6c44008ac1",
+   "type": "discussion",
+   "title": "说说你现在用的 Claude 是怎么开通的",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T06:50:43Z",
+   "source_url": "https://www.v2ex.com/t/1267943",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-27T15:34:27Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:article:ddb2b46e82",
    "type": "article",
    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -19876,5 +19892,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T15:19:40Z"
+ "updated_at": "2026-12-27T15:34:43Z"
 }
