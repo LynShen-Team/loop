@@ -4178,6 +4178,18 @@
    "seen_at": "2026-12-27T15:04:33Z"
   },
   {
+   "id": "news:sdk-release:b16a4b1906",
+   "type": "sdk-release",
+   "title": "b13735",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T14:10:28Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-27T17:49:36Z"
+  },
+  {
    "id": "news:discussion:6c44008ac1",
    "type": "discussion",
    "title": "说说你现在用的 Claude 是怎么开通的",
@@ -19921,5 +19933,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T17:34:43Z"
+ "updated_at": "2026-12-27T17:49:43Z"
 }
