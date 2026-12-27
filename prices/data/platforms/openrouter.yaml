@@ -781,15 +781,15 @@ models:
     canonical: deepseek/deepseek-flash
     status: active
     context_window: 1048576
-    max_output: 943718
+    max_output: 393216
     modalities:
       input: [text, image]
       output: [text]
     prices:
       - currency: USD
-        input: 0.04
-        output: 0.3
-        cache_read: 0.0111
+        input: 0.098
+        output: 0.294
+        cache_read: 0.0029
       - tier: batch
         currency: USD
         input: 0.035
