@@ -19760,6 +19760,32 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:32c30b4325",
+   "type": "release-note",
+   "title": "The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-14T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-27T09:19:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:846d06fafd",
+   "type": "release-note",
+   "title": "With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-14T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-27T09:19:25Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f26558925e",
    "type": "release-note",
    "title": "DeepSeek-V4.1-Flash Release",
@@ -19770,6 +19796,32 @@
    "source": "deepseek-updates",
    "class": "official",
    "seen_at": "2026-12-14T11:49:21Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0e947e7568",
+   "type": "release-note",
+   "title": "Claude Managed Agents permission policies now include auto: the server evaluates each agent or MCP tool call and runs it, denies it, or p…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-10T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-27T09:19:25Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:20ac574f6b",
+   "type": "release-note",
+   "title": "Version 1.32.0 of the ant CLI adds ant beta:sessions connect, which attaches your terminal to a Claude Managed Agents session.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-10T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-27T09:19:25Z",
    "date_only": true
   },
   {
@@ -19812,5 +19864,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T09:04:40Z"
+ "updated_at": "2026-12-27T09:19:38Z"
 }
