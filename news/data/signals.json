@@ -4137,6 +4137,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:02aaa5108d",
+   "type": "release-note",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": null,
+   "provider": "google",
+   "published_at": "2026-12-27T14:50:31Z",
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "deepmind-blog",
+   "class": "official",
+   "seen_at": "2026-12-27T15:04:33Z"
+  },
+  {
    "id": "news:article:ddb2b46e82",
    "type": "article",
    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -19864,5 +19876,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T14:49:41Z"
+ "updated_at": "2026-12-27T15:04:44Z"
 }
