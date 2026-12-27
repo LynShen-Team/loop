@@ -4137,6 +4137,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:f3a2493dbb",
+   "type": "release-note",
+   "title": "Orchestrator API: amazon/ergo-1.0 accepts earlier function calls whose arguments are not a JSON object",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-27T17:34:31Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-27T17:34:32Z"
+  },
+  {
    "id": "news:discussion:945c077696",
    "type": "discussion",
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
@@ -19909,5 +19921,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T17:19:44Z"
+ "updated_at": "2026-12-27T17:34:43Z"
 }
