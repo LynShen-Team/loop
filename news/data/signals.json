@@ -4137,6 +4137,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:ddb2b46e82",
+   "type": "article",
+   "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+   "summary": "终极目标是亲手下架Claude Code",
+   "provider": null,
+   "published_at": "2026-12-27T02:20:08Z",
+   "source_url": "https://www.qbitai.com/2026/12/519770.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-27T07:34:41Z"
+  },
+  {
    "id": "news:sdk-release:7b0a2aac2b",
    "type": "sdk-release",
    "title": "@ai-sdk/workflow-harness@1.0.227",
@@ -19800,5 +19812,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T07:19:49Z"
+ "updated_at": "2026-12-27T07:34:43Z"
 }
