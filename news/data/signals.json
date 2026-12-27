@@ -4137,6 +4137,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:c8bfdc736a",
+   "type": "article",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "provider": null,
+   "published_at": "2026-12-27T19:32:22Z",
+   "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "techcrunch-ai",
+   "class": "media",
+   "seen_at": "2026-12-27T19:34:33Z"
+  },
+  {
    "id": "news:release-note:f3a2493dbb",
    "type": "release-note",
    "title": "Orchestrator API: amazon/ergo-1.0 accepts earlier function calls whose arguments are not a JSON object",
@@ -19933,5 +19945,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T19:19:47Z"
+ "updated_at": "2026-12-27T19:34:42Z"
 }
