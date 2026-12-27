@@ -4050,6 +4050,23 @@
    ]
   },
   {
+   "id": "news:new-model:deepseek/deepseekv32tee",
+   "canon": "deepseekv32tee",
+   "name": "deepseek-v3.2:tee",
+   "provider": "deepseek",
+   "status": "unconfirmed",
+   "first_seen": "2025-12-01T13:10:42Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/deepseek/deepseek-v3.2:tee",
+     "seen_at": "2025-12-01T13:10:42Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwen3vl30ba3binstructtee",
    "canon": "qwen3vl30ba3binstructtee",
    "name": "qwen3-vl-30b-a3b-instruct:tee",
@@ -4119,6 +4136,30 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:sdk-release:7b0a2aac2b",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow-harness@1.0.227",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T00:18:56Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.227",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-27T00:19:34Z"
+  },
+  {
+   "id": "news:sdk-release:08651452fb",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow@2.0.143",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T00:18:53Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.143",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-27T00:19:34Z"
+  },
   {
    "id": "news:sdk-release:2cca82cf44",
    "type": "sdk-release",
@@ -19759,5 +19800,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-27T00:04:42Z"
+ "updated_at": "2026-12-27T00:19:41Z"
 }
