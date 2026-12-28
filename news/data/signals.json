@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:9e1f650f44",
+   "type": "release-note",
+   "title": "Spot now available on GLM 5.4",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-28T20:49:32Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-28T20:49:33Z"
+  },
+  {
    "id": "news:article:fad98e4e63",
    "type": "article",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -4153,6 +4165,18 @@
    "source": "techcrunch-ai",
    "class": "media",
    "seen_at": "2026-12-28T20:34:37Z"
+  },
+  {
+   "id": "news:sdk-release:b051025f57",
+   "type": "sdk-release",
+   "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T18:39:08Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13761",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-28T20:49:34Z"
   },
   {
    "id": "news:discussion:4ce8cccf74",
@@ -20435,5 +20459,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T20:34:48Z"
+ "updated_at": "2026-12-28T20:49:40Z"
 }
