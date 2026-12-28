@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:b9577f941b",
+   "type": "release-note",
+   "title": "Orchestrator API: amazon/ergo-1.0 is not available with zero data retention",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-28T16:19:31Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-28T16:19:32Z"
+  },
+  {
    "id": "news:release-note:ceb3906ab0",
    "type": "release-note",
    "title": "Decisions API: pplx-decider-flash-v1.2 removed from the model lists",
@@ -20313,5 +20325,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T16:04:50Z"
+ "updated_at": "2026-12-28T16:19:43Z"
 }
