@@ -702,7 +702,7 @@ models:
   - id: inclusionAI/Ling-3.2-flash
     name: Ling-3.2-flash
     canonical: ant/Ling-3.2-flash
-    status: active
+    status: deprecated
     context_window: 262144
     prices:
       - currency: USD
@@ -712,7 +712,7 @@ models:
     sources:
       pricing: https://deepinfra.com/inclusionAI/Ling-3.2-flash
     verified: 2026-12-28
-    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4."
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp4. DeepInfra marks it deprecated on 2027-01-04, replaced by inclusionAI/Ling-3.3-flash."
 
   - id: microsoft/phi-4
     name: phi-4
