@@ -4137,6 +4137,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:7f927ea72b",
+   "type": "discussion",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T23:05:55Z",
+   "source_url": "https://news.ycombinator.com/item?id=51079241",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T01:04:31Z",
+   "metrics": {
+    "points": 61,
+    "comments": 47,
+    "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20"
+   }
+  },
+  {
    "id": "news:article:c8bfdc736a",
    "type": "article",
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -4200,6 +4217,22 @@
    "source": "llama-cpp-releases",
    "class": "official",
    "seen_at": "2026-12-27T17:49:36Z"
+  },
+  {
+   "id": "news:discussion:69f18dff18",
+   "type": "discussion",
+   "title": "如何在最近每日重置的情况下用完额度",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T12:33:47Z",
+   "source_url": "https://www.v2ex.com/t/1267992",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-28T01:04:31Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
   },
   {
    "id": "news:discussion:6c44008ac1",
@@ -19945,5 +19978,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T00:50:00Z"
+ "updated_at": "2026-12-28T01:04:45Z"
 }
