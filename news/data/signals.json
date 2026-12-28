@@ -4311,6 +4311,23 @@
    }
   },
   {
+   "id": "news:discussion:78f1c61fd8",
+   "type": "discussion",
+   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T22:55:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=51079145",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T09:19:40Z",
+   "metrics": {
+    "points": 61,
+    "comments": 3,
+    "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+   }
+  },
+  {
    "id": "news:article:c8bfdc736a",
    "type": "article",
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -20112,6 +20129,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:fea7f6764c",
+   "type": "release-note",
+   "title": "For cache diagnostics, the API now stores a request’s fingerprint only when the request includes the diagnostics object.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-09T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-28T09:19:41Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:61b6cfd2b9",
    "type": "release-note",
    "title": "Lyria 3.5 generally available (GA)",
@@ -20122,6 +20152,32 @@
    "source": "google-gemini-changelog",
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:6f24651f8f",
+   "type": "release-note",
+   "title": "Version 1.30.0 of the ant CLI adds ant apply, which creates and updates agents, environments, skills, memory stores, and deployments fr…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-03T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-28T09:19:41Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:bd0c697c82",
+   "type": "release-note",
+   "title": "Per-message effort changes, in beta, are also available on Google Cloud for Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5, with th…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-03T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-28T09:19:41Z",
    "date_only": true
   },
   {
@@ -20149,7 +20205,20 @@
    "class": "official",
    "seen_at": "2026-12-01T21:19:19Z",
    "date_only": true
+  },
+  {
+   "id": "news:release-note:6a3f29c1cf",
+   "type": "release-note",
+   "title": "We’ve launched Claude Fable 5.1 (claude-fable-5-1), the successor to Claude Fable 5 for long-running agentic coding, knowledge work,…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-01T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-28T09:19:41Z",
+   "date_only": true
   }
  ],
- "updated_at": "2026-12-28T09:07:58Z"
+ "updated_at": "2026-12-28T09:19:57Z"
 }
