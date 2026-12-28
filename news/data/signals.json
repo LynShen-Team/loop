@@ -4154,6 +4154,23 @@
    }
   },
   {
+   "id": "news:discussion:20865ccf2c",
+   "type": "discussion",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T00:07:54Z",
+   "source_url": "https://news.ycombinator.com/item?id=51079731",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T02:44:31Z",
+   "metrics": {
+    "points": 70,
+    "comments": 19,
+    "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+   }
+  },
+  {
    "id": "news:discussion:7f927ea72b",
    "type": "discussion",
    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
@@ -4266,6 +4283,22 @@
    "metrics": {
     "replies": 20,
     "node": "openai"
+   }
+  },
+  {
+   "id": "news:discussion:d75c096cea",
+   "type": "discussion",
+   "title": "有没有什么允许写爬虫的模型？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T11:43:08Z",
+   "source_url": "https://www.v2ex.com/t/1267982",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-28T02:44:33Z",
+   "metrics": {
+    "replies": 22,
+    "node": "claude"
    }
   },
   {
@@ -20012,5 +20045,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T02:34:45Z"
+ "updated_at": "2026-12-28T02:44:48Z"
 }
