@@ -4143,6 +4143,30 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:ceb3906ab0",
+   "type": "release-note",
+   "title": "Decisions API: pplx-decider-flash-v1.2 removed from the model lists",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-28T16:04:37Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-28T16:04:38Z"
+  },
+  {
+   "id": "news:release-note:e553404c44",
+   "type": "release-note",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "provider": "google",
+   "published_at": "2026-12-28T16:00:00Z",
+   "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "google-ai-blog",
+   "class": "official",
+   "seen_at": "2026-12-28T16:04:30Z"
+  },
+  {
    "id": "news:discussion:3f632a33b1",
    "type": "discussion",
    "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
@@ -20289,5 +20313,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T15:49:43Z"
+ "updated_at": "2026-12-28T16:04:50Z"
 }
