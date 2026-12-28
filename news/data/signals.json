@@ -4154,6 +4154,39 @@
    }
   },
   {
+   "id": "news:discussion:642eafce8e",
+   "type": "discussion",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T02:32:15Z",
+   "source_url": "https://news.ycombinator.com/item?id=51080837",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T03:19:24Z",
+   "metrics": {
+    "points": 87,
+    "comments": 19,
+    "link": "https://twitter.com/addyosmani/status/2137276318526148657"
+   }
+  },
+  {
+   "id": "news:discussion:977e167074",
+   "type": "discussion",
+   "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T01:15:14Z",
+   "source_url": "https://www.v2ex.com/t/1268042",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-28T03:19:24Z",
+   "metrics": {
+    "replies": 20,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:18e22f9064",
    "type": "discussion",
    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
@@ -20062,5 +20095,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T03:04:44Z"
+ "updated_at": "2026-12-28T03:19:39Z"
 }
