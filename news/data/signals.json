@@ -4184,6 +4184,23 @@
    "seen_at": "2026-12-28T20:34:37Z"
   },
   {
+   "id": "news:discussion:838c957713",
+   "type": "discussion",
+   "title": "The Mind of a DeepSeek Engineer",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T19:51:59Z",
+   "source_url": "https://news.ycombinator.com/item?id=51093131",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T21:49:28Z",
+   "metrics": {
+    "points": 74,
+    "comments": 20,
+    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   }
+  },
+  {
    "id": "news:sdk-release:b051025f57",
    "type": "sdk-release",
    "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
@@ -20476,5 +20493,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T21:34:54Z"
+ "updated_at": "2026-12-28T21:49:45Z"
 }
