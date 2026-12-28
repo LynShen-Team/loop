@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:4ce8cccf74",
+   "type": "discussion",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T18:06:20Z",
+   "source_url": "https://news.ycombinator.com/item?id=51091536",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T20:04:48Z",
+   "metrics": {
+    "points": 68,
+    "comments": 11,
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   }
+  },
+  {
    "id": "news:release-note:b9577f941b",
    "type": "release-note",
    "title": "Orchestrator API: amazon/ergo-1.0 is not available with zero data retention",
@@ -20406,5 +20423,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T19:49:43Z"
+ "updated_at": "2026-12-28T20:05:05Z"
 }
