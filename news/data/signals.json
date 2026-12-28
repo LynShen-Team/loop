@@ -4149,6 +4149,22 @@
    "seen_at": "2026-12-28T04:49:32Z"
   },
   {
+   "id": "news:discussion:6ee7aefb70",
+   "type": "discussion",
+   "title": "Anthropic 公司的这群人到底有什么毛病",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T03:00:48Z",
+   "source_url": "https://www.v2ex.com/t/1268114",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-28T06:04:25Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:discussion:31598523b1",
    "type": "discussion",
    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -20107,5 +20123,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T05:49:57Z"
+ "updated_at": "2026-12-28T06:04:50Z"
 }
