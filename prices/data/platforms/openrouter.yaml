@@ -274,15 +274,6 @@ models:
         cache_write_long: 30
         cache_write_long_ttl: 1h
         cache_read: 1.5
-      - tier: batch
-        currency: USD
-        input: 7.5
-        output: 37.5
-        cache_write: 9.375
-        cache_write_long: 15
-        cache_write_long_ttl: 1h
-        cache_read: 0.75
-        note: Batch variant anthropic/claude-opus-4.1:batch.
     sources:
       pricing: https://openrouter.ai/anthropic/claude-opus-4.1
     verified: 2026-12-28
