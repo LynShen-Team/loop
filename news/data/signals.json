@@ -4155,6 +4155,23 @@
    "seen_at": "2026-12-28T20:49:33Z"
   },
   {
+   "id": "news:discussion:4f58ec6342",
+   "type": "discussion",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T20:39:57Z",
+   "source_url": "https://news.ycombinator.com/item?id=51093899",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T22:49:26Z",
+   "metrics": {
+    "points": 85,
+    "comments": 7,
+    "link": "https://edison-land.github.io/fraude/?lang=en"
+   }
+  },
+  {
    "id": "news:discussion:2a5e17febd",
    "type": "discussion",
    "title": "Check if Claude's trojan ran on your device",
@@ -20517,5 +20534,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T22:34:36Z"
+ "updated_at": "2026-12-28T22:49:44Z"
 }
