@@ -4155,6 +4155,23 @@
    "seen_at": "2026-12-28T20:49:33Z"
   },
   {
+   "id": "news:discussion:2a5e17febd",
+   "type": "discussion",
+   "title": "Check if Claude's trojan ran on your device",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T20:36:56Z",
+   "source_url": "https://news.ycombinator.com/item?id=51093851",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T21:19:48Z",
+   "metrics": {
+    "points": 103,
+    "comments": 16,
+    "link": "https://github.com/LayoutXML/Umber-Finch-check"
+   }
+  },
+  {
    "id": "news:article:fad98e4e63",
    "type": "article",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -20459,5 +20476,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T21:04:42Z"
+ "updated_at": "2026-12-28T21:20:06Z"
 }
