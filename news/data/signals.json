@@ -8676,6 +8676,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:aa71096a0c",
+   "type": "release-note",
+   "title": "Delete several models at once in the console",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-17T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-28T16:49:34Z",
+   "date_only": true
+  },
+  {
    "id": "news:discussion:542b56fc33",
    "type": "discussion",
    "title": "New Mistral Model",
@@ -9316,6 +9329,19 @@
    "source": "together-changelog",
    "class": "official",
    "seen_at": "2026-12-17T14:34:33Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:0e5f3ed31e",
+   "type": "release-note",
+   "title": "Post-training: longer context for Nemotron 3.5 Super VL",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-16T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-28T16:49:34Z",
    "date_only": true
   },
   {
@@ -20325,5 +20351,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T16:34:46Z"
+ "updated_at": "2026-12-28T16:49:39Z"
 }
