@@ -4137,6 +4137,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:2945a562c4",
+   "type": "discussion",
+   "title": "有点志气，不用 Claude？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T05:34:52Z",
+   "source_url": "https://www.v2ex.com/t/1268169",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-28T07:19:32Z",
+   "metrics": {
+    "replies": 27,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:release-note:66a24a6dc8",
    "type": "release-note",
    "title": "DeepSeek V4.1 Flash 1214 supports up to 393,216 output tokens",
@@ -20123,5 +20139,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T07:04:40Z"
+ "updated_at": "2026-12-28T07:19:53Z"
 }
