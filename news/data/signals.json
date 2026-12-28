@@ -4661,6 +4661,30 @@
    "seen_at": "2026-12-27T07:34:41Z"
   },
   {
+   "id": "news:sdk-release:8387944031",
+   "type": "sdk-release",
+   "title": "@ai-sdk/zai@1.0.15",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T00:26:37Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%401.0.15",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-28T22:19:36Z"
+  },
+  {
+   "id": "news:sdk-release:12a9a80cec",
+   "type": "sdk-release",
+   "title": "@ai-sdk/xai@2.0.107",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-27T00:26:35Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%402.0.107",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-28T22:19:36Z"
+  },
+  {
    "id": "news:sdk-release:7b0a2aac2b",
    "type": "sdk-release",
    "title": "@ai-sdk/workflow-harness@1.0.227",
@@ -20493,5 +20517,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T22:04:40Z"
+ "updated_at": "2026-12-28T22:19:44Z"
 }
