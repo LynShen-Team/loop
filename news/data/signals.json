@@ -4179,6 +4179,18 @@
    "seen_at": "2026-12-28T16:04:30Z"
   },
   {
+   "id": "news:release-note:11026fee72",
+   "type": "release-note",
+   "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+   "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region.",
+   "provider": "amazon-bedrock",
+   "published_at": "2026-12-28T15:00:00Z",
+   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+   "source": "aws-whats-new",
+   "class": "official",
+   "seen_at": "2026-12-28T17:04:30Z"
+  },
+  {
    "id": "news:discussion:3f632a33b1",
    "type": "discussion",
    "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
@@ -4192,6 +4204,23 @@
    "metrics": {
     "points": 81,
     "comments": 8,
+    "link": "https://twitter.com/centendwiz/status/2137249654743941211"
+   }
+  },
+  {
+   "id": "news:discussion:834671e475",
+   "type": "discussion",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T12:36:17Z",
+   "source_url": "https://news.ycombinator.com/item?id=51086611",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-28T17:04:24Z",
+   "metrics": {
+    "points": 833,
+    "comments": 249,
     "link": "https://twitter.com/centendwiz/status/2137249654743941211"
    }
   },
@@ -20351,5 +20380,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-28T16:49:39Z"
+ "updated_at": "2026-12-28T17:05:00Z"
 }
