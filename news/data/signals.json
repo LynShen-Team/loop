@@ -4167,6 +4167,23 @@
    "seen_at": "2026-12-29T21:04:34Z"
   },
   {
+   "id": "news:discussion:3e35484122",
+   "type": "discussion",
+   "title": "Trust in Claude Is Eroding",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T20:46:58Z",
+   "source_url": "https://news.ycombinator.com/item?id=51109718",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T21:49:25Z",
+   "metrics": {
+    "points": 60,
+    "comments": 14,
+    "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding"
+   }
+  },
+  {
    "id": "news:discussion:4c82b3d0b0",
    "type": "discussion",
    "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
@@ -21036,5 +21053,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T21:34:43Z"
+ "updated_at": "2026-12-29T21:49:44Z"
 }
