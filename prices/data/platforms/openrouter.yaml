@@ -1170,9 +1170,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.045
-        output: 0.075
-        cache_read: 0.022
+        input: 0.083
+        output: 0.139
+        cache_read: 0.042
     sources:
       pricing: https://openrouter.ai/google/gemma-4-31b-it
     verified: 2026-12-29
