@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:bc9e516f81",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow-harness@1.0.229",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T23:46:55Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.229",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-29T23:49:33Z"
+  },
+  {
    "id": "news:release-note:27e37dc3d8",
    "type": "release-note",
    "title": "Orchestrator API: \"5m\" cache lifetime on Anthropic models, and \"30m\" deprecated there",
@@ -4499,6 +4511,18 @@
    "source": "qbitai",
    "class": "media",
    "seen_at": "2026-12-29T06:04:34Z"
+  },
+  {
+   "id": "news:sdk-release:7b9f802cdb",
+   "type": "sdk-release",
+   "title": "@ai-sdk/workflow-harness@1.0.228",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T02:19:16Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.228",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-29T23:49:33Z"
   },
   {
    "id": "news:sdk-release:0b3a3ff107",
@@ -21077,5 +21101,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T23:34:44Z"
+ "updated_at": "2026-12-29T23:49:38Z"
 }
