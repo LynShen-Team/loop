@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:60cb86d31c",
+   "type": "discussion",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T14:16:35Z",
+   "source_url": "https://news.ycombinator.com/item?id=51104011",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T14:34:29Z",
+   "metrics": {
+    "points": 70,
+    "comments": 24,
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   }
+  },
+  {
    "id": "news:article:92740a1bca",
    "type": "article",
    "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -4182,6 +4199,18 @@
    "source": "the-verge-ai",
    "class": "media",
    "seen_at": "2026-12-29T11:34:35Z"
+  },
+  {
+   "id": "news:article:6753fae356",
+   "type": "article",
+   "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+   "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+   "provider": null,
+   "published_at": "2026-12-29T07:58:20Z",
+   "source_url": "https://www.qbitai.com/2026/12/520043.html",
+   "source": "qbitai",
+   "class": "media",
+   "seen_at": "2026-12-29T14:34:44Z"
   },
   {
    "id": "news:discussion:8561cac9e1",
@@ -20750,5 +20779,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T14:20:03Z"
+ "updated_at": "2026-12-29T14:34:46Z"
 }
