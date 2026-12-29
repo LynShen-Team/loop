@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:0b3a3ff107",
+   "type": "sdk-release",
+   "title": "langchain-core==1.9.8",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T02:04:14Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-29T02:04:33Z"
+  },
+  {
    "id": "news:article:0d6d0e82a9",
    "type": "article",
    "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
@@ -4201,6 +4213,23 @@
    }
   },
   {
+   "id": "news:discussion:1e7bceaf07",
+   "type": "discussion",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T20:36:56Z",
+   "source_url": "https://news.ycombinator.com/item?id=51093851",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T02:04:26Z",
+   "metrics": {
+    "points": 690,
+    "comments": 236,
+    "link": "https://github.com/LayoutXML/Umber-Finch-check"
+   }
+  },
+  {
    "id": "news:article:fad98e4e63",
    "type": "article",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -4227,6 +4256,23 @@
     "points": 74,
     "comments": 20,
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+   }
+  },
+  {
+   "id": "news:discussion:fa13117a33",
+   "type": "discussion",
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T18:51:26Z",
+   "source_url": "https://news.ycombinator.com/item?id=51092266",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T02:04:26Z",
+   "metrics": {
+    "points": 61,
+    "comments": 14,
+    "link": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/"
    }
   },
   {
@@ -7101,6 +7147,18 @@
    "source": "langchain-releases",
    "class": "official",
    "seen_at": "2026-12-26T22:49:31Z"
+  },
+  {
+   "id": "news:sdk-release:90a1ecdf7b",
+   "type": "sdk-release",
+   "title": "langchain-anthropic==1.9.2",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-21T06:51:37Z",
+   "source_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+   "source": "langchain-releases",
+   "class": "official",
+   "seen_at": "2026-12-29T02:04:33Z"
   },
   {
    "id": "news:sdk-release:09a7606a73",
@@ -20546,5 +20604,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T01:49:52Z"
+ "updated_at": "2026-12-29T02:04:40Z"
 }
