@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:cf78bbc1ec",
+   "type": "release-note",
+   "title": "Orchestrator API: the request size limit is 128 MiB",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-29T21:04:32Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T21:04:34Z"
+  },
+  {
    "id": "news:discussion:929ca741b4",
    "type": "discussion",
    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
@@ -20961,5 +20973,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T20:49:42Z"
+ "updated_at": "2026-12-29T21:04:49Z"
 }
