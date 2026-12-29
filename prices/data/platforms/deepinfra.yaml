@@ -943,7 +943,7 @@ models:
   - id: tencent/Hy4-flash
     name: Hy4-flash
     canonical: tencent/hy4-flash
-    status: active
+    status: deprecated
     context_window: 1048576
     prices:
       - currency: USD
@@ -953,7 +953,7 @@ models:
     sources:
       pricing: https://deepinfra.com/tencent/Hy4-flash
     verified: 2026-12-29
-    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp8."
+    notes: "Prices from the DeepInfra model list API (cents per token, converted to USD per 1M tokens); cache_read = input price x the API cached-input rate. Quantization: fp8. DeepInfra marks it deprecated on 2027-01-05, replaced by tencent/Hy4.1-flash."
 
   - id: zai-org/GLM-4.6
     name: GLM-4.6
