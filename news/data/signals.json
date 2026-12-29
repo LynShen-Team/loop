@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:28730fc34e",
+   "type": "discussion",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T15:45:09Z",
+   "source_url": "https://news.ycombinator.com/item?id=51105330",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T16:49:25Z",
+   "metrics": {
+    "points": 78,
+    "comments": 19,
+    "link": "https://github.com/simeronAI/marlin"
+   }
+  },
+  {
    "id": "news:discussion:652f96c302",
    "type": "discussion",
    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
@@ -4506,6 +4523,19 @@
    "source": "google-ai-blog",
    "class": "official",
    "seen_at": "2026-12-28T16:04:30Z"
+  },
+  {
+   "id": "news:release-note:dd42255f6f",
+   "type": "release-note",
+   "title": "Fine-tuning files are deleted after 90 days without use",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-28T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T16:49:35Z",
+   "date_only": true
   },
   {
    "id": "news:release-note:11026fee72",
@@ -20813,5 +20843,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T16:35:03Z"
+ "updated_at": "2026-12-29T16:49:42Z"
 }
