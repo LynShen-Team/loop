@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:9b3444d6d3",
+   "type": "discussion",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T11:12:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=51101985",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T12:34:28Z",
+   "metrics": {
+    "points": 72,
+    "comments": 31,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   }
+  },
+  {
    "id": "news:article:ad154b4bb9",
    "type": "article",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -20687,5 +20704,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T12:19:43Z"
+ "updated_at": "2026-12-29T12:34:44Z"
 }
