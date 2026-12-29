@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:054863677b",
+   "type": "sdk-release",
+   "title": "b13806",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T21:29:28Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-29T21:34:36Z"
+  },
+  {
    "id": "news:release-note:cf78bbc1ec",
    "type": "release-note",
    "title": "Orchestrator API: the request size limit is 128 MiB",
@@ -4185,6 +4197,23 @@
    "metrics": {
     "points": 69,
     "comments": 32,
+    "link": "https://osano.ai/words/anthropic-is-evil"
+   }
+  },
+  {
+   "id": "news:discussion:9e3676c682",
+   "type": "discussion",
+   "title": "Why Anthropic is a bad company",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T18:35:08Z",
+   "source_url": "https://news.ycombinator.com/item?id=51107845",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T21:34:25Z",
+   "metrics": {
+    "points": 469,
+    "comments": 194,
     "link": "https://osano.ai/words/anthropic-is-evil"
    }
   },
@@ -4236,6 +4265,23 @@
    "metrics": {
     "points": 67,
     "comments": 6,
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
+   }
+  },
+  {
+   "id": "news:discussion:efdd7390d8",
+   "type": "discussion",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T15:18:47Z",
+   "source_url": "https://news.ycombinator.com/item?id=51104907",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T21:34:25Z",
+   "metrics": {
+    "points": 168,
+    "comments": 25,
     "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
    }
   },
@@ -20990,5 +21036,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T21:19:37Z"
+ "updated_at": "2026-12-29T21:34:43Z"
 }
