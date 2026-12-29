@@ -20647,7 +20647,33 @@
    "class": "official",
    "seen_at": "2026-12-28T09:19:41Z",
    "date_only": true
+  },
+  {
+   "id": "news:release-note:1662dd5baf",
+   "type": "release-note",
+   "title": "Prompt cache reads on Claude Fable 5.1 and Claude Mythos 5.1 cost $0.25 USD per million tokens: 0.025x the base input price, compared with…",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-01T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-29T09:34:29Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:d5745773ba",
+   "type": "release-note",
+   "title": "On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren’t supported and return a 400 error.",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-09-01T15:59:59Z",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "source": "anthropic-release-notes",
+   "class": "official",
+   "seen_at": "2026-12-29T09:34:29Z",
+   "date_only": true
   }
  ],
- "updated_at": "2026-12-29T09:19:43Z"
+ "updated_at": "2026-12-29T09:34:42Z"
 }
