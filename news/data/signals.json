@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:27e37dc3d8",
+   "type": "release-note",
+   "title": "Orchestrator API: \"5m\" cache lifetime on Anthropic models, and \"30m\" deprecated there",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-29T23:19:26Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T23:19:27Z"
+  },
+  {
    "id": "news:release-note:801f4bc844",
    "type": "release-note",
    "title": "Muse Spark Open Ultra-fast (preview)",
@@ -21065,5 +21077,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T23:04:42Z"
+ "updated_at": "2026-12-29T23:19:40Z"
 }
