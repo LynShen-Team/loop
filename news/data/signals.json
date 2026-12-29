@@ -4702,6 +4702,23 @@
    }
   },
   {
+   "id": "news:discussion:e28f0f2402",
+   "type": "discussion",
+   "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-28T03:56:36Z",
+   "source_url": "https://news.ycombinator.com/item?id=51081563",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T19:04:46Z",
+   "metrics": {
+    "points": 60,
+    "comments": 35,
+    "link": "https://twitter.com/mgrczyk/status/2136614860826067238"
+   }
+  },
+  {
    "id": "news:discussion:6ee7aefb70",
    "type": "discussion",
    "title": "Anthropic 公司的这群人到底有什么毛病",
@@ -8591,6 +8608,19 @@
    "date_only": true
   },
   {
+   "id": "news:release-note:5e01a00e86",
+   "type": "release-note",
+   "title": "More HIPAA-eligible serverless models",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-18T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T19:04:38Z",
+   "date_only": true
+  },
+  {
    "id": "news:release-note:f2c09df4bb",
    "type": "release-note",
    "title": "Agent API: multi-agent runs",
@@ -9193,6 +9223,19 @@
    "source": "together-changelog",
    "class": "official",
    "seen_at": "2026-12-28T16:49:34Z",
+   "date_only": true
+  },
+  {
+   "id": "news:release-note:07bc98ba91",
+   "type": "release-note",
+   "title": "More geo-specific inference models",
+   "summary": null,
+   "provider": "together",
+   "published_at": "2026-12-17T15:59:59Z",
+   "source_url": "https://docs.together.ai/docs/changelog",
+   "source": "together-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T19:04:38Z",
    "date_only": true
   },
   {
@@ -20884,5 +20927,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T18:49:44Z"
+ "updated_at": "2026-12-29T19:04:46Z"
 }
