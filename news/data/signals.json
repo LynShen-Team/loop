@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:652f96c302",
+   "type": "discussion",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T14:26:54Z",
+   "source_url": "https://news.ycombinator.com/item?id=51104148",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T15:34:27Z",
+   "metrics": {
+    "points": 68,
+    "comments": 13,
+    "link": "https://twitter.com/dennisivy11/status/2137618379943084101"
+   }
+  },
+  {
    "id": "news:discussion:60cb86d31c",
    "type": "discussion",
    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
@@ -20796,5 +20813,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T15:20:01Z"
+ "updated_at": "2026-12-29T15:34:43Z"
 }
