@@ -3793,9 +3793,9 @@ models:
       output: [text]
     prices:
       - currency: USD
-        input: 0.62
-        output: 2.42
-        cache_read: 0.14
+        input: 0.065
+        output: 5.2
+        cache_read: 0.055
     sources:
       pricing: https://openrouter.ai/z-ai/glm-5.2
     verified: 2026-12-29
