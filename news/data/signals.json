@@ -4143,6 +4143,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:801f4bc844",
+   "type": "release-note",
+   "title": "Muse Spark Open Ultra-fast (preview)",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-29T22:49:51Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-29T22:49:52Z"
+  },
+  {
    "id": "news:sdk-release:054863677b",
    "type": "sdk-release",
    "title": "b13806",
@@ -21053,5 +21065,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T22:34:42Z"
+ "updated_at": "2026-12-29T22:50:02Z"
 }
