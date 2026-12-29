@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:929ca741b4",
+   "type": "discussion",
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T18:35:08Z",
+   "source_url": "https://news.ycombinator.com/item?id=51107845",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T19:13:12Z",
+   "metrics": {
+    "points": 69,
+    "comments": 32,
+    "link": "https://osano.ai/words/anthropic-is-evil"
+   }
+  },
+  {
    "id": "news:discussion:28730fc34e",
    "type": "discussion",
    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -20927,5 +20944,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T19:04:46Z"
+ "updated_at": "2026-12-29T19:13:31Z"
 }
