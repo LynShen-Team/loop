@@ -4155,6 +4155,23 @@
    "seen_at": "2026-12-29T02:04:33Z"
   },
   {
+   "id": "news:discussion:94738cafe7",
+   "type": "discussion",
+   "title": "Removing a fraud prevention test from Claude",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T01:18:53Z",
+   "source_url": "https://news.ycombinator.com/item?id=51097445",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T02:34:28Z",
+   "metrics": {
+    "points": 78,
+    "comments": 40,
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   }
+  },
+  {
    "id": "news:article:0d6d0e82a9",
    "type": "article",
    "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
@@ -20604,5 +20621,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T02:19:41Z"
+ "updated_at": "2026-12-29T02:34:44Z"
 }
