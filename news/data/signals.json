@@ -4201,6 +4201,23 @@
    "seen_at": "2026-12-29T11:34:35Z"
   },
   {
+   "id": "news:discussion:a364dd1361",
+   "type": "discussion",
+   "title": "Anthropic has lost the plot",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-29T10:49:54Z",
+   "source_url": "https://news.ycombinator.com/item?id=51101800",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-29T15:19:47Z",
+   "metrics": {
+    "points": 67,
+    "comments": 6,
+    "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+   }
+  },
+  {
    "id": "news:article:6753fae356",
    "type": "article",
    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
@@ -20779,5 +20796,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T15:04:41Z"
+ "updated_at": "2026-12-29T15:20:01Z"
 }
