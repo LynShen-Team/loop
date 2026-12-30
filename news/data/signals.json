@@ -4193,6 +4193,22 @@
    }
   },
   {
+   "id": "news:discussion:1c0063c381",
+   "type": "discussion",
+   "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T02:12:57Z",
+   "source_url": "https://www.v2ex.com/t/1268680",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-30T11:19:25Z",
+   "metrics": {
+    "replies": 21,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:discussion:0a1db9fe06",
    "type": "discussion",
    "title": "ChatGPT is not your friend",
@@ -21212,5 +21228,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T11:04:40Z"
+ "updated_at": "2026-12-30T11:19:41Z"
 }
