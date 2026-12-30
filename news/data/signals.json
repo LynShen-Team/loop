@@ -4160,6 +4160,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:1126b0091e",
+   "type": "discussion",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T18:09:34Z",
+   "source_url": "https://news.ycombinator.com/item?id=51121955",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-30T19:19:26Z",
+   "metrics": {
+    "points": 70,
+    "comments": 28,
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+   }
+  },
+  {
    "id": "news:article:1252d00982",
    "type": "article",
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -21222,5 +21239,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T19:05:09Z"
+ "updated_at": "2026-12-30T19:19:43Z"
 }
