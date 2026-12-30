@@ -2,6 +2,23 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:alibaba/qwenimage35",
+   "canon": "qwenimage35",
+   "name": "qwen-image-3-5",
+   "provider": "alibaba",
+   "status": "confirmed",
+   "first_seen": "2026-12-30T07:34:19Z",
+   "confirmed_at": "2026-12-30T07:34:19Z",
+   "sources": [
+    {
+     "source": "alibaba-new-models",
+     "class": "official",
+     "url": "https://help.aliyun.com/zh/model-studio/newly-released-models.md",
+     "seen_at": "2026-12-30T07:34:19Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:mistral/codestral2405md",
    "canon": "codestral2405md",
    "name": "codestral-24-05.md",
@@ -21179,5 +21196,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T07:25:22Z"
+ "updated_at": "2026-12-30T07:34:39Z"
 }
