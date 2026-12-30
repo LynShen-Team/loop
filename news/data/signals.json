@@ -4166,6 +4166,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:26b55d290c",
+   "type": "release-note",
+   "title": "Orchestrator API: Create Response accepts request bodies up to 499 MiB",
+   "summary": null,
+   "provider": "perplexity",
+   "published_at": "2026-12-30T21:34:27Z",
+   "source_url": "https://docs.perplexity.ai/changelog/changelog",
+   "source": "perplexity-changelog",
+   "class": "official",
+   "seen_at": "2026-12-30T21:34:28Z"
+  },
+  {
    "id": "news:sdk-release:119540f00f",
    "type": "sdk-release",
    "title": "v7.83.0",
@@ -4225,6 +4237,23 @@
    "metrics": {
     "points": 70,
     "comments": 28,
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+   }
+  },
+  {
+   "id": "news:discussion:4acf692a7a",
+   "type": "discussion",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T18:09:34Z",
+   "source_url": "https://news.ycombinator.com/item?id=51121955",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-30T21:34:23Z",
+   "metrics": {
+    "points": 331,
+    "comments": 231,
     "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
    }
   },
@@ -21303,5 +21332,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T21:19:42Z"
+ "updated_at": "2026-12-30T21:34:39Z"
 }
