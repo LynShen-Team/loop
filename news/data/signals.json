@@ -5566,6 +5566,18 @@
    "seen_at": "2026-12-25T01:49:36Z"
   },
   {
+   "id": "news:sdk-release:0f7eff9cc7",
+   "type": "sdk-release",
+   "title": "v0.40.26",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-25T00:38:52Z",
+   "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "source": "ollama-releases",
+   "class": "official",
+   "seen_at": "2026-12-30T00:04:37Z"
+  },
+  {
    "id": "news:article:06ae7d5634",
    "type": "article",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -21101,5 +21113,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-29T23:49:38Z"
+ "updated_at": "2026-12-30T00:04:43Z"
 }
