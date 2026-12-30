@@ -4160,6 +4160,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:1d17a5cc75",
+   "type": "discussion",
+   "title": "GPT 额度大幅下降",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T07:46:38Z",
+   "source_url": "https://www.v2ex.com/t/1268809",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-30T09:19:24Z",
+   "metrics": {
+    "replies": 22,
+    "node": "openai"
+   }
+  },
+  {
    "id": "news:discussion:079bf8c753",
    "type": "discussion",
    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -21196,5 +21212,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T09:04:39Z"
+ "updated_at": "2026-12-30T09:19:40Z"
 }
