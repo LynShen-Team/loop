@@ -4172,6 +4172,23 @@
    "seen_at": "2026-12-30T14:49:34Z"
   },
   {
+   "id": "news:discussion:5301e5dbf6",
+   "type": "discussion",
+   "title": "Claude is refusing to do a ton of math now",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T12:10:02Z",
+   "source_url": "https://news.ycombinator.com/item?id=51117896",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-30T17:34:25Z",
+   "metrics": {
+    "points": 61,
+    "comments": 18,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+   }
+  },
+  {
    "id": "news:discussion:1d17a5cc75",
    "type": "discussion",
    "title": "GPT 额度大幅下降",
@@ -21205,5 +21222,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T17:19:41Z"
+ "updated_at": "2026-12-30T17:34:42Z"
 }
