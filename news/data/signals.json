@@ -4166,6 +4166,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:ab1abb9cc8",
+   "type": "sdk-release",
+   "title": "b13843",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T22:25:58Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2026-12-30T22:34:37Z"
+  },
+  {
    "id": "news:release-note:26b55d290c",
    "type": "release-note",
    "title": "Orchestrator API: Create Response accepts request bodies up to 499 MiB",
@@ -21332,5 +21344,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T22:19:41Z"
+ "updated_at": "2026-12-30T22:34:43Z"
 }
