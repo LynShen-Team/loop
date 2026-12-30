@@ -4143,6 +4143,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:079bf8c753",
+   "type": "discussion",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-30T04:39:27Z",
+   "source_url": "https://news.ycombinator.com/item?id=51114459",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-30T06:19:26Z",
+   "metrics": {
+    "points": 79,
+    "comments": 32,
+    "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+   }
+  },
+  {
    "id": "news:discussion:0a1db9fe06",
    "type": "discussion",
    "title": "ChatGPT is not your friend",
@@ -21162,5 +21179,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T06:04:43Z"
+ "updated_at": "2026-12-30T06:19:44Z"
 }
