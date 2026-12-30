@@ -1571,15 +1571,21 @@
    "canon": "gpt62cyber",
    "name": "gpt-6.2-cyber",
    "provider": "openai",
-   "status": "unconfirmed",
+   "status": "confirmed",
    "first_seen": "2026-12-21T21:25:42Z",
-   "confirmed_at": null,
+   "confirmed_at": "2026-12-30T20:52:45Z",
    "sources": [
     {
      "source": "openrouter-models",
      "class": "aggregator",
      "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
      "seen_at": "2026-12-21T21:25:42Z"
+    },
+    {
+     "source": "openai-python-releases",
+     "class": "official",
+     "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+     "seen_at": "2026-12-30T20:52:45Z"
     }
    ]
   },
@@ -4160,6 +4166,18 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:119540f00f",
+   "type": "sdk-release",
+   "title": "v7.83.0",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-30T20:55:05Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-30T21:04:29Z"
+  },
+  {
    "id": "news:discussion:61963c974f",
    "type": "discussion",
    "title": "Claude 5.6 now bans genealogical research",
@@ -6513,6 +6531,18 @@
     "replies": 20,
     "node": "claude"
    }
+  },
+  {
+   "id": "news:sdk-release:7f7dc6134b",
+   "type": "sdk-release",
+   "title": "v7.82.1",
+   "summary": null,
+   "provider": "openai",
+   "published_at": "2026-12-23T02:50:24Z",
+   "source_url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+   "source": "openai-node-releases",
+   "class": "official",
+   "seen_at": "2026-12-30T21:04:29Z"
   },
   {
    "id": "news:sdk-release:dc878a8e9e",
@@ -21273,5 +21303,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T20:49:42Z"
+ "updated_at": "2026-12-30T21:04:44Z"
 }
