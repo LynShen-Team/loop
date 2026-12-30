@@ -4160,6 +4160,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:1252d00982",
+   "type": "article",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+   "provider": null,
+   "published_at": "2026-12-30T14:28:47Z",
+   "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2026-12-30T14:49:34Z"
+  },
+  {
    "id": "news:discussion:1d17a5cc75",
    "type": "discussion",
    "title": "GPT 额度大幅下降",
@@ -21245,5 +21257,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-30T14:34:44Z"
+ "updated_at": "2026-12-30T14:49:42Z"
 }
