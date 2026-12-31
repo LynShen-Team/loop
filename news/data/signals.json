@@ -4172,6 +4172,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:b531aca78b",
+   "type": "discussion",
+   "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T01:47:00Z",
+   "source_url": "https://www.v2ex.com/t/1268945",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-31T03:19:23Z",
+   "metrics": {
+    "replies": 20,
+    "node": "claude"
+   }
+  },
+  {
    "id": "news:discussion:6ea233ba80",
    "type": "discussion",
    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -4395,6 +4411,22 @@
    "seen_at": "2026-12-30T11:19:25Z",
    "metrics": {
     "replies": 21,
+    "node": "claude"
+   }
+  },
+  {
+   "id": "news:discussion:d33bbaabfd",
+   "type": "discussion",
+   "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-30T01:33:49Z",
+   "source_url": "https://www.v2ex.com/t/1268653",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-31T03:19:23Z",
+   "metrics": {
+    "replies": 20,
     "node": "claude"
    }
   },
@@ -21395,5 +21427,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T03:04:42Z"
+ "updated_at": "2026-12-31T03:19:38Z"
 }
