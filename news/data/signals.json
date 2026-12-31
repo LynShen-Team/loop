@@ -4195,6 +4195,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:132917a131",
+   "type": "discussion",
+   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T16:22:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=51134890",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T18:19:39Z",
+   "metrics": {
+    "points": 61,
+    "comments": 5,
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+   }
+  },
+  {
    "id": "news:discussion:93031a7b37",
    "type": "discussion",
    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
@@ -21634,5 +21651,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T18:04:35Z"
+ "updated_at": "2026-12-31T18:19:58Z"
 }
