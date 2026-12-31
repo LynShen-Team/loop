@@ -4195,6 +4195,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:d18afe7901",
+   "type": "discussion",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T19:00:34Z",
+   "source_url": "https://news.ycombinator.com/item?id=51137223",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T19:19:23Z",
+   "metrics": {
+    "points": 83,
+    "comments": 9,
+    "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
+   }
+  },
+  {
    "id": "news:discussion:132917a131",
    "type": "discussion",
    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
@@ -21663,5 +21680,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T19:04:43Z"
+ "updated_at": "2026-12-31T19:19:37Z"
 }
