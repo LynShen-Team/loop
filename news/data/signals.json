@@ -4212,6 +4212,23 @@
    }
   },
   {
+   "id": "news:discussion:01f227df26",
+   "type": "discussion",
+   "title": "Kimi 3.2 Flash (332B)",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T13:13:51Z",
+   "source_url": "https://news.ycombinator.com/item?id=51132311",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T15:49:26Z",
+   "metrics": {
+    "points": 61,
+    "comments": 24,
+    "link": "https://twitter.com/casper_hansen_/status/2138353458055131327"
+   }
+  },
+  {
    "id": "news:discussion:93fc128d04",
    "type": "discussion",
    "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
@@ -21596,5 +21613,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T15:34:41Z"
+ "updated_at": "2026-12-31T15:49:43Z"
 }
