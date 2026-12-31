@@ -4246,6 +4246,18 @@
  ],
  "posts": [
   {
+   "id": "news:release-note:99a45b17ee",
+   "type": "release-note",
+   "title": "Upcoming Serverless Training deprecation: DeepSeek V4.1 Flash 1017",
+   "summary": null,
+   "provider": "fireworks",
+   "published_at": "2026-12-31T23:34:30Z",
+   "source_url": "https://docs.fireworks.ai/updates/changelog",
+   "source": "fireworks-changelog",
+   "class": "official",
+   "seen_at": "2026-12-31T23:34:32Z"
+  },
+  {
    "id": "news:discussion:16c2278da3",
    "type": "discussion",
    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
@@ -21818,5 +21830,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T23:20:02Z"
+ "updated_at": "2026-12-31T23:34:38Z"
 }
