@@ -2,6 +2,57 @@
  "version": 1,
  "models": [
   {
+   "id": "news:new-model:xai/grok5beta",
+   "canon": "grok5beta",
+   "name": "grok-5-beta",
+   "provider": "xai",
+   "status": "confirmed",
+   "first_seen": "2026-12-31T21:04:16Z",
+   "confirmed_at": "2026-12-31T21:04:16Z",
+   "sources": [
+    {
+     "source": "xai-models-page",
+     "class": "official",
+     "url": "https://docs.x.ai/docs/models.md",
+     "seen_at": "2026-12-31T21:04:16Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:xai/grok5betamd",
+   "canon": "grok5betamd",
+   "name": "grok-5-beta.md",
+   "provider": "xai",
+   "status": "confirmed",
+   "first_seen": "2026-12-31T21:04:14Z",
+   "confirmed_at": "2026-12-31T21:04:14Z",
+   "sources": [
+    {
+     "source": "xai-docs-index",
+     "class": "official",
+     "url": "https://docs.x.ai/llms.txt",
+     "seen_at": "2026-12-31T21:04:14Z"
+    }
+   ]
+  },
+  {
+   "id": "news:new-model:xai/grok5",
+   "canon": "grok5",
+   "name": "Grok 5",
+   "provider": "xai",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-31T20:43:39Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "hacker-news",
+     "class": "forum",
+     "url": "https://news.ycombinator.com/item?id=51138528",
+     "seen_at": "2026-12-31T20:43:39Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:alibaba/qwenimage35",
    "canon": "qwenimage35",
    "name": "qwen-image-3-5",
@@ -4217,6 +4268,23 @@
    "source": "vercel-ai-releases",
    "class": "official",
    "seen_at": "2026-12-31T20:49:45Z"
+  },
+  {
+   "id": "news:discussion:93826a5374",
+   "type": "discussion",
+   "title": "Grok 5",
+   "summary": null,
+   "provider": "xai",
+   "published_at": "2026-12-31T20:43:39Z",
+   "source_url": "https://news.ycombinator.com/item?id=51138528",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T21:04:20Z",
+   "metrics": {
+    "points": 82,
+    "comments": 35,
+    "link": "https://spacexsi.com/news/grok-5"
+   }
   },
   {
    "id": "news:discussion:d18afe7901",
@@ -21721,5 +21789,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T20:49:51Z"
+ "updated_at": "2026-12-31T21:04:38Z"
 }
