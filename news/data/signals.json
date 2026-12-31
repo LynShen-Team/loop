@@ -4246,6 +4246,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:16c2278da3",
+   "type": "discussion",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T21:12:35Z",
+   "source_url": "https://news.ycombinator.com/item?id=51138850",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T22:04:26Z",
+   "metrics": {
+    "points": 62,
+    "comments": 29,
+    "link": "https://twitter.com/thdxr/status/2138493207973376212"
+   }
+  },
+  {
    "id": "news:sdk-release:1354b387fd",
    "type": "sdk-release",
    "title": "@ai-sdk/harness-opencode@2.0.18",
@@ -21789,5 +21806,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T21:49:40Z"
+ "updated_at": "2026-12-31T22:04:40Z"
 }
