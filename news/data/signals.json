@@ -4172,6 +4172,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:6ea233ba80",
+   "type": "discussion",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T01:14:32Z",
+   "source_url": "https://news.ycombinator.com/item?id=51127182",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T02:49:22Z",
+   "metrics": {
+    "points": 68,
+    "comments": 11,
+    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+   }
+  },
+  {
    "id": "news:article:90fa36d63d",
    "type": "article",
    "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
@@ -21378,5 +21395,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T02:34:42Z"
+ "updated_at": "2026-12-31T02:49:36Z"
 }
