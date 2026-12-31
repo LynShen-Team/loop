@@ -4172,6 +4172,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:303bb4a091",
+   "type": "discussion",
+   "title": "Request Your Claude Data",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T04:22:03Z",
+   "source_url": "https://news.ycombinator.com/item?id=51128612",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T05:34:33Z",
+   "metrics": {
+    "points": 84,
+    "comments": 1,
+    "link": "https://declauding.org/"
+   }
+  },
+  {
    "id": "news:discussion:b531aca78b",
    "type": "discussion",
    "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
@@ -21427,5 +21444,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T05:19:39Z"
+ "updated_at": "2026-12-31T05:34:49Z"
 }
