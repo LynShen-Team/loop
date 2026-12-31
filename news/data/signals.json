@@ -4172,6 +4172,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:e043ed06c4",
+   "type": "discussion",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T05:56:02Z",
+   "source_url": "https://news.ycombinator.com/item?id=51129158",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T06:34:26Z",
+   "metrics": {
+    "points": 100,
+    "comments": 17,
+    "link": "https://www.hallattorneys.com/dockets/anthropic"
+   }
+  },
+  {
    "id": "news:discussion:303bb4a091",
    "type": "discussion",
    "title": "Request Your Claude Data",
@@ -21444,5 +21461,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T06:19:55Z"
+ "updated_at": "2026-12-31T06:34:40Z"
 }
