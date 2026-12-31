@@ -3836,6 +3836,23 @@
    ]
   },
   {
+   "id": "news:new-model:zhipu/glm54tee",
+   "canon": "glm54tee",
+   "name": "glm-5.4:tee",
+   "provider": "zhipu",
+   "status": "unconfirmed",
+   "first_seen": "2026-12-02T04:47:16Z",
+   "confirmed_at": null,
+   "sources": [
+    {
+     "source": "openrouter-models",
+     "class": "aggregator",
+     "url": "https://openrouter.ai/z-ai/glm-5.4:tee",
+     "seen_at": "2026-12-02T04:47:16Z"
+    }
+   ]
+  },
+  {
    "id": "news:new-model:moonshot/kimik31protee",
    "canon": "kimik31protee",
    "name": "kimi-k3.1-pro:tee",
@@ -4177,6 +4194,23 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:discussion:91487dc4f9",
+   "type": "discussion",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T15:01:25Z",
+   "source_url": "https://news.ycombinator.com/item?id=51133672",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T15:34:23Z",
+   "metrics": {
+    "points": 129,
+    "comments": 43,
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+   }
+  },
   {
    "id": "news:discussion:93fc128d04",
    "type": "discussion",
@@ -21562,5 +21596,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T15:19:45Z"
+ "updated_at": "2026-12-31T15:34:41Z"
 }
