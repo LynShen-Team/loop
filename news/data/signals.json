@@ -4229,6 +4229,23 @@
    }
   },
   {
+   "id": "news:discussion:bffeaad937",
+   "type": "discussion",
+   "title": "Claude Sift Beacon Evidence",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T16:22:24Z",
+   "source_url": "https://news.ycombinator.com/item?id=51134890",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T19:49:22Z",
+   "metrics": {
+    "points": 210,
+    "comments": 458,
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   }
+  },
+  {
    "id": "news:discussion:93031a7b37",
    "type": "discussion",
    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
@@ -21680,5 +21697,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T19:34:56Z"
+ "updated_at": "2026-12-31T19:49:38Z"
 }
