@@ -1661,6 +1661,12 @@
      "class": "aggregator",
      "url": "https://models.dev/",
      "seen_at": "2026-12-21T19:49:21Z"
+    },
+    {
+     "source": "v2ex",
+     "class": "forum",
+     "url": "https://www.v2ex.com/t/1268737",
+     "seen_at": "2026-12-30T04:29:29Z"
     }
    ]
   },
@@ -4341,6 +4347,22 @@
     "points": 79,
     "comments": 32,
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+   }
+  },
+  {
+   "id": "news:discussion:ba58eeeee9",
+   "type": "discussion",
+   "title": "Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-30T04:29:29Z",
+   "source_url": "https://www.v2ex.com/t/1268737",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2026-12-31T02:19:31Z",
+   "metrics": {
+    "replies": 43,
+    "node": "create"
    }
   },
   {
@@ -21356,5 +21378,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T02:04:49Z"
+ "updated_at": "2026-12-31T02:19:46Z"
 }
