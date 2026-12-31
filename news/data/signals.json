@@ -4229,6 +4229,23 @@
    }
   },
   {
+   "id": "news:discussion:83f5c7bcd8",
+   "type": "discussion",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T13:49:01Z",
+   "source_url": "https://news.ycombinator.com/item?id=51132673",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2026-12-31T17:49:21Z",
+   "metrics": {
+    "points": 61,
+    "comments": 14,
+    "link": "https://claude-safety-audit.hambonethewise.workers.dev"
+   }
+  },
+  {
    "id": "news:discussion:01f227df26",
    "type": "discussion",
    "title": "Kimi 3.2 Flash (332B)",
@@ -21617,5 +21634,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T17:34:40Z"
+ "updated_at": "2026-12-31T17:49:35Z"
 }
