@@ -4195,6 +4195,30 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:1354b387fd",
+   "type": "sdk-release",
+   "title": "@ai-sdk/harness-opencode@2.0.18",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T20:44:47Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fharness-opencode%402.0.18",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-31T20:49:45Z"
+  },
+  {
+   "id": "news:sdk-release:544c5ba23f",
+   "type": "sdk-release",
+   "title": "@ai-sdk/deepgram@3.1.74",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T20:43:45Z",
+   "source_url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fdeepgram%403.1.74",
+   "source": "vercel-ai-releases",
+   "class": "official",
+   "seen_at": "2026-12-31T20:49:45Z"
+  },
+  {
    "id": "news:discussion:d18afe7901",
    "type": "discussion",
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -21697,5 +21721,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T20:34:40Z"
+ "updated_at": "2026-12-31T20:49:51Z"
 }
