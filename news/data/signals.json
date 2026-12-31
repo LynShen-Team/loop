@@ -4178,6 +4178,22 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:93fc128d04",
+   "type": "discussion",
+   "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2026-12-31T11:12:50Z",
+   "source_url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+   "source": "devto",
+   "class": "forum",
+   "seen_at": "2026-12-31T14:34:27Z",
+   "metrics": {
+    "reactions": 30,
+    "comments": 8
+   }
+  },
+  {
    "id": "news:discussion:0361d0edfa",
    "type": "discussion",
    "title": "Claude Sift Beacon Evidence",
@@ -21512,5 +21528,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2026-12-31T14:19:36Z"
+ "updated_at": "2026-12-31T14:34:40Z"
 }
