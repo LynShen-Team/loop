@@ -49,6 +49,12 @@
      "class": "forum",
      "url": "https://news.ycombinator.com/item?id=51138528",
      "seen_at": "2026-12-31T20:43:39Z"
+    },
+    {
+     "source": "v2ex",
+     "class": "forum",
+     "url": "https://www.v2ex.com/t/1269213",
+     "seen_at": "2027-01-01T02:48:42Z"
     }
    ]
   },
@@ -4245,6 +4251,22 @@
   }
  ],
  "posts": [
+  {
+   "id": "news:discussion:e3297d695e",
+   "type": "discussion",
+   "title": "Grok 5 开启测试",
+   "summary": null,
+   "provider": "xai",
+   "published_at": "2027-01-01T02:48:42Z",
+   "source_url": "https://www.v2ex.com/t/1269213",
+   "source": "v2ex",
+   "class": "forum",
+   "seen_at": "2027-01-01T08:49:27Z",
+   "metrics": {
+    "replies": 20,
+    "node": "programmer"
+   }
+  },
   {
    "id": "news:discussion:4991a15afd",
    "type": "discussion",
@@ -21972,5 +21994,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-01T08:34:37Z"
+ "updated_at": "2027-01-01T08:49:45Z"
 }
