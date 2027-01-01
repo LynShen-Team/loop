@@ -4264,6 +4264,23 @@
    "seen_at": "2027-01-01T17:04:31Z"
   },
   {
+   "id": "news:discussion:5d5cbfead6",
+   "type": "discussion",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-01T16:38:30Z",
+   "source_url": "https://news.ycombinator.com/item?id=51148557",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-01T18:34:23Z",
+   "metrics": {
+    "points": 71,
+    "comments": 22,
+    "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+   }
+  },
+  {
    "id": "news:discussion:d0ef10e72a",
    "type": "discussion",
    "title": "Tell HN: You can't ever change your Anthropic email",
@@ -22017,5 +22034,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-01T18:20:00Z"
+ "updated_at": "2027-01-01T18:34:37Z"
 }
