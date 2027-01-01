@@ -4246,6 +4246,52 @@
  ],
  "posts": [
   {
+   "id": "news:sdk-release:9efa004dd4",
+   "type": "sdk-release",
+   "title": "b13877",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-01T00:12:12Z",
+   "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+   "source": "llama-cpp-releases",
+   "class": "official",
+   "seen_at": "2027-01-01T02:04:29Z"
+  },
+  {
+   "id": "news:discussion:4aafb220a5",
+   "type": "discussion",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "summary": null,
+   "provider": null,
+   "published_at": "2026-12-31T23:58:38Z",
+   "source_url": "https://news.ycombinator.com/item?id=51140488",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-01T02:04:17Z",
+   "metrics": {
+    "points": 64,
+    "comments": 70,
+    "link": "https://news.ycombinator.com/item?id=51140488"
+   }
+  },
+  {
+   "id": "news:discussion:27940d89a4",
+   "type": "discussion",
+   "title": "Grok 5 and River-1-Base",
+   "summary": null,
+   "provider": "xai",
+   "published_at": "2026-12-31T23:40:31Z",
+   "source_url": "https://news.ycombinator.com/item?id=51140320",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-01T02:04:17Z",
+   "metrics": {
+    "points": 60,
+    "comments": 5,
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+   }
+  },
+  {
    "id": "news:release-note:99a45b17ee",
    "type": "release-note",
    "title": "Upcoming Serverless Training deprecation: DeepSeek V4.1 Flash 1017",
@@ -21875,5 +21921,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-01T01:52:11Z"
+ "updated_at": "2027-01-01T02:04:35Z"
 }
