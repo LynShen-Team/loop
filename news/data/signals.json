@@ -22003,46 +22003,7 @@
    "class": "official",
    "seen_at": "2026-12-28T09:19:41Z",
    "date_only": true
-  },
-  {
-   "id": "news:release-note:61b6cfd2b9",
-   "type": "release-note",
-   "title": "Lyria 3.5 generally available (GA)",
-   "summary": null,
-   "provider": "google",
-   "published_at": "2026-09-03T15:59:59Z",
-   "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
-   "source": "google-gemini-changelog",
-   "class": "official",
-   "seen_at": "2026-12-01T21:19:19Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:6f24651f8f",
-   "type": "release-note",
-   "title": "Version 1.30.0 of the ant CLI adds ant apply, which creates and updates agents, environments, skills, memory stores, and deployments fr…",
-   "summary": null,
-   "provider": "anthropic",
-   "published_at": "2026-09-03T15:59:59Z",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "source": "anthropic-release-notes",
-   "class": "official",
-   "seen_at": "2026-12-28T09:19:41Z",
-   "date_only": true
-  },
-  {
-   "id": "news:release-note:bd0c697c82",
-   "type": "release-note",
-   "title": "Per-message effort changes, in beta, are also available on Google Cloud for Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5, with th…",
-   "summary": null,
-   "provider": "anthropic",
-   "published_at": "2026-09-03T15:59:59Z",
-   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "source": "anthropic-release-notes",
-   "class": "official",
-   "seen_at": "2026-12-28T09:19:41Z",
-   "date_only": true
   }
  ],
- "updated_at": "2027-01-01T15:49:39Z"
+ "updated_at": "2027-01-01T16:04:38Z"
 }
