@@ -4252,6 +4252,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:2f135a6bb2",
+   "type": "article",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "provider": null,
+   "published_at": "2027-01-01T16:56:47Z",
+   "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "the-verge-ai",
+   "class": "media",
+   "seen_at": "2027-01-01T17:04:31Z"
+  },
+  {
    "id": "news:discussion:d0ef10e72a",
    "type": "discussion",
    "title": "Tell HN: You can't ever change your Anthropic email",
@@ -22005,5 +22017,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-01T16:49:47Z"
+ "updated_at": "2027-01-01T17:04:36Z"
 }
