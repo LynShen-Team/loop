@@ -4246,6 +4246,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:4991a15afd",
+   "type": "discussion",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "summary": null,
+   "provider": "anthropic",
+   "published_at": "2027-01-01T02:27:19Z",
+   "source_url": "https://news.ycombinator.com/item?id=51141956",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-01T05:04:46Z",
+   "metrics": {
+    "points": 60,
+    "comments": 5,
+    "link": "https://pathguided.com/reports/workhorses"
+   }
+  },
+  {
    "id": "news:sdk-release:9efa004dd4",
    "type": "sdk-release",
    "title": "b13877",
@@ -21955,5 +21972,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-01T04:49:58Z"
+ "updated_at": "2027-01-01T05:05:00Z"
 }
