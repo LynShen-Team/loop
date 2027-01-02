@@ -4276,6 +4276,23 @@
    "seen_at": "2027-01-02T04:19:33Z"
   },
   {
+   "id": "news:discussion:9a87a32272",
+   "type": "discussion",
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-01T21:44:14Z",
+   "source_url": "https://news.ycombinator.com/item?id=51152617",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-02T08:04:50Z",
+   "metrics": {
+    "points": 62,
+    "comments": 8,
+    "link": "https://spacexsi.com/legal/terms-of-service"
+   }
+  },
+  {
    "id": "news:discussion:6fe426404c",
    "type": "discussion",
    "title": "SpaceX takes ownership of all inputs to Grok",
@@ -22104,5 +22121,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-02T07:49:40Z"
+ "updated_at": "2027-01-02T08:05:05Z"
 }
