@@ -4252,6 +4252,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:f08f6ae62e",
+   "type": "discussion",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-02T11:58:16Z",
+   "source_url": "https://news.ycombinator.com/item?id=51159124",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-02T13:04:26Z",
+   "metrics": {
+    "points": 75,
+    "comments": 45,
+    "link": "https://data.pewdiepie.com/"
+   }
+  },
+  {
    "id": "news:article:733f5e6a42",
    "type": "article",
    "title": "2026 in LLMs: The year of tools in a loop",
@@ -22121,5 +22138,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-02T12:49:36Z"
+ "updated_at": "2027-01-02T13:04:39Z"
 }
