@@ -12,23 +12,22 @@ Copilot Pro+ $39 USD 3,900 3,100 7,000
 Copilot Max $100 USD 10,000 10,000 20,000
 Limited to 2000 completions per month on Copilot Free.
 Copilot Chat skills in IDEs.1 (Not available in Copilot Free).
-Claude Haiku 4.5
+Claude Haiku 4.52
 Claude Haiku 5.5
 Claude Opus 4.8
 Claude Opus 5.5
-Claude Fable 52
-Claude Fable 5.12
-Claude Fable 5.22
+Claude Opus 5.63
+Claude Fable 5.13
+Claude Fable 5.23
 Claude Sonnet 4.6
 Claude Sonnet 5
 Claude Sonnet 5.5
-Gemini 3.8 Flash
-Gemini 4 Argon
+Claude Sonnet 5.6
 Gemini 4 Carbon
 Gemini 4 Hydrogen
 Gemini 4 Neon
 GPT-5.3-Codex
-GPT-5.4 nano3
+GPT-5.4 nano4
 GPT-5.6 Luna
 GPT-5.6 Sol
 GPT-6 Astra
@@ -38,11 +37,10 @@ GPT-6.1 Sol
 GPT-6.1 Terra
 GPT-6.2 Astra
 GPT-6.2 Sol
+GPT-6.3 Astra
 Grok 4.5
-Grok 4.6
 Grok 4.7
-Kimi K3
-MAI-Code-1.1-Flash
+Kimi K3.1 Pro
 MAI Code 2
 MAI Code 2 Flash
 Through GitHub Enterprise Cloud: Copilot access has a $0 seat cost for users with a GitHub Enterprise Cloud license.
@@ -56,19 +54,18 @@ Claude Haiku 4.5
 Claude Haiku 5.5
 Claude Opus 4.8
 Claude Opus 5.5
-Claude Fable 52
-Claude Fable 5.12
-Claude Fable 5.22
+Claude Opus 5.63
+Claude Fable 5.13
+Claude Fable 5.23
 Claude Sonnet 4.6
 Claude Sonnet 5
 Claude Sonnet 5.5
-Gemini 3.8 Flash
-Gemini 4 Argon
+Claude Sonnet 5.6
 Gemini 4 Carbon
 Gemini 4 Hydrogen
 Gemini 4 Neon
 GPT-5.3-Codex
-GPT-5.4 nano3
+GPT-5.4 nano4
 GPT-5.6 Luna
 GPT-5.6 Sol
 GPT-6 Astra
@@ -78,13 +75,13 @@ GPT-6.1 Sol
 GPT-6.1 Terra
 GPT-6.2 Astra
 GPT-6.2 Sol
+GPT-6.3 Astra
 Grok 4.5
-Grok 4.6
 Grok 4.7
-Kimi K3
-MAI-Code-1.1-Flash
+Kimi K3.1 Pro
 MAI Code 2
 MAI Code 2 Flash
 Copilot Chat skills in IDEs is available in Visual Studio Code and Visual Studio. ↩ ↩2
-When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontie …
+Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans. ↩
+When Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, check your model policy settings or contact …
 GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2

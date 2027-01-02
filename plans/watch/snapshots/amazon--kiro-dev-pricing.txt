@@ -1,7 +1,7 @@
 Free trial: when you first upgrade to Pro, you’ll get the rest of the month free, plus 500 trial credits to use within 12 months.
 $0
 50 credits
-and Claude Sonnet 4.5
+Claude Sonnet 4.5 and Claude Haiku 4.5, plus open-weight models
 $20
 1,000 credits
 Add-on credits ($0.04/credit)
@@ -19,7 +19,7 @@ $20 per seat / month
 500 included credits / seat / month
 $0.04 per additional credit
 Administrators can create pools of Kiro credits, purchase credit pooling seats at $20/seat/month, and assign 2 or more seats to a credit pool. Each seat adds 500 included credits per month to the pool. Admins can purchase add-on credits at $0.04 per credit. All seat holders in a pool share the available credits.
-Kiro offers flexible pricing tiers designed around how developers use Kiro. New users can start with the perpetual Kiro Free tier, which includes 50 credits per month. The Free Tier includes access to open weight models and Claude Sonnet 4.5, with limits. You can upgrade to paid tiers ranging from Pro ($20/month), Pro+ ($40/month), Pro Max ($100/month), to Power ($200/month) for increased capacity …
+Kiro offers flexible pricing tiers designed around how developers use Kiro. New users can start with the perpetual Kiro Free tier, which includes 50 credits per month. The Free Tier includes access to open weight models, Claude Sonnet 4.5, and Claude Haiku 4.5, with limits. You can upgrade to paid tiers ranging from Pro ($20/month), Pro+ ($40/month), Pro Max ($100/month), to Power ($200/month) for …
 By default, your prompts are processed by Auto, an agent that uses a mix of different frontier models, combined with specialized models that are experts in specific tasks, intent detection, caching, and other techniques to give you a better balance of quality, latency, and costs. You can also choose a specific model, including OpenAI's GPT-5.6 (Sol, Terra, and Luna), Anthropic's Claude models (Opu …
 The first time you upgrade from Kiro Free to Pro, the rest of that month is free, and you get 500 trial credits to use within 12 months. Plan fees and credits are prorated to the second, so you get plan credits for the time left in the month, and your first bill arrives on the 1st of the following month. Trial credits are used after you run out of plan credits. Upgrading to a paid subscription req …
 A credit is a unit of work in response to user prompts. Simple prompts can consume less than 1 credit. More complex prompts, such as executing a spec task, typically cost more than 1 credit. Additionally, different models consume credits at different rates, with a prompt executed via Sonnet 4.6 costing more credits than executing it with Auto. For example, a given task that consumes X credits to e …

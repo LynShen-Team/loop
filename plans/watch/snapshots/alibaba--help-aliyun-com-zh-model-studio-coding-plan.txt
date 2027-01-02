@@ -1,4 +1,4 @@
-更新时间：2026-12-04 07:00:25
+更新时间：2026-12-31 05:41:51
 Lite 套餐自 2026 年 3 月 20 日 00:00:00（UTC+08:00）起停止新购（详见公告）；4 月 13 日 18:00:00（UTC+08:00）起停止续费与升级（详见公告）。
 推荐模型：qwen3.7-plus（支持图片理解）、qwen3.6-plus（支持图片理解）、kimi-k2.5（支持图片理解）、glm-5、MiniMax-M2.5
 更多模型：qwen3.5-plus（支持图片理解）
@@ -12,6 +12,7 @@ Lite 套餐自 2026 年 3 月 20 日 00:00:00（UTC+08:00）起停止新购（�
 每周额度：每周一 00:00:00（UTC+08:00）重置。
 每月额度：在下一个月订阅日的 00:00:00 (UTC+08:00) 重置。
 OpenAI 兼容协议：https://coding.dashscope.aliyuncs.com/v1
+Coding Plan 的 API Key 和 Base URL 与百炼按量计费的 API Key（sk- 开头）和 Base URL（https://dashscope.aliyuncs.com/compatible-mode/v1）不互通，请勿混用。
 数据使用授权：使用 Coding Plan 期间，模型输入以及模型生成的内容将用于服务改进与模型优化。停止使用 Coding Plan 服务可终止后续数据授权，但终止授权的范围不涵盖已授权使用的 Coding Plan 数据。详细条款请参见阿里云百炼服务协议第 5.2 条。
 首次续费为什么没有 5 折优惠？
 首次续费 5 折活动已于 2026 年 4 月 1 日 00:00:00（UTC+08:00）结束，当前续费价格以下单页为准。
@@ -30,7 +31,6 @@ GLM-5.4
 智谱新一代旗舰大语言模型，以约 750B 参数实现 2–3T 级智能水平
 Wan3.0-Video
 Qwen-Image-3.0-Pro
-HappyHorse-1.1-T2V
 Qwen3-TTS-Flash
 Cosyvoice-V3-Flash
 个人版上线、团队版降价；千问3.8-Max首发发尝鲜
@@ -41,13 +41,11 @@ Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
 国内短信简单易用，安全可靠，秒级触达，全球覆盖200+国家和地区。
-100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
 提供一站式管理容器应用的 K8s 服务
-阿里云百炼 Qwen-Audio-3.1-Live 实时语音模型上线
-云数据库 RDS PostgreSQL 版发布 Ontology V2.0
+阿里云百炼 HappyShrimp-2.0 音乐生成模型发布
+Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 MiniMax-H3：一键部署，即刻创作
 通过计算巢快速部署 MiniMax H3 全模态视频创作环境。
-Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 即刻拥有 DeepSeek-V4-Pro
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
@@ -62,7 +60,7 @@ Qwen4-Max：百万上下文，重塑专业生产力
 产品新客免费试用，最长12个月
 Token Plan 39元起，节省计划低至 4.5 折
 万小智 AI 建站低至 15元/月
-万镜一刻，视频创作低至59元/月
+万镜一刻，视频创作低至79元首月
 0 代码专业建站，无忧落地极速上线
 一句话做分析，99 元开启经营洞察
 覆盖90%+业务场景，专享组合折扣价
