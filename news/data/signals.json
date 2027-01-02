@@ -4252,6 +4252,23 @@
  ],
  "posts": [
   {
+   "id": "news:discussion:b1d8714bf4",
+   "type": "discussion",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-02T15:07:19Z",
+   "source_url": "https://news.ycombinator.com/item?id=51160796",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-02T17:34:20Z",
+   "metrics": {
+    "points": 60,
+    "comments": 22,
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+   }
+  },
+  {
    "id": "news:discussion:f08f6ae62e",
    "type": "discussion",
    "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
@@ -22138,5 +22155,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-02T17:19:38Z"
+ "updated_at": "2027-01-02T17:34:39Z"
 }
