@@ -4252,6 +4252,18 @@
  ],
  "posts": [
   {
+   "id": "news:article:733f5e6a42",
+   "type": "article",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "summary": "2026 was an extraordinary year for LLMs.",
+   "provider": null,
+   "published_at": "2027-01-01T23:58:18Z",
+   "source_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "simon-willison",
+   "class": "media",
+   "seen_at": "2027-01-02T01:19:50Z"
+  },
+  {
    "id": "news:discussion:6fe426404c",
    "type": "discussion",
    "title": "SpaceX takes ownership of all inputs to Grok",
@@ -4266,6 +4278,23 @@
     "points": 86,
     "comments": 18,
     "link": "https://twitter.com/Senerman/status/2138786177440219534"
+   }
+  },
+  {
+   "id": "news:discussion:26669d8ad5",
+   "type": "discussion",
+   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+   "summary": null,
+   "provider": null,
+   "published_at": "2027-01-01T17:20:37Z",
+   "source_url": "https://news.ycombinator.com/item?id=51149095",
+   "source": "hacker-news",
+   "class": "forum",
+   "seen_at": "2027-01-02T01:19:42Z",
+   "metrics": {
+    "points": 60,
+    "comments": 12,
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
    }
   },
   {
@@ -22051,5 +22080,5 @@
    "date_only": true
   }
  ],
- "updated_at": "2027-01-02T01:05:10Z"
+ "updated_at": "2027-01-02T01:20:00Z"
 }
