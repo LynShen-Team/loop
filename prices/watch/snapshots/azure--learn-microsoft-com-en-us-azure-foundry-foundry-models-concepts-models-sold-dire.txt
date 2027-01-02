@@ -1,4 +1,5 @@
-GPT-6.2 series NEW gpt-6.2-astra, NEW gpt-6.2-sol
+GPT-6.3 series NEW gpt-6.3-astra
+GPT-6.2 series gpt-6.2-astra, NEW gpt-6.2-sol
 GPT-6.1 series gpt-6.1-sol, NEW gpt-6.1-terra
 GPT-6 series gpt-6-astra, NEW gpt-6-luna, gpt-6-sol
 GPT-5.6 series gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna
@@ -31,6 +32,12 @@ gpt-chat-latest (2026-05-05)
 - Functions, tools, and parallel tool calling. 128,000
 Input: 111,616
 Output: 16,384 16,384 August 2025
+GPT-6.3
+gpt-6.3-astra (2026-12-11) - Reasoning
+- Full summary of capabilities. 1,050,000
+Input: 922,000
+Output: 128,000 128,000 May 2026
+At launch, Microsoft Foundry accepts only text and images for gpt-6.3-astra but not audio or video. The model itself supports text, images, and audio input. To handle video input, the Responses API extracts the audio track and samples image frames, then sends both to the model.
 GPT-6.2
 gpt-6.2-astra (2026-11-17) - Reasoning
 - Full summary of capabilities. 1,050,000
@@ -431,9 +438,9 @@ FLUX.1-Kontext-pro Image generation
 FLUX-1.1-pro Image generation
 - BFL service provider API: <resource-name>/providers/blackforestlabs/v1/flux-pro-1.1?api-version=preview - Input: text (5,000 tokens and 1 image)
 i,ii Support for multiple reference images is available for FLUX.2 [pro] (Preview) and FLUX.2 [flex] (Preview) by using the API, but not in the playground.
-Cohere-parse-v5
-Cohere-rerank-v5-pro
-Cohere-rerank-v5-fast
+Cohere-parse-v5 image-to-text - Input: images, tables, and forms
+Cohere-rerank-v5-pro text classification (rerank) - Input: text
+Cohere-rerank-v5-fast text classification (rerank) - Input: text
 Cohere-rerank-v4.0-pro text classification (rerank) - Input: text
 Cohere-rerank-v4.0-fast text classification (rerank) - Input: text
 Cohere-command-a-plus-05-2026
@@ -441,9 +448,9 @@ Cohere-command-a-plus-05-2026
 - Output: text (64,000 tokens)
 Cohere-command-a chat-completion - Input: text (131,072 tokens)
 - Output: text (8,182 tokens)
-Cohere-Embed-V5-Fast
+Cohere-Embed-V5-Fast embeddings - Input: text, images, fused text + image
 - Output: Vector (2048, 1536, 1024, 768, 512, 256 dim.)
-Cohere-Embed-V5-Pro
+Cohere-Embed-V5-Pro embeddings - Input: text, images, fused text + image
 - Output: Vector (2048, 1536, 1024, 768, 512, 256 dim.)
 embed-v-4-0 embeddings - Input: text (512 tokens) and images (2MM pixels)
 - Output: Vector (256, 512, 1024, 1536 dim.)

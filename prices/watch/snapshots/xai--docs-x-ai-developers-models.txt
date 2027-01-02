@@ -1,12 +1,15 @@
-Grok 4.7
-Image Quality Model Retirement (Nov 2, 2026)
-Model Retirement (May 15, 2026)
-Meet grok-4.7
-Grok 4.7
-grok-4.7
-500k tokens
-$2.00 / 1M tokens
-$6.00 / 1M tokens
+Grok 5Beta
+Meet Grok 5
+GROK 5
+50% off
+grok-5-beta
+576k tokens
+List price $2.00, beta price $1.00 / 1M tokens
+$2.00
+$1.00 / 1M tokens
+List price $6.00, beta price $3.00 / 1M tokens
+$6.00
+$3.00 / 1M tokens
 $0.08 / min
 $15.00 / 1M chars
 $0.10 / hour
@@ -15,13 +18,13 @@ Image · 1K / 2K
 $0.02 / image
 Video · 480p / 720p / 1080p
 $0.02 / sec
-Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For everything else, including code, use Grok 4.7. It is the most capable model we’ve built.
-Grok 4.7
-Image 2.0
-Video 1.5
+Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For text, reasoning, and code, use Grok 4.7 — or Grok 5 Beta if your team has beta access.
+Code Grok 4.7
+Chat Grok 4.7
+Images Image 2.0
+Videos Video 1.5
 logprobs and top_logprobs are not supported by models grok-4.20 and newer. These fields will be silently ignored if set.
 Maximum image size: 25 MiB per image
 Minimum image size: both width and height at least 8 pixels, and at least 512 pixels in total (for example, 16×32 or 23×23)
 Image URLs must use https://, be publicly reachable and download within 5 seconds
 The knowledge cut-off date of Grok 4.7 is May 2026.
-Last updated: December 7, 2026

@@ -1,45 +1,69 @@
 A rate with a context-length range, such as `(≤272k)`, changes when the input is above that range. A single value applies at every context length.
 For information on AI content watermarking and detection under Article 50 of the EU AI Act, see [AI Content Marking & Detection](https://www.perplexity.ai/hub/legal/ai-content-marking-detection).
+> `anthropic/claude-opus-4-5` and `anthropic/claude-sonnet-4-5` are deprecated. They sunset on January 22, 2027, and are not available from that date. If you call one of these models, change to a different model before that date.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Cache write (\$/1M) | Service tiers | Docs |
 > | `anthropic/claude-fable-5-2` | 8.00 | 40.00 | 0.20 | 10.00 | — | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-5-6` | 4.00 | 20.00 | 0.20 | 5.00 | — | [Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview) |
 > | `anthropic/claude-opus-5-5` | 4.00 | 20.00 | 0.20 | 5.00 | — | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-5` | 5.00 | 25.00 | 0.50 | 6.25 | — | [Claude Opus 5](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-sonnet-5-6` | 2.00 | 10.00 | 0.10 | 2.50 | — | [Claude Sonnet 5.6](https://platform.claude.com/docs/en/models/sonnet-5-6/overview) |
 > | `anthropic/claude-sonnet-5-5` | 2.00 | 10.00 | 0.10 | 2.50 | — | [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) |
+> | `anthropic/claude-sonnet-5` | 2.00 | 10.00 | 0.20 | 2.50 | — | [Claude Sonnet 5](https://platform.claude.com/docs/en/about-claude/models/overview) |
 > | `anthropic/claude-haiku-5-5` | 0.10 (≤100k) 0.50 (>100k) | 0.50 (≤100k) 2.50 (>100k) | 0.01 (≤100k) 0.05 (>100k) | 0.125 (≤100k) 0.625 (>100k) | — | [Claude Haiku 5.5](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-4-8` | 5.00 | 25.00 | 0.50 | 6.25 | — | [Claude Opus 4.8](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-4-7` | 5.00 | 25.00 | 0.50 | 6.25 | — | [Claude Opus 4.7](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-4-6` | 5.00 | 25.00 | 0.50 | 6.25 | — | [Claude Opus 4.6](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-opus-4-5` | 5.00 | 25.00 | 0.50 | 6.25 | — | [Claude Opus 4.5](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-sonnet-4-6` | 3.00 | 15.00 | 0.30 | 3.75 | — | [Claude Sonnet 4.6](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-sonnet-4-5` | 3.00 | 15.00 | 0.30 | 3.75 | — | [Claude Sonnet 4.5](https://platform.claude.com/docs/en/about-claude/models/overview) |
+> | `anthropic/claude-haiku-4-5` | 1.00 | 5.00 | 0.10 | 1.25 | — | [Claude Haiku 4.5](https://platform.claude.com/docs/en/about-claude/models/overview) |
 > > `max_output_tokens` is optional for all models, including Anthropic models. When omitted, each generation can produce up to 128,000 output tokens, capped by the model's supported limit. Set it to impose a total output-token budget across the run. An effort level or saved profile with an explicit budget still supplies that budget.
-> Claude Fable 5.2 requires non-Zero Data Retention (non-ZDR) model access. Contact [api@perplexity.ai](mailto:api@perplexity.ai) to request access.
-> OpenAI shuts down `gpt-5`, `gpt-5-mini`, and `gpt-5-nano` on December 11, 2026. See [OpenAI deprecations](https://developers.openai.com/api/docs/deprecations). If you call `openai/gpt-5`, `openai/gpt-5-mini`, or `openai/gpt-5-nano`, change to a different model before that date.
+> Claude Fable 5.2 and Claude Opus 5.6 require non-Zero Data Retention (non-ZDR) model access. Contact [api@perplexity.ai](mailto:api@perplexity.ai) to request access.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Cache write (\$/1M) | Service tiers | Docs |
-> | `openai/gpt-6.2-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 95% off input | 2.50 (≤272k) 5.00 (>272k) | `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
-> | `openai/gpt-6.2-astra` | 8.00 (≤272k) 16.00 (>272k) | 40.00 (≤272k) 60.00 (>272k) | 95% off input | 10.00 (≤272k) 20.00 (>272k) | `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
-> | `openai/gpt-6.1-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 95% off input | 2.50 (≤272k) 5.00 (>272k) | `flex`, `priority` | [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) |
-> | `openai/gpt-6-astra` | 10.00 (≤272k) 20.00 (>272k) | 50.00 (≤272k) 75.00 (>272k) | 90% off input | 12.50 (≤272k) 25.00 (>272k) | `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
-> | `openai/gpt-6-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 90% off input | 2.50 (≤272k) 5.00 (>272k) | `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
-> | `openai/gpt-6-luna` | 0.10 (≤272k) 0.20 (>272k) | 0.50 (≤272k) 0.75 (>272k) | 90% off input | 0.125 (≤272k) 0.25 (>272k) | `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
-> | `openai/gpt-5.6-sol` | 5.00 (≤272k) 10.00 (>272k) | 30.00 (≤272k) 45.00 (>272k) | 90% off input | 6.25 (≤272k) 12.50 (>272k) | `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
-> | `openai/gpt-5.6-terra` | 2.00 (≤272k) 4.00 (>272k) | 12.00 (≤272k) 18.00 (>272k) | 90% off input | 2.50 (≤272k) 5.00 (>272k) | `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
-> | `openai/gpt-5.6-luna` | 0.20 (≤272k) 0.40 (>272k) | 1.20 (≤272k) 1.80 (>272k) | 90% off input | 0.25 (≤272k) 0.50 (>272k) | `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
-> | `openai/gpt-5.5` | 5.00 (≤272k) 10.00 (>272k) | 30.00 (≤272k) 45.00 (>272k) | 90% off input | — | `flex`, `priority` | [GPT-5.5](https://developers.openai.com/api/docs/models/gpt-5.5) |
-> For GPT-6.2 Sol and GPT-6.2 Astra, the calculator below estimates input and output costs, treating all input tokens as uncached. For tokens read from or written to the cache, use the corresponding cache rate in the table instead of the input rate.
-> > Gemini 4 Argon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, and Gemini 3.6, 3.7, and 3.8 Flash.
+> | `openai/gpt-6.3-astra` | 8.00 (≤272k) 16.00 (>272k) | 40.00 (≤272k) 60.00 (>272k) | 95% off input | 10.00 (≤272k) 20.00 (>272k) | `fast`, `flex`, `priority` Flex requests return HTTP 400. | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-6.2-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 95% off input | 2.50 (≤272k) 5.00 (>272k) | `fast`, `flex`, `priority` Flex requests return HTTP 400. | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-6.2-astra` | 8.00 (≤272k) 16.00 (>272k) | 40.00 (≤272k) 60.00 (>272k) | 95% off input | 10.00 (≤272k) 20.00 (>272k) | `fast`, `flex`, `priority` Flex requests return HTTP 400. | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-6.1-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 95% off input | 2.50 (≤272k) 5.00 (>272k) | `fast`, `flex`, `priority` | [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) |
+> | `openai/gpt-6.1-terra` | 1.00 (≤272k) 2.00 (>272k) | 5.00 (≤272k) 7.50 (>272k) | 95% off input | 1.25 (≤272k) 2.50 (>272k) | `fast`, `flex`, `priority` | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) |
+> | `openai/gpt-6-astra` | 10.00 (≤272k) 20.00 (>272k) | 50.00 (≤272k) 75.00 (>272k) | 90% off input | 12.50 (≤272k) 25.00 (>272k) | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-6-sol` | 2.00 (≤272k) 4.00 (>272k) | 10.00 (≤272k) 15.00 (>272k) | 90% off input | 2.50 (≤272k) 5.00 (>272k) | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-6-luna` | 0.10 (≤272k) 0.20 (>272k) | 0.50 (≤272k) 0.75 (>272k) | 90% off input | 0.125 (≤272k) 0.25 (>272k) | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.6-sol` | 5.00 (≤272k) 10.00 (>272k) | 30.00 (≤272k) 45.00 (>272k) | 90% off input | 6.25 (≤272k) 12.50 (>272k) | `fast`, `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
+> | `openai/gpt-5.6-terra` | 2.00 (≤272k) 4.00 (>272k) | 12.00 (≤272k) 18.00 (>272k) | 90% off input | 2.50 (≤272k) 5.00 (>272k) | `fast`, `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
+> | `openai/gpt-5.6-luna` | 0.20 (≤272k) 0.40 (>272k) | 1.20 (≤272k) 1.80 (>272k) | 90% off input | 0.25 (≤272k) 0.50 (>272k) | `fast`, `flex`, `priority` | [GPT-5.6](https://openai.com/index/gpt-5-6/) |
+> | `openai/gpt-5.5` | 5.00 (≤272k) 10.00 (>272k) | 30.00 (≤272k) 45.00 (>272k) | 90% off input | — | `fast`, `flex`, `priority` | [GPT-5.5](https://developers.openai.com/api/docs/models/gpt-5.5) |
+> | `openai/gpt-5.4` | 2.50 (≤272k) 5.00 (>272k) | 15.00 (≤272k) 22.50 (>272k) | 90% off input | — | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.4-mini` | 0.75 | 4.50 | 90% off input | — | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.4-nano` | 0.20 | 1.25 | 90% off input | — | `fast`, `flex`, `priority` Fast and Priority requests use default processing and rates. | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.3-codex` | 3.50 | 28.00 | 90% off input | — | `fast`, `flex`, `priority` Flex requests return HTTP 400. | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.2` | 1.75 | 14.00 | 90% off input | — | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> | `openai/gpt-5.1` | 1.25 | 10.00 | 90% off input | — | `fast`, `flex`, `priority` | [OpenAI models](https://developers.openai.com/api/docs/models) |
+> For GPT-6.3 Astra, GPT-6.2 Sol, and GPT-6.2 Astra, the calculator below estimates input and output costs, treating all input tokens as uncached. For tokens read from or written to the cache, use the corresponding cache rate in the table instead of the input rate.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
-> | `google/gemini-4-argon` | 4.00 | 20.00 | 0.20 | Default only | [Gemini 4 Argon](https://ai.google.dev/gemini-api/docs/models/gemini-4-argon) |
-> | `google/gemini-4-carbon` | 4.00 | 20.00 | 0.20 | Default only | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
-> | `google/gemini-4-hydrogen` | 1.50 | 7.50 | 0.075 | — | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
-> | `google/gemini-4-neon` | 3.00 | 15.00 | 0.15 | Default only | [Gemini 4 Neon](https://aistudio.google.com/docs/models/gemini-4-neon) |
-> | `google/gemini-3.8-flash` | 0.75 | 3.75 | 0.075 | — | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
-> | `google/gemini-3.7-flash` | 0.75 | 3.75 | 0.075 | — | [Gemini 3.7 Flash](https://ai.google.dev/gemini-api/docs/models/gemini-3.7-flash) |
-> | `google/gemini-3.6-flash` | 1.50 | 7.50 | 0.15 | — | [Gemini 3.6 Flash](https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash) |
+> | `google/gemini-4-argon` | 4.00 | 20.00 | 0.20 | `flex` | [Gemini 4 Argon](https://ai.google.dev/gemini-api/docs/models/gemini-4-argon) |
+> | `google/gemini-4-carbon` | 4.00 | 20.00 | 0.20 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-helium` | 1.50 | 7.50 | 0.075 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-4-hydrogen` | 1.50 | 7.50 | 0.075 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-4-neon` | 3.00 | 15.00 | 0.15 | `flex` | [Gemini 4 Neon](https://aistudio.google.com/docs/models/gemini-4-neon) |
+> | `google/gemini-3.8-flash` | 0.75 | 3.75 | 0.075 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-3.7-flash` | 0.75 | 3.75 | 0.075 | `flex` | [Gemini 3.7 Flash](https://ai.google.dev/gemini-api/docs/models/gemini-3.7-flash) |
+> | `google/gemini-3.6-flash` | 1.50 | 7.50 | 0.15 | `flex` | [Gemini 3.6 Flash](https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash) |
+> | `google/gemini-3.5-flash` | 1.50 | 9.00 | 0.15 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-3.5-flash-lite` | 0.30 | 2.50 | 0.03 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-3.1-pro-preview` | 2.00 (≤200k) 4.00 (>200k) | 12.00 (≤200k) 18.00 (>200k) | 0.20 (≤200k) 0.40 (>200k) | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-3.1-flash-lite` | 0.25 | 1.50 | 0.025 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
+> | `google/gemini-3-flash-preview` | 0.50 | 3.00 | 0.05 | `flex` | [Gemini models](https://ai.google.dev/gemini-api/docs/models) |
 > The `google/gemini-3.8-flash` and `google/gemini-3.7-flash` rates apply through December 31, 2026. Reasoning tokens are billed at the output-token rate.
-> > Grok 4.7, 4.6, and 4.5.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Cache write (\$/1M) | Service tiers | Docs |
 > | `xai/grok-4.7` | 2.00 (\<200k) 4.00 (≥200k) | 6.00 (\<200k) 12.00 (≥200k) | 0.50 (\<200k) 1.00 (≥200k) | 2.00 (\<200k) 4.00 (≥200k) | — | [Grok 4.7](https://docs.x.ai/developers/models/grok-4.7) |
 > | `xai/grok-4.6` | 2.00 (\<200k) 4.00 (≥200k) | 6.00 (\<200k) 12.00 (≥200k) | 0.50 (\<200k) 1.00 (≥200k) | — | — | [Grok 4.6](https://docs.x.ai/developers/models/grok-4.6) |
 > | `xai/grok-4.5` | 2.00 (\<200k) 4.00 (≥200k) | 6.00 (\<200k) 12.00 (≥200k) | 0.30 (\<200k) 0.60 (≥200k) | — | — | [Grok 4.5](https://docs.x.ai/developers/models) |
-> > GLM 5.3 and GLM 5.3 Flash — Z.AI reasoning models.
+> | `xai/grok-4.3` | 1.25 (\<200k) 2.50 (≥200k) | 2.50 (\<200k) 5.00 (≥200k) | 0.20 (\<200k) 0.40 (≥200k) | — | — | [Grok 4.3](https://docs.x.ai/developers/models) |
+> | `xai/grok-4.20-reasoning` | 1.25 (\<200k) 2.50 (≥200k) | 2.50 (\<200k) 5.00 (≥200k) | 0.20 (\<200k) 0.40 (≥200k) | — | — | [Grok 4.20 Reasoning](https://docs.x.ai/developers/models) |
+> | `xai/grok-4.20-non-reasoning` | 1.25 (\<200k) 2.50 (≥200k) | 2.50 (\<200k) 5.00 (≥200k) | 0.20 (\<200k) 0.40 (≥200k) | — | — | [Grok 4.20 Non Reasoning](https://docs.x.ai/developers/models) |
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
 > | `perplexity/glm-5.3` | 1.40 | 4.40 | 0.26 | — | [GLM](https://docs.z.ai) |
 > | `perplexity/glm-5.3-flash` | 0.15 | 0.50 | 0.03 | — | [GLM-5.3 Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) |
-> During the \$0.00 Orchestrator API promotion for `perplexity/glm-5.3-flash`, each organization has a limit of 1,000,000 TPM and 5,000,000 TPH on the model. See [Agent API Token Rate Limits](https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers.md#agent-api-token-rate-limits).
 > > DeepSeek V4 Pro, an open-weight reasoning model.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
 > | `perplexity/deepseek-v4-pro-0813` | 1.32 | 3.96 | 0.044 | — | — |
@@ -47,14 +71,25 @@ For information on AI content watermarking and detection under Article 50 of the
 > > Kimi K3 — Moonshot AI's flagship reasoning model.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
 > | `perplexity/kimi-k3` | 3.00 | 15.00 | 0.30 | — | [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) |
-> > Kimi K3 accepts `minimal`, `low`, `medium`, `high`, `xhigh`, and `max` reasoning effort. `minimal` uses low effort, while `xhigh` and `max` use maximum effort. Reasoning tokens are billed at the output-token rate.
+> > Kimi K3 accepts `none`, `minimal`, `low`, `medium`, `high`, `xhigh`, and `max` reasoning effort. `minimal` uses low effort, while `xhigh` and `max` use maximum effort. Reasoning tokens are billed at the output-token rate.
 > > Nemotron 3.5 Super is a reasoning model with a 1,048,576-token context window and up to 131,072 output tokens. It accepts text input only.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
 > | `perplexity/nemotron-3.5-super-120b-a12b` | 0.20 | 0.50 | 0.04 | — | — |
+> > Perplexity Hydra 1 Flash has a 1,048,576-token context window and returns up to 128,000 output tokens. To let Sonar search the web, add the [`web_search`](https://docs.perplexity.ai/docs/agent-api/tools/web-search) tool.
 > | Model | Input (\$/1M) | Output (\$/1M) | Cache read (\$/1M) | Service tiers | Docs |
+> | `perplexity/hydra-1-flash` | 0.15 | 0.50 | 0.03 | — | — |
 > | `perplexity/sonar` | 0.25 | 2.50 | 0.0625 | — | — |
-Omit `service_tier`, or set it to `auto` or `default`, to use default processing. `flex` uses lower-cost, best-effort capacity at 0.5× the listed token prices. `priority` uses higher-priority processing at 2× the listed token prices. `fast` is accepted as an alias for `priority`. These multipliers apply only to models that list the tier in the **Service tiers** column. Other models always bill at  …
-`openai/gpt-6.2-sol` and `openai/gpt-6.2-astra` list `flex`, but a request that sets `model` to one of them and `service_tier` to `flex` returns HTTP 400 with the message `invalid request`. For these two models, omit `service_tier` or set it to `auto`, `default`, or `priority`.
+> For [structured outputs](https://docs.perplexity.ai/docs/agent-api/output-control.md#structured-outputs) with `perplexity/hydra-1-flash`, ask for a JSON object and list every schema key in your prompt. In our tests, a prompt that did not list the schema keys returned HTTP 500 with the message `upstream structured output failed`.
+Omit `service_tier`, or set it to `auto` or `default`, to use default processing. To calculate token costs, check `service_tier` in the response. Use the listed token prices for `default`, multiply them by 0.5 for `flex`, or multiply them by 2 for `priority`. The API accepts `fast` as an alias for `priority`.
+With default processing, the response's `service_tier` is `default`, `standard`, or `auto`. The listed token prices apply to all three values. The value depends on the model, and it can be different for two responses from the same model. An `incomplete` response can report `default` for a model that reports `standard` or `auto` when the response is `completed`. `standard` is a response value only. …
+`openai/gpt-6.3-astra`, `openai/gpt-6.2-sol`, `openai/gpt-6.2-astra`, and `openai/gpt-5.3-codex` list `flex`, but a request that sets `model` to one of them and `service_tier` to `flex` returns HTTP 400 with the message `invalid request`. For these four models, omit `service_tier` or set it to `auto`, `default`, or `priority`.
+`openai/gpt-5.4-nano` lists `fast` and `priority`, but a request that sets `model` to `openai/gpt-5.4-nano` and `service_tier` to `fast` or `priority` uses default processing and bills at the listed token prices. The response shows `"service_tier": "default"`.
+A `flex` request to a Google Gemini model can return HTTP 429 with the message `upstream model is overloaded, please try again later` and a `Retry-After` header when a default request to the same model succeeds. Wait for that number of seconds and send the request again, or send the request without `service_tier`.
+Some models do not accept every value. A request with a value that the model does not accept returns HTTP 400 with the message `invalid request`.
+| Model | Values that return HTTP 400 |
+| `openai/gpt-5.1` | `xhigh`, `max` |
+| `perplexity/deepseek-v4-pro-0813` | All seven values |
+| `xai/grok-4.20-reasoning` | All seven values |
 model="openai/gpt-6.2-sol",
 max_output_tokens=300,
 model: "openai/gpt-6.2-sol",

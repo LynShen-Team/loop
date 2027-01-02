@@ -1,139 +1,89 @@
-更新时间：2026-12-04 08:31:05
-qwen4-max: Prompt Cache.
-显式缓存：需要主动开启的缓存模式。需要主动为指定内容创建缓存，以在有效期（默认 5 分钟）内实现确定性命中。除了输入 Token 计费，用于创建缓存的 Token 通常按输入 Token 标准单价的 125% 计费，后续命中通常仅需支付 10% 的费用，具体价格见如何计费。 qwen4-max 的显式缓存用法请参见 显式缓存。
-隐式缓存：此为自动模式，无需额外配置，且无法关闭，适合追求便捷的通用场景。系统会自动识别请求内容的公共前缀并进行缓存，但缓存命中率不确定。对命中缓存的部分，通常按输入 Token 标准单价的 20% 计费，具体价格见如何计费。
-通常为输入 Token 单价的125%
-输入 Token 单价的100%
-通常为输入 Token 单价的10%（详见计费说明）
-通常为输入 Token 单价的20%（详见计费说明）
-1024
-默认 5 分钟（命中后重置）；kimi-k3.1-pro、kimi-k3 可选 1 小时
-两者的最小 Token 数虽然相同，但含义不同：显式缓存由用户主动创建和管理；隐式缓存由系统自动创建和管理，达到 1,024 Token 仅代表具备命中条件，不保证实际命中。
-在 messages 中加入"cache_control": {"type": "ephemeral"}标记，系统将以每个cache_control标记位置为终点，向前回溯最多 20 个 content 块，尝试命中缓存。
-单次请求最多支持加入4 个缓存标记。
-系统将从messages数组开头到 cache_control标记之间的内容创建为新的缓存块，有效期为 5 分钟。
-缓存块的内容最少为 1024 Token。
-选取最长的匹配前缀作为命中的缓存块，并将该缓存块的有效期重置为5分钟。
-发起第一个请求：发送包含超 1024 Token 文本 A 的系统消息，并加入缓存标记：
-系统将创建首个缓存块，记为 A 缓存块。 2. 发起第二个请求：发送以下结构的请求：
-若“其他message”不超过 20 条，则命中 A 缓存块，并将其有效期重置为 5 分钟；同时，系统会基于 A、其他message和 B 创建一个新的缓存块。
-若“其他message”超过 20 条，则无法命中 A 缓存块，系统仍会基于完整上下文（A + 其他message + B）创建新缓存块。
-华北2（北京）美国（弗吉尼亚）新加坡德国（法兰克福）日本（东京）中国香港
-千问 Max：qwen4-max、qwen3.8-max、qwen3.8-max-0902、qwen3.7-max、qwen3.7-max-2026-05-20、qwen3.7-max-2026-06-08
-千问开源：qwen4-35b-a3b、qwen3.8-2.4t-a95b、qwen3.8-27b
-千问 Plus：qwen3.7-plus、qwen3.7-plus-2026-05-26、qwen3.6-plus、qwen3.5-plus、qwen3.5-plus-2026-04-20、qwen-plus
-千问 Flash：qwen3.8-flash、qwen3.7-flash、qwen3.7-flash-2026-07-15、qwen3.6-flash、qwen3.5-flash、qwen-flash
-千问 Coder：qwen3-coder-flash
-千问 VL：qwen3-vl-plus
-Kimi：kimi-k3.1-pro、kimi-k3、kimi-k2.6、kimi-k2.5、kimi-k2.7-code
-GLM：glm-5.1
-# 以下为华北2（北京）地域的URL，调用时请将WorkspaceId替换为真实的业务空间ID，各地域的URL不同。
+更新时间：2026-12-31 08:34:48
+最短前缀 1,024 Token
+百炼部署的模型为 1,024 Token，部分第三方模型为 512 Token，详见命中条件
+默认 5 分钟，部分模型支持 1 小时
+代码生成一份库存表，分两次查询不同商品的库存。输出第二行的命中大于 0，表示第二次请求复用了缓存。
 base_url="https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
-# 模拟的代码仓库内容，最小可缓存提示词长度为 1024 Token
-long_text_content = "<Your Code Here>" * 400
-model="qwen3.8-max",
-print("=" * 20)
-第一次请求创建缓存 Token：1605
-第一次请求命中缓存 Token：0
-第二次请求创建缓存 Token：0
-第二次请求命中缓存 Token：1605
-显式缓存默认有效期为 5 分钟，命中后重置。kimi-k3.1-pro、kimi-k3 支持将有效期设置为 5 分钟（5m）或 1 小时（1h），默认为 5m。在 cache_control 标记中添加 ttl 字段即可设置：
-"cache_control": {"type": "ephemeral", "ttl": "1h"}
-未设置 ttl 时默认为 5m。缓存在有效期内被命中时，按本次请求的 TTL 续期。kimi-k3.1-pro、kimi-k3 不同 TTL 的计费比例见如何计费中的例外说明。
-创建缓存：新创建的缓存内容按标准输入单价的 125% 计费。若新请求的缓存内容包含已有缓存作为前缀，则仅对新增部分计费（即新缓存 Token 数减去已有缓存 Token 数）。
-例如：若已有 1200 Token 的缓存 A，新请求需缓存 1500 Token 的内容 AB，则前 1200 Token 按缓存命中计费（标准单价的 10%），新增的 300 Token 按创建缓存计费（标准单价的 125%）。
-命中缓存：按标准输入单价的 10% 计费。
-qwen4-max、qwen4-35b-a3b：显式缓存创建和命中价格不适用上述通用比例。 具体价格请参见百炼控制台。
-qwen3.8-max、qwen3.8-max-0902、qwen3.8-2.4t-a95b：创建缓存按标准输入单价的 125% 计费，但命中缓存的价格不是标准输入单价的 10%。
-qwen3.8-flash：创建缓存的价格不是标准输入单价的 125%，命中缓存的价格也不是标准输入单价的 10%，且不同地域的比例不同。
-kimi-k3.1-pro、kimi-k3：缓存有效期可选 5min 或 1h。命中缓存按标准输入单价的 10% 计费；创建缓存 5min 按标准输入单价的 100% 计费，1h 按 200% 计费。
-使用qwen3-vl-plus模型创建缓存时，cache_control标记可放置在多模态内容或文本之后，其位置不影响缓存整个用户消息的效果。
-最小可缓存提示词长度为 1024Token。
-缓存采用从后向前的前缀匹配策略，系统会自动检查最近的 20 个 content 块。若待匹配内容与带有 cache_control 标记的消息之间间隔超过 20 个 content 块，则无法命中缓存。
-仅支持将 type 设置为 ephemeral。缓存默认有效期为 5 分钟；kimi-k3.1-pro、kimi-k3 可通过 ttl 字段设置为 5 分钟（5m）或 1 小时（1h），详见设置缓存有效期（TTL）。
-单次请求最多可添加 4 个缓存标记。
-若缓存标记个数大于4，则最后四个缓存标记生效。
-在并行工具调用场景下，模型会一次返回多个 tool_calls，需逐一执行这些工具并将结果回传。如果将每个工具结果作为独立的 tool 消息传入，多条连续同角色消息会在消息数组中各自占据一个 content 块位置。当待匹配内容（如系统消息上的缓存标记）与最后一条 tool 消息之间的 content 块数量超过 20，缓存将无法命中。
-优化方案：在发送请求前，将连续同角色的 tool 消息预先合并为一条消息 + 多个 content 块，减少消息数组中的块层级，降低超出 20 块回溯窗口的风险。
-# 若工具数量较多，连续tool消息可能使缓存标记超出20块回溯范围
-"tool_call_id": "call_abc123",
-"content": "北京当前气温：25°C，晴"
-"tool_call_id": "call_def456",
-"content": "当前时间：2024-01-15 14:30:00"
-"tool_call_id": "call_ghi789",
-"content": "1 USD = 7.24 CNY"
-for tool_call in response.choices[0].message.tool_calls:
-tool_results[-1]["cache_control"] = {"type": "ephemeral"}
-在消息数组的其他稳定位置（如系统消息末尾）可设置额外的 cache_control 标记，单次请求最多支持 4 个标记，合理分布可进一步提升缓存命中率。
-华北2（北京）新加坡美国（弗吉尼亚）德国（法兰克福）日本（东京）中国香港
-千问 Omni：qwen3.8-omni-flash
-千问 Max：qwen4-max、qwen3.8-max、qwen3.8-max-0902、qwen3.7-max、qwen3.7-max-2026-05-20、qwen3.7-max-2026-06-08、qwen-max
-千问 Plus：qwen3.7-plus、qwen3.7-plus-2026-05-26、qwen-plus
-千问 Flash：qwen3.8-flash、qwen3.7-flash、qwen3.7-flash-2026-07-15、qwen-flash
-千问 Coder：qwen3-coder-flash
-千问 Character：qwen-plus-character、qwen-flash-character、qwen-flash-character-2026-02-26
-千问开源：qwen4-35b-a3b、qwen3.8-2.4t-a95b、qwen3.8-27b
-DeepSeek（阿里云百炼部署）：deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4-pro、deepseek-v4-pro-0813、deepseek-v4-flash-0731
-DeepSeek（快手万擎部署）：vanchin/deepseek-v4.1-flash、vanchin/deepseek-v4-pro、vanchin/deepseek-v4-pro-0813、vanchin/deepseek-v3.2-think、vanchin/deepseek-v3.1-terminus、vanchin/deepseek-r1、vanchin/deepseek-v3
-Kimi（阿里云百炼部署）：kimi-k3.1-pro、kimi-k3.1-pro-prime、kimi-k3、kimi-k2.7-code、kimi-k2.6、kimi-k2.5
-Kimi（月之暗面部署）：kimi/kimi-k3.1-pro、kimi/kimi-k3.1-pro-highspeed、kimi/kimi-k3、kimi/kimi-k2.8-preview、kimi/kimi-k2.7-code-highspeed、kimi/kimi-k2.7-code、kimi/kimi-k2.6
-GLM（阿里云百炼部署）：glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview、glm-5.1、glm-5
-GLM（智谱部署）：ZHIPU/GLM-5.4、ZHIPU/GLM-5.3-FlashX、ZHIPU/GLM-5.3-Flash、ZHIPU/GLM-5.3、ZHIPU/GLM-5.2、ZHIPU/GLM-5.1、ZHIPU/GLM-5
-MiniMax（阿里云百炼部署）：MiniMax-M2.5
-MiniMax（稀宇科技部署）：MiniMax/MiniMax-M4、MiniMax/MiniMax-M3.1-Flash、MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7、MiniMax/MiniMax-M2.5、MiniMax/MiniMax-M2.1
-MiMo（小米部署）：xiaomi/mimo-v2.6-pro-ultraspeed、xiaomi/mimo-v2.5-pro
-Stepfun（阶跃星辰部署）：stepfun/step-3.7-flash、stepfun/step-5、stepfun/step-5-preview
-Unisound（云知声部署）：unisound/unisound-u2
-Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash
-Xing（星辰大模型部署）：Xing/Xing4.1-Preview
-千问 VL：qwen3-vl-plus
-系统会定期清理长期未使用的缓存数据。上下文缓存命中概率并非100%，即使请求上下文完全一致，仍可能未命中，具体命中概率由系统判定。
-对于阿里云百炼部署的支持隐式缓存的模型，当请求之间存在不少于 1024 Token 的相同前缀时，该公共前缀具备隐式缓存写入和命中的技术条件。智谱部署的GLM、稀宇科技部署的 MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7、MiniMax/MiniMax-M2.5 为 512。
-阿里云百炼部署的模型（deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4-pro、deepseek-v4-pro-0813、deepseek-v4-flash-0731、qwen4-max、qwen4-35b-a3b、qwen3.8-max、qwen3.8-max-0902、qwen3.8-flash、qwen3.8-2.4t-a95b、qwen3.8-omni-flash 除外）：cached_token 单价为 input_token 单价的 20%
-qwen3.8-omni-flash：命中缓存的输入 Token 按固定单价计费，各地域单价见模型价格。
-deepseek-v4-pro：cached_token 单价不是 input_token 单价的 20%，具体价格请参见百炼控制台
-deepseek-v4.1-flash、deepseek-v4.1-flash-1017：cached_token 单价为 input_token 单价的 2%。在华北2（北京）、新加坡、美国（弗吉尼亚）、德国（法兰克福）、日本（东京）和中国香港六个地域的繁忙、闲时时段均适用，按对应地域和时段的输入单价计算。
-deepseek-v4-pro-0813、deepseek-v4-flash-0731：cached_token 单价为 input_token 单价的 10%
-qwen4-max、qwen4-35b-a3b、qwen3.8-max、qwen3.8-max-0902、qwen3.8-flash、qwen3.8-2.4t-a95b：cached_token 单价不是 input_token 单价的 20%，具体价格请参见百炼控制台
-DeepSeek（快手万擎部署）：vanchin/deepseek-v4.1-flash 为 2%；vanchin/deepseek-v4-pro-0813 为 3.33%；vanchin/deepseek-v4-pro 为 8.33%；vanchin/deepseek-v3.2-think 为 10%；vanchin/deepseek-v3.1-terminus、vanchin/deepseek-r1、vanchin/deepseek-v3 为 40%
-Kimi（阿里云百炼部署）：kimi-k3 为 10%
-Kimi（月之暗面部署）：kimi/kimi-k3.1-pro、kimi/kimi-k3 为 10%；kimi/kimi-k3.1-pro-highspeed 为 5%；kimi/kimi-k2.6 为 16.9%；kimi/kimi-k2.8-preview 为 26.15%
-GLM（阿里云百炼部署）：cached_token 单价比例因地域而异，具体价格请参见百炼控制台。glm-5.3、glm-5.3-prime、glm-5.2、glm-5.2-fast-preview 在新加坡以及美国（弗吉尼亚）的美国服务部署范围下为 20%，在其他地域为 25%；glm-5.1 在新加坡为 18.57%，在其他地域为 20%；glm-5 为 20%
-MiniMax（稀宇科技部署）：MiniMax/MiniMax-M4 为 6%，MiniMax/MiniMax-M3.1-Flash、MiniMax/MiniMax-M2.5、MiniMax/MiniMax-M2.1 为 10%，MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7 为 20%
-GLM（智谱部署）：ZHIPU/GLM-5.4、ZHIPU/GLM-5.3、ZHIPU/GLM-5.2、ZHIPU/GLM-5.1、ZHIPU/GLM-5 均为 25%；ZHIPU/GLM-5.3-Flash 为 28.75%；ZHIPU/GLM-5.3-FlashX 为 28.5%
-Stepfun（阶跃星辰部署）：stepfun/step-5 为 10%；stepfun/step-5-preview 为 5%
-Ling（蚂蚁数科部署）：antdigital/Ling-3.1-flash 为 20%
-Xing（星辰大模型部署）：Xing/Xing4.1-Preview 为 2%
-示例：某请求包含 10,000 个输入 Token，其中 5,000 个命中缓存。费用计算如下：
-未命中 Token (5,000)：按 100% 单价计费
-命中 Token (5,000)：按 20% 单价计费
-总输入费用相当于无缓存模式的 60%：(50% × 100%) + (50% × 20%) = 60%。
-"index": 0,
-"prompt_tokens": 3019,
-"completion_tokens": 104,
-"total_tokens": 3123,
-"cached_tokens": 2048
-"created": 1735120033,
-"id": "chatcmpl-6ada9ed2-7f33-9de2-8bb0-78bd4035025a"
-虽然提问的问题不同，但都基于同一篇文章。相同的系统提示和文章内容构成了大量重复的前缀信息，有较大概率命中缓存。 2. 代码自动补全
-在代码自动补全场景，大模型会结合上下文中存在的代码进行代码自动补全。随着用户的持续编码，代码的前缀部分会保持不变。上下文缓存可以缓存之前的代码，提升补全速度。 3. 多轮对话
-随着对话轮数的增加，缓存带来的推理速度优势与成本优势会更明显。 4. 角色扮演或 Few Shot
-1. 目标受众：xxx
-2. 主要卖点：xxx
-3. 营销渠道：xxx
-12. 长期发展策略：xxx
-messages_1=[
-messages_2=[
-使用上下文缓存后，即使用户频繁更换询问的产品类型（如从智能手表到笔记本电脑），系统也可以在触发缓存后快速响应。 5. 视频理解
-messages1 = [
-{"video": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250328/eepdcq/phase_change_480p.mov"},
-messages2 = [
-{"video": "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250328/eepdcq/phase_change_480p.mov"},
-显式缓存：默认有效期为 5 分钟，且每次命中后会重新计时 5 分钟；若超过 5 分钟未被命中，系统将自动清理该缓存块。kimi-k3.1-pro、kimi-k3 可将有效期设置为 1 小时，详见设置缓存有效期（TTL）。
-创建后 5 分钟内未被命中，超过有效期系统将清理该缓存块；
-最后一个content与已存在的缓存块的间隔大于20个content块时，不会命中缓存，建议创建新的缓存块。
-A：是的，每次命中都会将该缓存块的有效期重置为5分钟。
-A：为了确保模型输出效果，后端服务会在用户提供的提示词之后追加少量 Token（通常在10以内），这些 Token 在 cache_control 标记之后，因此不会被计入缓存的创建或读取，但会计入总的 input_tokens。
+# 生成一份超过 1,024 Token 的库存表。
+stock = "\n".join(f"商品 A{i:03d} 库存 {i * 3} 件" for i in range(1, 121))
+model="qwen4-max",
+input=stock + "\n商品 A037 有多少件？只回答数字。",
+time.sleep(0.3)
+model="qwen4-max",
+input="商品 A038 有多少件？只回答数字。",
+库存 111 输入 1715 创建 1709 命中 0
+库存 114 输入 1743 创建 28 命中 1709
+第二轮没有重发库存表，但 usage.input_tokens 仍包含历史消息，共 1,743 个 Token。
+从缓存中读取 1,709 个（usage.input_tokens_details.cached_tokens）。
+新写入缓存 28 个（usage.input_tokens_details.cache_write_tokens）。
+其余 6 个按普通输入计费。
+千问 Max qwen4-max、qwen3.8-max、qwen3.8-max-0902、qwen3.7-max、qwen3.7-max-2026-06-08、qwen3.7-max-2026-05-20
+千问 Plus qwen3.7-plus、qwen3.7-plus-2026-05-26、qwen3.6-plus、qwen3.5-plus、qwen3.5-plus-2026-04-20、qwen-plus
+千问 Flash qwen3.8-flash、qwen3.7-flash、qwen3.7-flash-2026-07-15、qwen3.6-flash、qwen3.5-flash、qwen-flash
+千问 Coder qwen3-coder-flash
+千问开源 qwen4-35b-a3b、qwen3.8-27b、qwen3.8-2.4t-a95b
+Kimi kimi-k3.1-pro、kimi-k3、kimi-k2.7-code、kimi-k2.6、kimi-k2.5
+GLM glm-5.1
+从输入开头到每个断点至少有 1,024 个 Token。
+每次请求最多 4 个，包括自动断点。超出时只保留最后 4 个有效断点。
+系统从每个断点向前最多检查 20 个 content 块。新增内容较多时，保留原前缀末尾的断点。
+使用 Responses API 时，仅 qwen4-max、qwen4-35b-a3b、kimi-k3.1-pro 和 kimi-k3 支持手动设置断点。在请求体顶层设置 "prompt_cache_options": {"mode": "explicit"}，在内容块上设置 "prompt_cache_breakpoint": {"mode": "explicit"}。
+可以按内容的更新频率设置多个断点。每个断点对应的前缀都必须至少包含 1,024 个 Token，长度从输入开头算起。
+显式缓存的默认有效期为 5 分钟（5m）。保留原断点并命中缓存时，系统会自动续期。
+qwen4-max、qwen4-35b-a3b、kimi-k3.1-pro 和 kimi-k3 支持将有效期设为 1 小时（1h）。
+使用 Responses API 的 Session 缓存或手动断点时，在请求体顶层的 prompt_cache_options 中添加 "ttl": "1h"。使用 OpenAI Python SDK 时，通过 extra_body 传入 prompt_cache_options。
+使用 DashScope 或 Anthropic 兼容接口时，在内容块的 cache_control 中添加 "ttl": "1h"。
+从 5m 升级到 1h 时，升级部分按 1 小时的缓存创建单价计费。详见计费示例。
+如果只需要复用工具定义和系统消息，保留系统消息末尾的断点即可。将断点移到大量工具结果之后，原前缀可能超出 20 个内容块的回溯范围。
+创建缓存 新写入的前缀、已有前缀的新增部分，以及从 5m 升级到 1h 的部分 对应有效期的显式缓存创建单价
+首次提交表 A（5m） 1,742 0 1,722 20
+追加表 B（5m） 2,162 1,722 420 20
+将两张表的有效期改为 1h 2,162 0 2,142 20
+以 5m 再次查询两张表 2,162 2,142 0 20
+第二次请求共输入 2,162 个 Token（usage.input_tokens）。扣除 usage.input_tokens_details 中的命中量（cached_tokens）和创建量（cache_write_tokens），普通输入为 2,162 − 1,722 − 420 = 20 个 Token。以下公式使用每百万 Token 的单价。
+输入费用 = (1,722 × 命中单价 + 420 × 5 分钟创建单价 + 20 × 普通输入单价) ÷ 1,000,000
+第三次请求将有效期从 5 分钟升级到 1 小时，2,142 个 Token 全部按 1 小时创建单价计费。
+第四次请求指定 5 分钟，但已有的 1 小时缓存仍然有效，2,142 个 Token 只按命中单价计费。
+用两次独立请求查询库存。每次都发送完整的库存表，只更换末尾问题中的商品编号。输出第二行的命中大于 0，表示第二次请求复用了缓存。
+base_url="https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+# 生成一份超过 1,024 Token 的库存表。
+stock = "\n".join(f"商品 A{i:03d} 库存 {i * 3} 件" for i in range(1, 121))
+"商品 A037 有多少件？只回答数字。",
+"商品 A038 有多少件？只回答数字。",
+model="qwen4-max",
+库存 111 输入 1715 命中 0
+库存 114 输入 1715 命中 1536
+月之暗面直供的部分 Kimi 模型和稀宇科技直供的部分 MiniMax 模型将于 2027 年 1 月 1 日下线。请核对下线模型 ID 和迁移建议。
+千问 Max qwen4-max、qwen3.8-max、qwen3.8-max-0902、qwen3.7-max、qwen3.7-max-2026-06-08、qwen3.7-max-2026-05-20、qwen-max
+千问 Plus qwen3.7-plus、qwen3.7-plus-2026-05-26、qwen-plus
+千问 Flash qwen3.8-flash、qwen3.7-flash、qwen3.7-flash-2026-07-15、qwen-flash
+千问 Coder qwen3-coder-flash
+千问 Character qwen-flash-character、qwen-flash-character-2026-02-26、qwen-plus-character、qwen-plus-character-ja
+qwen3.8-omni-flash
+千问开源 qwen4-35b-a3b、qwen3.8-27b、qwen3.8-2.4t-a95b
+DeepSeek deepseek-v4.1-flash、vanchin/deepseek-v4.1-flash、deepseek-v4.1-flash-1214、vanchin/deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、vanchin/deepseek-v4.1-flash-1017、deepseek-v4-pro、vanchin/deepseek-v4-pro、deepseek-v4-pro-0813、vanchin/deepseek-v4-pro-0813、deepseek-v4-flash-0731、vanchin/deepseek-v3.2-think、vanchin/deepseek-v3.1-terminus、vanchin/deepseek-r1、vanchin/deepseek-v3
+Kimi kimi-k3.1-pro、kimi-k3.1-pro-prime、kimi/kimi-k3.1-pro、kimi/kimi-k3.1-pro-highspeed、kimi-k3、kimi/kimi-k3、kimi/kimi-k2.8-preview、kimi-k2.7-code、kimi/kimi-k2.7-code-highspeed、kimi/kimi-k2.7-code、kimi-k2.6、kimi/kimi-k2.6、kimi-k2.5
+GLM glm-5.4、ZHIPU/GLM-5.4、glm-5.3、glm-5.3-prime、ZHIPU/GLM-5.3、ZHIPU/GLM-5.3-FlashX、ZHIPU/GLM-5.3-Flash、glm-5.2、glm-5.2-fast-preview、ZHIPU/GLM-5.2、glm-5.1、ZHIPU/GLM-5.1、glm-5、ZHIPU/GLM-5
+MiniMax MiniMax/MiniMax-M4、MiniMax/MiniMax-M3.1-Flash、MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7、MiniMax-M2.5、MiniMax/MiniMax-M2.5、MiniMax/MiniMax-M2.1
+MiMo xiaomi/mimo-v2.6-pro-ultraspeed
+Stepfun stepfun/step-5、stepfun/step-5-preview、stepfun/step-3.7-flash
+Unisound unisound/unisound-u2
+Ling antdigital/ling-3.2-air、antdigital/Ling-3.1-flash
+Xing Xing/Xing4.1-Preview
+百炼部署的模型 1,024 Token
+512 Token
+稀宇科技部署的 MiniMax/MiniMax-M3、MiniMax/MiniMax-M2.7 和 MiniMax/MiniMax-M2.5 512 Token
+例如，一次请求共输入 1,715 个 Token，其中 1,536 个命中缓存，其余 179 个按普通输入计费。公式中的单价以每百万 Token 为单位。
+输入费用 = (1,536 × 隐式缓存命中单价 + 179 × 普通输入单价) ÷ 1,000,000
+A：显式缓存默认保留 5 分钟，部分模型支持设置为 1 小时。系统会自动清理过期的缓存块。
+检查首次请求的缓存创建量。从输入开头到断点不足 1,024 个 Token 时，请求仍可成功，但不会创建缓存。
+如果后续请求的读取量为 0，请逐项排查。
+缓存已过期。默认有效期为 5 分钟，系统会清理过期的缓存块。
+断点与已有缓存块末尾的间隔超过 20 个 content 块。可保留原前缀末尾的断点，或在新位置创建缓存块。
+如果将有效期从 5 分钟升级到 1 小时，即使命中已有缓存，升级部分也计入创建量，不计入读取量。详见续期规则。
+A：保留原断点并命中时，系统按本次请求的有效期续期，默认为 5 分钟。依次发送请求时，如果按本次有效期算出的到期时间更早，原到期时间保持不变。如果将断点后移且不保留原断点，读取原前缀不会为原缓存块续期。详见续期规则。
+A：以 DashScope 为例，input_tokens 还包含普通输入，例如断点后的问题。为了确保模型输出效果，后端服务会在提示词之后追加少量 Token（通常在 10 个以内）。这些 Token 位于 cache_control 标记之后，不计入缓存的创建量或读取量，但计入 input_tokens。
+模型监控：在百炼控制台“模型监控”页面，进入目标模型的监控详情，选择时间范围，查看缓存命中量（cache_tokens）。查询范围不超过 1 天时，可按分钟或小时查看。超过 1 天时，可按天查看。
 本页导读 （1）
 千问官方 MaaS 平台，为开发者和 Agent 而生，新用户赠送 1 亿 + tokens 额度
 Qwen4-Max
@@ -146,7 +96,6 @@ GLM-5.4
 智谱新一代旗舰大语言模型，以约 750B 参数实现 2–3T 级智能水平
 Wan3.0-Video
 Qwen-Image-3.0-Pro
-HappyHorse-1.1-T2V
 Qwen3-TTS-Flash
 Cosyvoice-V3-Flash
 个人版上线、团队版降价；千问3.8-Max首发发尝鲜
@@ -157,13 +106,11 @@ Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
 国内短信简单易用，安全可靠，秒级触达，全球覆盖200+国家和地区。
-100%兼容MySQL、PostgreSQL，兼容Oracle，支持集中和分布式
 提供一站式管理容器应用的 K8s 服务
-阿里云百炼 Qwen-Audio-3.1-Live 实时语音模型上线
-云数据库 RDS PostgreSQL 版发布 Ontology V2.0
+阿里云百炼 HappyShrimp-2.0 音乐生成模型发布
+Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 MiniMax-H3：一键部署，即刻创作
 通过计算巢快速部署 MiniMax H3 全模态视频创作环境。
-Qwen-Audio-3.0-Realtime 端到端实时语音角色扮演
 即刻拥有 DeepSeek-V4-Pro
 轻松解锁专属 DeepSeek-V4-Pro
 Qwen4-Max：百万上下文，重塑专业生产力
@@ -178,7 +125,7 @@ Qwen4-Max：百万上下文，重塑专业生产力
 产品新客免费试用，最长12个月
 Token Plan 39元起，节省计划低至 4.5 折
 万小智 AI 建站低至 15元/月
-万镜一刻，视频创作低至59元/月
+万镜一刻，视频创作低至79元首月
 0 代码专业建站，无忧落地极速上线
 一句话做分析，99 元开启经营洞察
 覆盖90%+业务场景，专享组合折扣价
